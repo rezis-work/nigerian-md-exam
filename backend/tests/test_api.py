@@ -415,9 +415,11 @@ def test_student_auth_isolation_and_flashcard_crud():
     import uuid as _uuid
 
     with TestClient(app) as client:
-        # 1. Unauthenticated /api/auth/me must return 401
-        r_unauth = client.get("/api/auth/me")
-        assert r_unauth.status_code == 401
+        # 1. Unauthenticated access to protected student routes must return 401
+        assert client.get("/api/auth/me").status_code == 401
+        assert client.get("/api/analytics/dashboard?exam_track=mdcn").status_code == 401
+        assert client.get("/api/mentors/overview?exam_track=mdcn").status_code == 401
+        assert client.get("/api/analytics/flashcards?exam_track=mdcn").status_code == 401
 
         # 2. Register Student A & Student B (strictly isolated student accounts)
         tag = _uuid.uuid4().hex[:8]

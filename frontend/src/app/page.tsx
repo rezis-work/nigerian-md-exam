@@ -84,15 +84,21 @@ export default function HomePage() {
         });
         setTracks(tracksRes.tracks);
 
-        // Restore existing student session if a valid token is stored; otherwise present Sign In / Sign Up
+        // Restore existing real student session if a valid token is stored;
+        // clear any legacy pre-auth demo token so every user registers or signs in properly.
         const token = getStoredToken();
         if (token) {
           try {
             const me = await api.me();
-            setUser(me);
-            setActiveTrackId(me.active_track);
-            setActiveSubTrackId(me.active_sub_track);
-            await refreshDashboard(me.active_track, me.active_sub_track);
+            if (me.is_demo) {
+              clearAuthToken();
+              setUser(null);
+            } else {
+              setUser(me);
+              setActiveTrackId(me.active_track);
+              setActiveSubTrackId(me.active_sub_track);
+              await refreshDashboard(me.active_track, me.active_sub_track);
+            }
           } catch {
             clearAuthToken();
             setUser(null);

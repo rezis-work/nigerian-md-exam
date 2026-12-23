@@ -3,7 +3,6 @@
 import React, { useState } from "react";
 import {
   ArrowRight,
-  Brain,
   CheckCircle2,
   ClipboardList,
   GraduationCap,
@@ -58,7 +57,6 @@ export function AuthScreen({ tracks, onAuthenticated }: Props) {
   const [subTrackId, setSubTrackId] = useState<string>("mdcn_medical");
 
   const [submitting, setSubmitting] = useState(false);
-  const [demoLoading, setDemoLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
   const selectedTrack = tracks.find((t) => t.id === trackId) || tracks[0];
@@ -94,19 +92,6 @@ export function AuthScreen({ tracks, onAuthenticated }: Props) {
       setError(err instanceof Error ? err.message : "Authentication failed. Please try again.");
     } finally {
       setSubmitting(false);
-    }
-  };
-
-  const handleDemo = async () => {
-    setError(null);
-    setDemoLoading(true);
-    try {
-      const res = await api.demoLogin();
-      onAuthenticated(res.user);
-    } catch (err: unknown) {
-      setError(err instanceof Error ? err.message : "Could not load demo account.");
-    } finally {
-      setDemoLoading(false);
     }
   };
 
@@ -327,20 +312,37 @@ export function AuthScreen({ tracks, onAuthenticated }: Props) {
             </form>
           </div>
 
-          {/* Optional 1-Click Demo Option */}
-          <div className="pt-4 border-t border-slate-100 space-y-2.5">
-            <div className="text-center text-[11px] font-medium text-slate-400">
-              Just exploring first?
-            </div>
-            <button
-              type="button"
-              onClick={handleDemo}
-              disabled={demoLoading}
-              className="w-full inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 text-xs font-bold text-slate-700 hover:bg-slate-100 disabled:opacity-50"
-            >
-              {demoLoading ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Brain className="h-3.5 w-3.5 text-emerald-600" />}
-              Continue with Demo Student Account
-            </button>
+          {/* Clean Account Switch Prompt */}
+          <div className="pt-4 border-t border-slate-100 text-center text-xs text-slate-500">
+            {mode === "register" ? (
+              <>
+                Already have a student account?{" "}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMode("login");
+                    setError(null);
+                  }}
+                  className="font-bold text-emerald-700 hover:underline"
+                >
+                  Sign in here
+                </button>
+              </>
+            ) : (
+              <>
+                New to MedPrep NG?{" "}
+                <button
+                  type="button"
+                  onClick={() => {
+                    setMode("register");
+                    setError(null);
+                  }}
+                  className="font-bold text-emerald-700 hover:underline"
+                >
+                  Create your free student account
+                </button>
+              </>
+            )}
           </div>
         </div>
       </div>

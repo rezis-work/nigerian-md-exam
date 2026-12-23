@@ -58,8 +58,10 @@ def get_current_user(
     db: Session = Depends(get_db),
 ) -> User:
     if credentials is None or not credentials.credentials:
-        # Seamless MVP experience: fall back to demo user if unauthenticated
-        return ensure_demo_user(db)
+        raise HTTPException(
+            status_code=status.HTTP_401_UNAUTHORIZED,
+            detail="Please sign in or create a student account to access MedPrep NG.",
+        )
 
     token = credentials.credentials
     try:
