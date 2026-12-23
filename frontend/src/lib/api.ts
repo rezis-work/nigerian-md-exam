@@ -22,10 +22,13 @@ import type {
   OsceStatsResponse,
   RagQueryResponse,
   SavedChatMessage,
+  AvatarColor,
   SpotterCircuitSubmitResponse,
   SpotterGradeResponse,
   SpotterItem,
   SpotterStatsResponse,
+  StudentProfileDetails,
+  StudyStyle,
   TrackId,
   UploadedDoc,
   UserProfile,
@@ -132,6 +135,34 @@ export const api = {
   },
 
   me: () => apiFetch<UserProfile>("/api/auth/me"),
+
+  getProfile: () => apiFetch<StudentProfileDetails>("/api/auth/profile"),
+
+  updateProfile: (payload: {
+    full_name?: string;
+    school_or_country?: string;
+    graduation_year?: string;
+    current_level?: string;
+    target_specialty?: string;
+    bio?: string;
+    active_track?: TrackId;
+    active_sub_track?: string;
+    target_exam_date?: string;
+    daily_question_goal?: number;
+    study_hours_per_day?: number;
+    preferred_study_style?: StudyStyle;
+    avatar_color?: AvatarColor;
+  }) =>
+    apiFetch<UserProfile>("/api/auth/profile", {
+      method: "PATCH",
+      body: JSON.stringify(payload),
+    }),
+
+  changePassword: (current_password: string, new_password: string) =>
+    apiFetch<{ status: string; message: string }>("/api/auth/change-password", {
+      method: "POST",
+      body: JSON.stringify({ current_password, new_password }),
+    }),
 
   updateTrack: (active_track: TrackId, active_sub_track?: string) =>
     apiFetch<UserProfile>("/api/auth/track", {

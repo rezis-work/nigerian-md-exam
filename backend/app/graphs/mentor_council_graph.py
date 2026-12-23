@@ -267,6 +267,13 @@ def gather_student_dossier(db: Session, user: User, exam_track: str) -> Dict[str
 
     return {
         "student_name": user.full_name,
+        "school_or_country": user.school_or_country or "",
+        "current_level": user.current_level or "",
+        "graduation_year": user.graduation_year or "",
+        "target_specialty": user.target_specialty or "",
+        "study_hours_per_day": float(user.study_hours_per_day or 3.0),
+        "preferred_study_style": user.preferred_study_style or "balanced",
+        "student_bio": (user.bio or "")[:300],
         "exam_track": exam_track,
         "track_name": track["name"],
         "sub_track_name": sub_meta["name"],

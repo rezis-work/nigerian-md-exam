@@ -42,6 +42,13 @@ class User(Base):
     school_or_country = Column(String(255), default="", nullable=True)
     target_exam_date = Column(String(32), default="", nullable=True)
     daily_question_goal = Column(Integer, default=20, nullable=False)
+    bio = Column(Text, default="", nullable=True)
+    graduation_year = Column(String(16), default="", nullable=True)
+    current_level = Column(String(64), default="", nullable=True)
+    target_specialty = Column(String(128), default="", nullable=True)
+    study_hours_per_day = Column(Float, default=3.0, nullable=False)
+    preferred_study_style = Column(String(64), default="balanced", nullable=False)
+    avatar_color = Column(String(32), default="emerald", nullable=False)
     created_at = Column(DateTime(timezone=True), default=utcnow)
 
 
@@ -226,6 +233,33 @@ def init_db() -> None:
         with engine.begin() as conn:
             conn.execute(text("ALTER TABLE users ADD COLUMN IF NOT EXISTS target_exam_date VARCHAR(32) DEFAULT ''"))
             conn.execute(text("ALTER TABLE users ADD COLUMN IF NOT EXISTS daily_question_goal INTEGER DEFAULT 20 NOT NULL"))
+            conn.execute(text("ALTER TABLE users ADD COLUMN IF NOT EXISTS bio TEXT DEFAULT ''"))
+            conn.execute(text("ALTER TABLE users ADD COLUMN IF NOT EXISTS graduation_year VARCHAR(16) DEFAULT ''"))
+            conn.execute(text("ALTER TABLE users ADD COLUMN IF NOT EXISTS current_level VARCHAR(64) DEFAULT ''"))
+            conn.execute(text("ALTER TABLE users ADD COLUMN IF NOT EXISTS target_specialty VARCHAR(128) DEFAULT ''"))
+            conn.execute(text("ALTER TABLE users ADD COLUMN IF NOT EXISTS study_hours_per_day DOUBLE PRECISION DEFAULT 3.0 NOT NULL"))
+            conn.execute(text("ALTER TABLE users ADD COLUMN IF NOT EXISTS preferred_study_style VARCHAR(64) DEFAULT 'balanced' NOT NULL"))
+            conn.execute(text("ALTER TABLE users ADD COLUMN IF NOT EXISTS avatar_color VARCHAR(32) DEFAULT 'emerald' NOT NULL"))
+    else:
+        # SQLite additive migration safety for local test runs
+        with engine.begin() as conn:
+            existing_cols = {
+                row[1] for row in conn.execute(text("PRAGMA table_info(users)")).fetchall()
+            }
+            sqlite_cols = [
+                ("target_exam_date", "VARCHAR(32) DEFAULT ''"),
+                ("daily_question_goal", "INTEGER DEFAULT 20 NOT NULL"),
+                ("bio", "TEXT DEFAULT ''"),
+                ("graduation_year", "VARCHAR(16) DEFAULT ''"),
+                ("current_level", "VARCHAR(64) DEFAULT ''"),
+                ("target_specialty", "VARCHAR(128) DEFAULT ''"),
+                ("study_hours_per_day", "FLOAT DEFAULT 3.0 NOT NULL"),
+                ("preferred_study_style", "VARCHAR(64) DEFAULT 'balanced' NOT NULL"),
+                ("avatar_color", "VARCHAR(32) DEFAULT 'emerald' NOT NULL"),
+            ]
+            for col_name, col_def in sqlite_cols:
+                if col_name not in existing_cols:
+                    conn.execute(text(f"ALTER TABLE users ADD COLUMN {col_name} {col_def}"))
 
 
 def get_db() -> Generator[Session, None, None]:

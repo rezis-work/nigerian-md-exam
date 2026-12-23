@@ -8,7 +8,8 @@ export type ModuleId =
   | "osce"
   | "meq"
   | "copilot"
-  | "flashcards";
+  | "flashcards"
+  | "profile";
 
 export interface SubTrack {
   id: string;
@@ -31,6 +32,9 @@ export interface ExamTrack {
   sub_tracks: SubTrack[];
 }
 
+export type AvatarColor = "emerald" | "sky" | "indigo" | "amber" | "rose" | "teal";
+export type StudyStyle = "balanced" | "case_based" | "rapid_drill" | "deep_concepts";
+
 export interface UserProfile {
   id: string;
   email: string;
@@ -42,6 +46,69 @@ export interface UserProfile {
   school_or_country: string;
   target_exam_date?: string;
   daily_question_goal?: number;
+  bio?: string;
+  graduation_year?: string;
+  current_level?: string;
+  target_specialty?: string;
+  study_hours_per_day?: number;
+  preferred_study_style?: StudyStyle;
+  avatar_color?: AvatarColor;
+  created_at?: string | null;
+}
+
+export interface StudentProfileDetails {
+  user: UserProfile;
+  profile_completeness: number;
+  rank: {
+    level: number;
+    title: string;
+    next_milestone: string;
+    xp: number;
+  };
+  stats: {
+    total_attempts: number;
+    cbt_attempts: number;
+    spotter_attempts: number;
+    meq_attempts: number;
+    total_questions: number;
+    total_correct: number;
+    overall_accuracy: number;
+    osce_completed: number;
+    osce_passed: number;
+    flashcards_total: number;
+    flashcards_mastered: number;
+    uploaded_notes: number;
+    tutor_sessions: number;
+    streak_days: number;
+    days_until_exam: number | null;
+  };
+  badges: Array<{
+    id: string;
+    title: string;
+    description: string;
+    unlocked: boolean;
+  }>;
+  subject_summary: Array<{
+    subject: string;
+    correct: number;
+    total: number;
+    accuracy_percent: number;
+  }>;
+  recent_activity: Array<{
+    id: string;
+    type: string;
+    title: string;
+    score_percent: number;
+    passed: boolean;
+    detail: string;
+    created_at?: string | null;
+  }>;
+  mentor_memory: {
+    momentum_state: string;
+    strengths: string[];
+    weaknesses_and_traps: string[];
+    pinned_goals: string[];
+  };
 }
 
 export interface Citation {

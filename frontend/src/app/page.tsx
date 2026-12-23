@@ -13,10 +13,11 @@ import {
   Loader2,
   LogOut,
   Stethoscope,
+  User,
   Users,
 } from "lucide-react";
 import { api, clearAuthToken, getStoredToken } from "@/lib/api";
-import type { DashboardData, ExamTrack, ModuleId, TrackId, UserProfile } from "@/lib/types";
+import type { AvatarColor, DashboardData, ExamTrack, ModuleId, TrackId, UserProfile } from "@/lib/types";
 import { AuthScreen } from "@/components/AuthScreen";
 import { DashboardView } from "@/components/DashboardView";
 import { MentorsView } from "@/components/MentorsView";
@@ -26,6 +27,7 @@ import { SpotterView } from "@/components/SpotterView";
 import { OsceVivaView } from "@/components/OsceVivaView";
 import { MeqEssayView } from "@/components/MeqEssayView";
 import { FlashcardsView } from "@/components/FlashcardsView";
+import { ProfileView } from "@/components/ProfileView";
 
 const MODULE_META: Record<ModuleId, { label: string; icon: React.ReactNode }> = {
   dashboard: { label: "Overview", icon: <LayoutDashboard className="h-4 w-4" /> },
@@ -36,6 +38,16 @@ const MODULE_META: Record<ModuleId, { label: string; icon: React.ReactNode }> = 
   meq: { label: "MEQ / Essays", icon: <FileEdit className="h-4 w-4" /> },
   copilot: { label: "AI Study Tutor", icon: <Brain className="h-4 w-4" /> },
   flashcards: { label: "Flashcards", icon: <Layers className="h-4 w-4" /> },
+  profile: { label: "My Profile", icon: <User className="h-4 w-4" /> },
+};
+
+const AVATAR_BG: Record<AvatarColor, string> = {
+  emerald: "bg-emerald-700",
+  sky: "bg-sky-600",
+  indigo: "bg-indigo-600",
+  amber: "bg-amber-600",
+  rose: "bg-rose-600",
+  teal: "bg-teal-600",
 };
 
 const TRACK_COLORS: Record<TrackId, { active: string; dot: string }> = {
@@ -139,7 +151,7 @@ export default function HomePage() {
     const defaultSub = target.sub_tracks[0].id;
     setActiveTrackId(trackId);
     setActiveSubTrackId(defaultSub);
-    if (!target.enabled_modules.includes(activeModule)) {
+    if (activeModule !== "profile" && !target.enabled_modules.includes(activeModule)) {
       setActiveModule("dashboard");
     }
     try {
@@ -246,24 +258,41 @@ export default function HomePage() {
               <Database className="h-3.5 w-3.5 text-emerald-600" />
               {aiStatus?.live ? "AI Clinical Tutor • Active" : "Study Library • Active"}
             </span>
-            <div className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-2.5 py-1">
-              <div className="h-6 w-6 rounded-full bg-emerald-700 text-white text-[10px] font-extrabold flex items-center justify-center shrink-0">
-                {user.full_name
-                  .split(" ")
-                  .filter(Boolean)
-                  .slice(0, 2)
-                  .map((p) => p[0]?.toUpperCase())
-                  .join("") || "ST"}
-              </div>
-              <div className="leading-tight max-w-[140px]">
-                <div className="font-bold text-slate-900 truncate text-[11px]">{user.full_name}</div>
-                <div className="text-[10px] text-slate-500 truncate">
-                  {user.is_demo ? "Demo Student" : "Student"}
+            <div
+              className={`inline-flex items-center gap-1.5 rounded-xl border px-2 py-1 transition-all ${
+                activeModule === "profile"
+                  ? "border-emerald-500 bg-emerald-50/70 ring-2 ring-emerald-100"
+                  : "border-slate-200 bg-slate-50"
+              }`}
+            >
+              <button
+                type="button"
+                onClick={() => setActiveModule("profile")}
+                className="inline-flex items-center gap-2 rounded-lg px-1 py-0.5 text-left hover:opacity-90 transition-opacity"
+                title="Open your Student Profile"
+              >
+                <div
+                  className={`h-6 w-6 rounded-full ${
+                    AVATAR_BG[(user.avatar_color as AvatarColor) || "emerald"] || "bg-emerald-700"
+                  } text-white text-[10px] font-extrabold flex items-center justify-center shrink-0`}
+                >
+                  {user.full_name
+                    .split(" ")
+                    .filter(Boolean)
+                    .slice(0, 2)
+                    .map((p) => p[0]?.toUpperCase())
+                    .join("") || "ST"}
                 </div>
-              </div>
+                <div className="leading-tight max-w-[140px]">
+                  <div className="font-bold text-slate-900 truncate text-[11px]">{user.full_name}</div>
+                  <div className="text-[10px] text-emerald-700 font-semibold truncate">
+                    View Profile
+                  </div>
+                </div>
+              </button>
               <button
                 onClick={handleSignOut}
-                className="ml-1 inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2 py-1 text-[11px] font-semibold text-slate-600 hover:text-rose-700 hover:border-rose-200 hover:bg-rose-50 transition-colors"
+                className="ml-0.5 inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2 py-1 text-[11px] font-semibold text-slate-600 hover:text-rose-700 hover:border-rose-200 hover:bg-rose-50 transition-colors"
                 title="Sign out"
               >
                 <LogOut className="h-3 w-3" />
@@ -300,6 +329,21 @@ export default function HomePage() {
                   </button>
                 );
               })}
+              <button
+                onClick={() => {
+                  setTargetSubject(undefined);
+                  setTargetPrompt(undefined);
+                  setActiveModule("profile");
+                }}
+                className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 text-xs font-semibold transition-all ${
+                  activeModule === "profile"
+                    ? "bg-slate-900 text-white"
+                    : "text-slate-600 hover:bg-white hover:text-slate-900"
+                }`}
+              >
+                {MODULE_META.profile.icon}
+                {MODULE_META.profile.label}
+              </button>
             </nav>
 
             {/* Sub-Track Pill Switcher (e.g., 2nd MB / 3rd MB / Final MB or WACS / WACP / NPMCN) */}
@@ -387,6 +431,20 @@ export default function HomePage() {
             track={currentTrack}
             subTrack={currentSubTrack}
             onChanged={() => refreshDashboard(activeTrackId, activeSubTrackId)}
+          />
+        )}
+        {activeModule === "profile" && (
+          <ProfileView
+            tracks={tracks}
+            user={user}
+            onUserUpdated={(updated) => {
+              setUser(updated);
+              setActiveTrackId(updated.active_track);
+              setActiveSubTrackId(updated.active_sub_track);
+              refreshDashboard(updated.active_track, updated.active_sub_track);
+            }}
+            onLaunchTarget={handleLaunchTarget}
+            onSignOut={handleSignOut}
           />
         )}
       </main>
