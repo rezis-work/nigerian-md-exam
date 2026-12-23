@@ -452,16 +452,16 @@
     "title": "Orthopaedics & Trauma: Open Fractures, Wrist/Forearm Eponyms, Compartment Syndrome & Osteomyelitis",
     "source_citation": "Badoe's Surgery / Apley's System of Orthopaedics",
     "exam_tracks": [
-      "mdcn",
       "mbbs",
+      "mdcn",
       "primaries"
     ],
     "sub_tracks": [
-      "mdcn_medical",
       "mbbs_final",
+      "mdcn_medical",
       "primary_wacs"
     ],
-    "subject": "Surgery",
+    "subject": "Orthopaedics & Trauma",
     "subtopic": "Open Fractures, Colles/Smith/Monteggia/Galeazzi, Compartment Syndrome & SCD Osteomyelitis",
     "source_authority": "west_african_text",
     "nigeria_vs_international_note": "In Nigerian children with Sickle Cell Disease (HbSS), Salmonella spp. (alongside Staph. aureus) is the classic causative organism of Acute Osteomyelitis—always include anti-Salmonella coverage (IV Ceftriaxone/Ciprofloxacin)!",
@@ -492,14 +492,14 @@
     "title": "Ophthalmology & ENT High-Yield (MDCN & MBBS): Red Eye, Glaucoma, Epistaxis & Deep Neck Infections",
     "source_citation": "FMOH Nigeria Eye/ENT Manual / Kanski / Dhingra ENT",
     "exam_tracks": [
-      "mdcn",
-      "mbbs"
+      "mbbs",
+      "mdcn"
     ],
     "sub_tracks": [
-      "mdcn_medical",
-      "mbbs_final"
+      "mbbs_final",
+      "mdcn_medical"
     ],
-    "subject": "Surgery",
+    "subject": "Ophthalmology & ENT",
     "subtopic": "Acute Glaucoma, Red Eye, Cataract, Trachoma, Epistaxis, Otitis & Quinsy",
     "source_authority": "curated_note",
     "nigeria_vs_international_note": "NEVER prescribe topical steroid eye drops for an undiagnosed red eye before fluorescein staining rules out Herpes Simplex dendritic corneal ulcer (steroids cause catastrophic corneal perforation)!",
@@ -739,14 +739,14 @@
     "title": "Psychiatry: Depression, Bipolar Disorder, Suicide Risk Assessment & Anxiety Disorders",
     "source_citation": "DSM-5 / ICD-11 / Nigerian Psychiatric Association Clinical Manual",
     "exam_tracks": [
-      "mdcn",
-      "mbbs"
+      "mbbs",
+      "mdcn"
     ],
     "sub_tracks": [
-      "mdcn_medical",
-      "mbbs_final"
+      "mbbs_final",
+      "mdcn_medical"
     ],
-    "subject": "Internal Medicine",
+    "subject": "Psychiatry",
     "subtopic": "Major Depression, Bipolar/Lithium, Suicide Risk & Anxiety",
     "source_authority": "curated_note",
     "nigeria_vs_international_note": "NEVER omit a direct, empathetic Suicide Risk Assessment in any depressed or hopeless patient during MDCN/MBBS OSCE—asking directly does NOT plant the idea and is a mandatory safety gate!",
@@ -757,14 +757,14 @@
     "title": "Psychiatry: Schizophrenia, Antipsychotics/NMS, Substance Use (Wernicke's) & Delirium vs Dementia",
     "source_citation": "DSM-5 / ICD-11 / FMOH Mental Health Guidelines",
     "exam_tracks": [
-      "mdcn",
-      "mbbs"
+      "mbbs",
+      "mdcn"
     ],
     "sub_tracks": [
-      "mdcn_medical",
-      "mbbs_final"
+      "mbbs_final",
+      "mdcn_medical"
     ],
-    "subject": "Internal Medicine",
+    "subject": "Psychiatry",
     "subtopic": "Schizophrenia, NMS vs EPS, Alcohol Withdrawal/Wernicke's & Delirium",
     "source_authority": "curated_note",
     "nigeria_vs_international_note": "In any malnourished or chronic alcohol-use patient presenting with confusion or hypoglycaemia, ALWAYS administer IV Thiamine (Vitamin B1) BEFORE IV Dextrose to prevent precipitating acute Wernicke's Encephalopathy!",
@@ -1042,14 +1042,14 @@
     "source_citation": "Marshall Clinical Chemistry / FMOH Nigeria Lab Diagnostics / 3rd MB Chemical Pathology",
     "exam_tracks": [
       "mbbs",
-      "primaries",
-      "mdcn"
+      "mdcn",
+      "primaries"
     ],
     "sub_tracks": [
       "mbbs_3rd",
-      "primary_wacp",
+      "mdcn_medical",
       "primary_npmcn",
-      "mdcn_medical"
+      "primary_wacp"
     ],
     "subject": "Chemical Pathology",
     "subtopic": "LFTs, Renal Function, ABG/Anion Gap, Calcium/PTH & Cardiac Biomarkers",
@@ -1063,14 +1063,14 @@
     "source_citation": "Marshall Clinical Chemistry / 3rd MB & WACP Chemical Pathology",
     "exam_tracks": [
       "mbbs",
-      "primaries",
-      "mdcn"
+      "mdcn",
+      "primaries"
     ],
     "sub_tracks": [
       "mbbs_3rd",
-      "primary_wacp",
+      "mdcn_medical",
       "primary_npmcn",
-      "mdcn_medical"
+      "primary_wacp"
     ],
     "subject": "Chemical Pathology",
     "subtopic": "Thyroid/Adrenal Dynamic Tests, Dyslipidaemia, Tumour Markers & CSF/Ascites Chemistry",
@@ -1084,14 +1084,14 @@
     "source_citation": "Hoffbrand's Essential Haematology / 3rd MB Haematology & Blood Transfusion",
     "exam_tracks": [
       "mbbs",
-      "primaries",
-      "mdcn"
+      "mdcn",
+      "primaries"
     ],
     "sub_tracks": [
       "mbbs_3rd",
-      "primary_wacp",
+      "mdcn_medical",
       "primary_npmcn",
-      "mdcn_medical"
+      "primary_wacp"
     ],
     "subject": "Haematology",
     "subtopic": "Microcytic/Macrocytic/Haemolytic Anaemias, Sickle Cell Lab Diagnosis & G6PD",
@@ -1105,14 +1105,14 @@
     "source_citation": "Hoffbrand's Essential Haematology / Nigerian National Blood Transfusion Service (NBTS)",
     "exam_tracks": [
       "mbbs",
-      "primaries",
-      "mdcn"
+      "mdcn",
+      "primaries"
     ],
     "sub_tracks": [
       "mbbs_3rd",
-      "primary_wacp",
+      "mdcn_medical",
       "primary_npmcn",
-      "mdcn_medical"
+      "primary_wacp"
     ],
     "subject": "Haematology",
     "subtopic": "Coagulation Disorders, DIC, TTP vs ITP, Leukaemias & Safe Blood Transfusion",
@@ -1211,5 +1211,81 @@
     "source_authority": "west_african_text",
     "nigeria_vs_international_note": "CRITICAL MDCN Dental Safety Rule: An avulsed PERMANENT tooth should be handled by the CROWN only, stored in cold milk/HBSS/saliva, and REPLANTED IMMEDIATELY (best <30 min); an avulsed PRIMARY (milk) tooth must NEVER be replanted (risk of damaging the underlying permanent successor bud)!",
     "content": "TOOTH ERUPTION CHRONOLOGY: - Primary (Deciduous — 20 teeth): First to erupt = Mandibular Central Incisor (6–8 months); all 20 erupted by 24–30 months. - Permanent (32 teeth): First to erupt = First Permanent Molar ('6-year molar') & Mandibular Central Incisor at 6 years; Maxillary Canine erupts late (11–12y -> commonly impacted); Third molars (17–21y). PAEDIATRIC CARIES & PULP THERAPY: Early Childhood Caries (ECC / Nursing Bottle Caries) classically affects maxillary anterior incisors & first molars while SPARING mandibular incisors (protected by tongue & submandibular saliva!). Vital primary molar with carious pulp exposure (no furcation radiolucency/mobility) -> Pulpotomy (remove coronal pulp only; dress radicular stumps with Ferric Sulfate, MTA, or Formocresol + Stainless Steel Crown). Necrotic/abscessed primary molar -> Pulpectomy (resorbable ZOE/Vitapex paste — NEVER gutta-percha!) or Extraction + Space Maintainer (Band-and-Loop for single premature primary molar loss!). PAEDIATRIC DENTAL TRAUMA: - Avulsed PERMANENT tooth: Hold by CROWN (never touch root PDL cells!), gently rinse with saline/milk, replant immediately & apply flexible splint for 2 weeks + Tetanus check + Doxycycline/Amoxicillin + RCT (if closed apex, start within 7–10 days). Best storage media: HBSS > Cold Milk > Saliva/Saline (NEVER store dry or in tap water!). - Avulsed PRIMARY tooth: NEVER REPLANT (damages underlying permanent tooth germ -> Turner's hypoplasia!). ORTHODONTICS & CLEFT CARE: Angle's Classification (based on mesiobuccal cusp of maxillary 1st permanent molar relative to buccal groove of mandibular 1st permanent molar): Class I (normal molar relationship, crowding/spacing), Class II Div 1 (distocclusion, proclined upper incisors, ↑overjet — high incisor trauma risk!), Class II Div 2 (retroclined upper central incisors, deep overbite), Class III (mesiocclusion, reverse overjet/underbite). Cleft Lip & Palate Repair Timing: Cleft Lip = Rule of 10s (10 weeks old, 10 lbs / ~4.5 kg weight, Hb >=10 g/dL); Cleft Palate = 9–18 months (before speech development!). PREVENTIVE DENTISTRY: Optimal community water fluoride = 0.7–1.0 ppm (>1.5–2 ppm causes dental fluorosis/mottling); Pit & fissure sealants on newly erupted permanent molars; Tell-Show-Do behavioural management."
+  },
+  {
+    "id": "doc-derm-nigeria-complete",
+    "title": "Nigerian & Tropical Dermatology: SJS/TEN, Leprosy, Blistering Diseases, Mycoses & Kaposi Sarcoma",
+    "subject": "Dermatology",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_final"
+    ],
+    "source_authority": "fmoh_nstg",
+    "content": "NIGERIAN & TROPICAL DERMATOLOGY HIGH-YIELD (MDCN & FINAL MB)\n\n1. SEVERE CUTANEOUS ADVERSE DRUG REACTIONS (SJS / TEN):\n- Common triggers in Nigeria: Cotrimoxazole (Septrin), Sulfadoxine-Pyrimethamine (Fansidar), Nevirapine, Carbamazepine, Phenytoin, Allopurinol, NSAIDs (Piroxicam).\n- Classification by epidermal detachment (% Body Surface Area): Stevens-Johnson Syndrome (SJS) <10% BSA; SJS/TEN Overlap 10–30% BSA; Toxic Epidermal Necrolysis (TEN) >30% BSA.\n- Classic signs: Prodromal fever/malaise, atypical target lesions, painful haemorrhagic mucosal erosions (oral, ocular, genital), POSITIVE Nikolsky sign (epidermal sloughing with lateral pressure).\n- Management: IMMEDIATE withdrawal of offending drug (most important intervention), treat in Burns/ICU unit, aggressive IV fluid & electrolyte resuscitation, sterile non-adherent dressings, URGENT Ophthalmology review (prevent symblepharon & blindness), SCORTEN prognosis score. Avoid routine prophylactic systemic antibiotics unless sepsis develops.\n\n2. LEPROSY (HANSEN'S DISEASE — Mycobacterium leprae):\n- Cardinal diagnostic signs (WHO/FMOH Nigeria): (1) Hypopigmented or reddish skin patch with DEFINITE LOSS OF SENSATION (temperature/pain/light touch); (2) Thickened peripheral nerve (ulnar, common peroneal, greater auricular, posterior tibial) with sensory/motor loss (claw hand, foot drop); (3) Acid-fast bacilli (AFB) on slit-skin smear.\n- WHO Operational Classification & Multi-Drug Therapy (MDT):\n  * Paucibacillary (PB: <=5 skin lesions, negative slit-skin smear): Rifampicin (monthly supervised) + Dapsone (daily) for 6 months (WHO 2018 unified regimen also permits Clofazimine).\n  * Multibacillary (MB: >5 skin lesions or positive smear; lepromatous leonine facies, madarosis): Rifampicin + Clofazimine + Dapsone for 12 months.\n- Lepra Reactions (NEVER stop MDT during reactions!):\n  * Type 1 (Reversal reaction — Type IV cell-mediated, borderline leprosy): Acute inflammation of existing patches + acute neuritis -> Treat with Oral Prednisolone.\n  * Type 2 (Erythema Nodosum Leprosum / ENL — Type III immune complex, lepromatous leprosy): Tender red nodules, fever, iridocyclitis, orchitis -> Treat with Prednisolone, Clofazimine, or Thalidomide (strictly contraindicated in pregnancy — teratogenic).\n\n3. AUTOIMMUNE BLISTERING DISORDERS:\n- Pemphigus Vulgaris: Autoantibodies against Desmoglein 1 & 3 (intraepidermal acantholysis). Flaccid bullae that rupture easily leaving painful erosions, PROMINENT ORAL MUCOSAL involvement, POSITIVE Nikolsky sign. Direct immunofluorescence (DIF): intercellular 'chicken-wire' IgG.\n- Bullous Pemphigoid: Elderly patients, autoantibodies against hemidesmosomes (BP180/BP230, subepidermal). TENSE pruritic bullae, oral mucosa usually SPARED, NEGATIVE Nikolsky sign. DIF: linear IgG/C3 along basement membrane zone.\n\n4. SUPERFICIAL FUNGAL INFECTIONS, ECZEMA, PSORIASIS & INFESTATIONS:\n- Tinea Capitis (children — Trichophyton tonsurans / Microsporum): Scaly alopecia, black dots, or boggy inflammatory Kerion -> MUST treat with SYSTEMIC antifungals (Oral Griseofulvin or Terbinafine for 6–8 weeks; topical creams alone fail to penetrate hair shaft).\n- Pityriasis Versicolor (Malassezia furfur): Hypo/hyperpigmented finely scaly macules on upper trunk; KOH mount shows 'spaghetti and meatballs' hyphae & spores -> Topical Selenium sulfide / Ketoconazole shampoo.\n- Psoriasis: Well-demarcated erythematous plaques with silvery-white scales on extensors (elbows/knees); Auspitz sign (pinpoint bleeding on scraping scale), Koebner phenomenon (lesions at sites of trauma), nail pitting, psoriatic arthritis. First-line: topical potent corticosteroids + vitamin D analogues (Calcipotriol).\n- Scabies (Sarcoptes scabiei): Intense nocturnal pruritus, burrows in interdigital web spaces, wrists, axillae, genitalia -> 5% Permethrin cream (whole body neck-down, repeat in 7 days) or Oral Ivermectin (especially in crusted/Norwegian scabies); treat ALL household contacts simultaneously.\n\n5. TROPICAL & HIV-ASSOCIATED SKIN CONDITIONS IN NIGERIA:\n- Onchocerciasis (Onchocerca volvulus, Simulium blackfly): Severe pruritus, 'leopard skin' depigmentation on shins, lizard skin, subcutaneous nodules, river blindness -> Oral Ivermectin (Mectizan) every 6–12 months.\n- Buruli Ulcer (Mycobacterium ulcerans): Painless undermined necrotic ulcer on limbs in riverine areas -> Oral Rifampicin + Clarithromycin for 8 weeks + surgical debridement/skin grafting.\n- Kaposi Sarcoma (HHV-8 in advanced HIV): Violaceous/purple plaques or nodules on skin, hard palate, lymph nodes -> Start cART immediately (+/- liposomal doxorubicin/paclitaxel for visceral/extensive disease)."
+  },
+  {
+    "id": "doc-anaesth-critical-care",
+    "title": "Anaesthesia, Airway Management & Critical Care: ASA, Mallampati, RSI, LAST, Malignant Hyperthermia & ICU Shock",
+    "subject": "Anaesthesia & Critical Care",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_final",
+      "primary_wacs"
+    ],
+    "source_authority": "west_african_text",
+    "content": "ANAESTHESIA, AIRWAY & CRITICAL CARE HIGH-YIELD (MDCN, FINAL MB & WACS PRIMARIES)\n\n1. PRE-OPERATIVE ASSESSMENT & ASA PHYSICAL STATUS:\n- ASA I: Normal healthy patient.\n- ASA II: Mild systemic disease without functional limitation (well-controlled HTN/DM, pregnancy, BMI 30–39, current smoker).\n- ASA III: Severe systemic disease with substantive functional limitation (poorly controlled DM/HTN, COPD, ESRD on dialysis, prior MI >3 months).\n- ASA IV: Severe systemic disease that is a constant threat to life (recent MI/CVA <3 months, ongoing cardiac ischaemia, sepsis, severe valvular dysfunction).\n- ASA V: Moribund patient not expected to survive without operation (ruptured AAA, massive trauma).\n- ASA VI: Brain-dead organ donor. Suffix 'E' denotes Emergency surgery.\n- Fasting guidelines (NPO): Clear fluids 2 hours; Breast milk 4 hours; Infant formula / light meal 6 hours; Fried/fatty meal 8 hours.\n\n2. AIRWAY ASSESSMENT & RAPID SEQUENCE INDUCTION (RSI):\n- Modified Mallampati Score (seated, mouth wide open, tongue protruded without phonation): Class I (soft palate, fauces, uvula, pillars visible); Class II (soft palate, fauces, uvula); Class III (soft palate, base of uvula only); Class IV (hard palate only — predicts difficult intubation).\n- Other difficult airway predictors (LEMON): Thyromental distance <6 cm (<3 fingerbreadths), inter-incisor gap <3 cm, limited neck extension, morbid obesity, Ludwig's angina / retrosternal goitre.\n- Rapid Sequence Induction (RSI — for full stomach, emergency caesarean, intestinal obstruction, trauma): Pre-oxygenate 100% O2 for 3–5 min -> Induction agent (Propofol/Ketamine/Etomidate) + rapid-onset paralytic (Suxamethonium 1–1.5 mg/kg OR Rocuronium 1.2 mg/kg) -> NO bag-mask ventilation -> Endotracheal intubation -> Confirm placement via CONTINUOUS WAVEFORM CAPNOGRAPHY (gold standard, EtCO2).\n- Suxamethonium (Succinylcholine) absolute contraindications: Hyperkalaemia (K+ >5.5 mmol/L), severe burns (>24–48h post-burn), crush injury/denervation/spinal cord injury, personal/family history of Malignant Hyperthermia, pseudocholinesterase deficiency.\n\n3. LOCAL ANAESTHETIC SYSTEMIC TOXICITY (LAST):\n- Maximum safe doses: Lidocaine plain 3–4.5 mg/kg; Lidocaine with adrenaline 7 mg/kg; Bupivacaine 2 mg/kg (most cardiotoxic — causes refractory ventricular arrhythmias!).\n- Early CNS signs: Circumoral numbness, metallic taste, tinnitus, slurred speech, agitation -> Generalized tonic-clonic seizures -> Cardiovascular collapse/asystole.\n- Emergency treatment: STOP injection immediately, 100% O2 + airway protection, Benzodiazepines for seizures (avoid Propofol in cardiovascular instability), AND IV 20% INTRALIPID (Lipid Emulsion) bolus 1.5 mL/kg over 1 min followed by infusion 0.25 mL/kg/min.\n\n4. MALIGNANT HYPERTHERMIA (MH):\n- Autosomal dominant RYR1 (ryanodine receptor) mutation triggered by VOLATILE anaesthetics (Halothane, Sevoflurane, Isoflurane) and SUXAMETHONIUM.\n- Earliest reliable sign: UNEXPLAINED RAPID RISE IN END-TIDAL CO2 (EtCO2), followed by masseter muscle spasm, tachycardia, generalized rigidity, hyperkalaemia, metabolic acidosis, rhabdomyolysis, and late severe hyperthermia (>40 °C).\n- Definitive antidote: IV DANTROLENE SODIUM 2.5 mg/kg bolus (blocks Ca2+ release from sarcoplasmic reticulum), immediately stop triggers, hyperventilate with 100% O2, active cooling, treat hyperkalaemia.\n\n5. SPINAL (SUBARACHNOID) ANAESTHESIA & CRITICAL CARE:\n- Spinal block complications: Hypotension (sympathetic blockade -> IV crystalloid + Ephedrine/Phenylephrine + left lateral tilt in pregnancy), Post-Dural Puncture Headache (PDPH — positional, worse upright, better supine -> hydration, caffeine, autologous epidural blood patch), High/Total Spinal (apnoea, bradycardia, loss of consciousness -> immediate intubation + vasopressors).\n- Critical Care Shock Classification & Vasopressors:\n  * Septic shock (distributive, warm peripheries early, low SVR): 30 mL/kg balanced crystalloid + first-line vasopressor NORADRENALINE (Norepinephrine) targeting MAP >=65 mmHg + broad-spectrum IV antibiotics within 1 hour.\n  * Anaphylactic shock: IM Adrenaline 0.5 mg (1:1000) anterolateral thigh.\n  * ARDS Ventilation (Berlin Criteria: PaO2/FiO2 <=300 mmHg, bilateral opacities, non-cardiogenic): Lung-protective low tidal volume 6 mL/kg predicted body weight, plateau pressure <=30 cmH2O, adequate PEEP, prone positioning for severe ARDS."
+  },
+  {
+    "id": "doc-radiology-imaging-principles",
+    "title": "Diagnostic Radiology & Imaging Principles: CXR, Acute Abdomen X-Ray, Head CT, FAST Ultrasound & Safety",
+    "subject": "Radiology & Imaging",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_final"
+    ],
+    "source_authority": "west_african_text",
+    "content": "DIAGNOSTIC RADIOLOGY & IMAGING PRINCIPLES (MDCN & FINAL MB)\n\n1. SYSTEMATIC CHEST X-RAY (CXR) INTERPRETATION (RIPE + ABCDE):\n- Technical quality (RIPE): Rotation (clavicular heads equidistant from spinous processes), Inspiration (5–7 anterior ribs or 9–10 posterior ribs above diaphragm), Projection (PA vs AP — AP magnifies heart!), Exposure (thoracic spine barely visible behind heart).\n- Cardiomegaly: Cardiothoracic Ratio (CTR) >0.50 on an erect PA film.\n- Classic Nigerian CXR Patterns:\n  * Tension Pneumothorax: Hyperlucent hemithorax, absent lung markings beyond visceral pleural edge, contralateral mediastinal & tracheal shift, depressed hemidiaphragm (CLINICAL diagnosis — do NOT delay needle decompression for CXR!).\n  * Pleural Effusion: Homogeneous basal opacity with concave upper border (Ellis meniscus sign) obliterating costophrenic angle.\n  * Pulmonary TB: Upper lobe cavitary infiltrates (post-primary), hilar lymphadenopathy (primary), or uniform 1–2 mm 'millet seed' nodules throughout both lungs (Miliary TB).\n  * Acute Pulmonary Oedema (LVF — ABCDE): Alveolar 'bat-wing' shadowing, Kerley B lines (short horizontal septal lines at lung bases), Cardiomegaly, upper lobe venous Diversion, pleural Effusions.\n  * Silhouette Sign: Loss of right heart border = Right Middle Lobe consolidation; loss of left heart border = Lingula; loss of hemidiaphragm = Lower lobe.\n\n2. ACUTE ABDOMEN X-RAY & GI IMAGING:\n- Pneumoperitoneum (perforated viscus — e.g., typhoid ileal perforation or perforated peptic ulcer): Crescent of FREE AIR UNDER THE RIGHT HEMIDIAPHRAGM on an ERECT CHEST X-RAY (most sensitive plain film; Rigler's double-wall sign on supine AXR).\n- Small Bowel Obstruction (SBO) vs Large Bowel Obstruction (LBO):\n  * SBO: CENTRAL dilated loops (>3 cm), valvulae conniventes completely crossing the lumen ('stacked coins' / concertina appearance), multiple step-ladder air-fluid levels on erect AXR.\n  * LBO: PERIPHERAL dilated loops (>6 cm; caecum >9 cm = high perforation risk!), haustra crossing only partially across lumen.\n- Sigmoid Volvulus: Huge dilated inverted-U bowel loop arising from pelvis toward RUQ ('coffee-bean' / omega sign).\n- Intussusception (infants): Ultrasound is gold standard — 'target / doughnut sign' (transverse) and 'pseudokidney sign' (longitudinal); air or hydrostatic enema is both diagnostic and therapeutic unless peritonitis is present.\n\n3. NEUROIMAGING — NON-CONTRAST CT HEAD IN TRAUMA & STROKE:\n- Acute blood appears HYPERDENSE (bright white) on non-contrast CT head — FIRST-LINE emergency test in acute stroke (rules out haemorrhage before thrombolysis) and head trauma.\n- Extradural (Epidural) Haematoma (EDH): BICONVEX (lentiform) hyperdensity that DOES NOT cross suture lines; classically Middle Meningeal Artery rupture after temporal bone fracture (pterion) with 'lucid interval'.\n- Subdural Haematoma (SDH): CONCAVE (crescent-shaped) hyperdensity (acute) or hypodensity (chronic) that CROSSES suture lines but NOT the falx/tentorium; bridging cortical vein tear (elderly, alcoholics, anticoagulated).\n- Subarachnoid Haemorrhage (SAH): Hyperdense blood filling basal cisterns ('star sign') and Sylvian fissures; ruptured berry aneurysm (AComA #1).\n\n4. ULTRASOUND (eFAST), MRI & CONTRAST / RADIATION SAFETY:\n- eFAST (Extended Focused Assessment with Sonography for Trauma): Rapid bedside scan of 4 abdominal/cardiac windows (Hepatorenal/Morison's pouch — most dependent site supine, Splenorenal, Pelvic/Pouch of Douglas, Subxiphoid pericardial) + bilateral anterior chest for pneumothorax/haemothorax.\n- Ultrasound & MRI use NO ionizing radiation (preferred in pregnancy and children). MRI contraindications: non-MRI-conditional pacemakers, cochlear implants, metallic intraocular foreign bodies, ferromagnetic aneurysm clips.\n- IV Iodinated Contrast Nephropathy (CIN): High risk in eGFR <30–45 mL/min, diabetes, dehydration -> Pre-hydrate with IV 0.9% Normal Saline, hold Metformin for 48 hours if eGFR reduced (lactic acidosis risk). Gadolinium (MRI contrast) in severe renal failure (eGFR <30) risks Nephrogenic Systemic Fibrosis (NSF)."
+  },
+  {
+    "id": "doc-dental-preventive-perio",
+    "title": "Preventive Dentistry, Community Oral Health & Periodontology (MDCN Dental BDS)",
+    "subject": "Preventive Dentistry & Periodontology",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "source_authority": "west_african_text",
+    "content": "PREVENTIVE DENTISTRY, COMMUNITY ORAL HEALTH & PERIODONTOLOGY (MDCN DENTAL)\n\n1. DENTAL PLAQUE BIOFILM & PERIODONTAL DISEASE CLASSIFICATION:\n- Dental Plaque: Organized microbial biofilm embedded in extracellular polysaccharide matrix. Supragingival plaque (aerobic Gram-positive cocci: Streptococcus mutans, S. sanguinis) -> caries & gingivitis. Subgingival plaque (anaerobic Gram-negative rods & spirochaetes — 'Red Complex': Porphyromonas gingivalis, Tannerella forsythia, Treponema denticola) -> periodontitis.\n- Gingivitis vs Periodontitis:\n  * Plaque-induced Gingivitis: Reversible inflammation limited to gingiva (erythema, oedema, bleeding on probing), NO clinical attachment loss (CAL), NO alveolar bone loss on radiograph.\n  * Periodontitis: Irreversible destruction of periodontal ligament and alveolar bone (CAL >=1–2 mm, periodontal pockets >=4 mm, radiographic horizontal/vertical bone loss, tooth mobility). Classified by 2017 AAP/EFP system into Stages I–IV (severity/complexity) and Grades A–C (rate of progression; modified by smoking and HbA1c in diabetes).\n- Necrotizing Ulcerative Gingivitis (NUG / Vincent's infection): Painful punched-out necrotic interdental papillae, spontaneous bleeding, fetid halitosis (Borrelia vincentii + Fusobacterium) -> Associated with malnutrition, HIV, stress -> Debridement + Oral Metronidazole + Chlorhexidine mouthwash + nutritional support (critical in Nigeria to prevent progression to Noma / Cancrum Oris!).\n\n2. PERIODONTAL MANAGEMENT:\n- Phase I (Cause-Related / Non-Surgical Therapy): Oral hygiene instruction (Modified Bass brushing technique + interdental flossing/brushes), risk factor control (smoking cessation, glycaemic control), Scaling and Root Planing (SRP), 0.12–0.2% Chlorhexidine gluconate mouthwash (short-term; side effects: brown tooth staining, altered taste, supragingival calculus).\n- Phase II (Surgical): Open flap debridement, guided tissue regeneration (GTR), osseous surgery for residual deep pockets (>=6 mm).\n- Drug-Induced Gingival Overgrowth (classic MDCN exam triad): Phenytoin, Cyclosporine, and Calcium Channel Blockers (Nifedipine, Amlodipine).\n\n3. PREVENTIVE DENTISTRY & FLUORIDE PROTOCOLS:\n- Levels of Prevention: Primary (water fluoridation, pit & fissure sealants, diet counselling, oral hygiene); Secondary (early caries detection/restoration, SRP); Tertiary (prostheses, implants, rehabilitation).\n- Optimal community water fluoridation level: 0.7–1.0 ppm (parts per million). Mechanism: converts hydroxyapatite to acid-resistant fluorapatite, enhances remineralization, inhibits bacterial enolase.\n- Excess systemic fluoride (>2 ppm during tooth development) causes Dental Fluorosis (mottled enamel); acute fluoride toxicity probable toxic dose = 5 mg F/kg (first aid: milk/calcium to bind fluoride).\n- Pit and Fissure Sealants: Most effective preventive measure for occlusal pits/fissures of newly erupted first permanent molars.\n\n4. EPIDEMIOLOGICAL ORAL HEALTH INDICES & ORAL CANCER SCREENING:\n- DMFT Index (Klein, Palmer & Knutson): Decayed, Missing, Filled permanent Teeth (max score 28 or 32; primary teeth = dmft). Measures cumulative lifetime caries experience.\n- OHI-S (Simplified Oral Hygiene Index — Greene & Vermillion): Debris Index (DI-S) + Calculus Index (CI-S) on 6 index teeth (16, 11, 26, 36, 31, 46).\n- CPITN / CPI (Community Periodontal Index): Uses WHO periodontal probe (0.5 mm ball tip, 3.5–5.5 mm black band); codes 0 (healthy) to 4 (pocket >=6 mm).\n- Oral Cancer Screening: Major risk factors (tobacco smoking/chewing, alcohol synergy, betel quid, HPV-16). Potentially malignant disorders: Erythroplakia (highest malignant transformation risk!), non-homogeneous Leukoplakia, Oral Submucous Fibrosis. Any unexplained oral ulcer persisting >2 weeks MUST be biopsied to rule out Oral Squamous Cell Carcinoma (lateral border of tongue & floor of mouth most common)."
+  },
+  {
+    "id": "doc-mdcn-ethics-jurisprudence",
+    "title": "MDCN Code of Medical Ethics, Clinical Governance, Negligence & Medical Jurisprudence in Nigeria",
+    "subject": "Medical Ethics & Jurisprudence",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mdcn_dental",
+      "mbbs_final"
+    ],
+    "source_authority": "mdcn_ethics",
+    "content": "MDCN CODE OF MEDICAL ETHICS & MEDICAL JURISPRUDENCE IN NIGERIA (RED BOOK)\n\n1. FOUR PILLARS OF BIOMEDICAL ETHICS (BEAUCHAMP & CHILDRESS):\n- Autonomy: Respecting a competent adult patient's right to make informed decisions about their own body — including refusing life-saving treatment (e.g., adult Jehovah's Witness refusing blood transfusion after full explanation of death risk).\n- Beneficence: Acting in the patient's best clinical interest.\n- Non-Maleficence ('Primum non nocere'): Do no harm — avoiding negligent, incompetent, or futile harmful interventions.\n- Justice: Fair, equitable allocation of healthcare resources without discrimination.\n\n2. INFORMED CONSENT & CAPACITY IN NIGERIA:\n- Valid Informed Consent requires 3 elements: (1) Competence/Capacity (understand, retain, weigh information, and communicate a decision), (2) Voluntariness (free from coercion), and (3) Full Disclosure (diagnosis, proposed procedure, material risks, benefits, and alternatives including doing nothing).\n- Emergencies (Doctrine of Necessity): When an unconscious or incapacitated patient faces imminent death or permanent disability and no legal surrogate is immediately available, the doctor acts in their best interest to save life.\n- Children & Blood Transfusion (Supreme Court of Nigeria — Esabunor v. Faweya, 2019): While a competent adult may refuse blood transfusion on religious grounds, parents CANNOT refuse life-saving blood transfusion for a minor; the doctor must seek an emergency court order / act under parens patriae to save the child's life!\n\n3. CONFIDENTIALITY & LAWFUL EXCEPTIONS:\n- Patient medical information is strictly confidential even after death.\n- Statutory/Ethical Exceptions where disclosure is permitted/required in Nigeria:\n  * Express written consent of the patient.\n  * Notifiable infectious diseases (Lassa fever, Cholera, Yellow Fever, CSM, Ebola — mandatory IDSR reporting to NCDC/State Epidemiologist).\n  * Statutory gunshot wound / violent crime reporting (Compulsory Treatment and Care for Victims of Gunshot Act 2017 — CRITICAL NIGERIAN LAW: hospitals MUST treat gunshot victims IMMEDIATELY WITHOUT demanding a police report first, then notify police within 2 hours of commencing treatment!).\n  * Order of a competent Court of Law (subpoena).\n  * Overriding public interest / imminent serious harm to an identifiable third party (e.g., HIV-positive patient refusing partner disclosure despite counselling).\n\n4. MEDICAL NEGLIGENCE, VICARIOUS LIABILITY & MDCN DISCIPLINARY TRIBUNAL:\n- Four legal elements required to prove Medical Negligence (4 D's): (1) Duty of care owed, (2) Dereliction/Breach of standard of care (Bolam test & Bolitho logical-basis test), (3) Direct Causation (but-for test), (4) Damages/Harm suffered.\n- Res Ipsa Loquitur ('the thing speaks for itself'): Burden shifts to the doctor when harm obviously implies negligence (e.g., retained surgical sponge/instrument, wrong-site surgery).\n- Vicarious Liability: Hospital/employer is legally liable for negligent acts of its employed doctors/nurses committed in the course of employment.\n- MDCN Disciplinary Process: Investigative Panel (preliminary inquiry) -> Medical and Dental Practitioners Disciplinary Tribunal (MDPDT — status of a High Court; appeals go directly to the Court of Appeal). Sanctions: Admonition, Suspension (up to 6 months), or Erasure (striking name off the Medical Register).\n\n5. BREAKING BAD NEWS (SPIKES), DEATH CERTIFICATION & NIGERIAN ABORTION LAW:\n- SPIKES Protocol: Setting up -> Perception -> Invitation -> Knowledge -> Emotions (empathy) -> Strategy & Summary.\n- Coroner's Cases (mandatory referral — DO NOT sign routine Medical Certificate of Cause of Death): Unnatural/violent deaths (RTA, homicide, suicide, poisoning), deaths within 24 hours of admission without clear diagnosis, perioperative/anaesthetic deaths, deaths in police/prison custody.\n- Nigerian Abortion Law (Criminal Code South / Penal Code North): Therapeutic termination of pregnancy is ONLY legally permitted to save the life of the mother (requiring corroboration by another senior practitioner); Criminal abortion is a felony."
   }
 ]

@@ -4149,5 +4149,119 @@
       }
     ],
     "model_summary": "Hold permanent tooth by CROWN ONLY (never scrub root!) -> Gently rinse with saline/milk -> Replant immediately (<30 min) or transport in COLD MILK / HBSS (never dry tissue!) -> Clinic: Flexible splint x 2 wks, check tetanus, antibiotics, soft diet, chlorhexidine & endodontic follow-up -> NEVER replant an avulsed PRIMARY (baby) tooth!"
+  },
+  {
+    "id": "osce-derm-sjs-cotrimoxazole-counsel",
+    "title": "Stevens-Johnson Syndrome (SJS) Drug Reaction Emergency & Patient Counselling",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_final"
+    ],
+    "station_type": "Emergency & Data",
+    "subject": "Dermatology",
+    "difficulty": "clinical",
+    "duration_seconds": 300,
+    "candidate_instructions": "You are the Medical Officer in A&E. A 29-year-old woman started Cotrimoxazole (Septrin) 10 days ago for a urinary tract infection. She presents with high fever, painful red eyes, haemorrhagic lip/oral ulcers, and blistering rash peeling off 8% of her trunk (positive Nikolsky sign). Take a focused drug/allergy history, explain the life-threatening diagnosis calmly, and outline your immediate emergency management and lifelong drug-avoidance safety plan.",
+    "patient_persona": "You are Chidinma, 29, terrified because your skin is peeling and your mouth and eyes burn badly. You took Septrin bought from a pharmacy 10 days ago. Ask: 'Doctor, should I finish my Septrin dose so the infection doesn't come back? Will I go blind?' Respond with relief when the doctor reassures you, stops the drug immediately, and explains eye specialist care.",
+    "checklist": [
+      {
+        "id": "c1",
+        "item": "Greets patient warmly, acknowledges severe pain/distress, and asks focused drug exposure timeline (Septrin/sulfonamides)",
+        "weight": 2,
+        "critical_safety": false
+      },
+      {
+        "id": "c2",
+        "item": "Clearly identifies Stevens-Johnson Syndrome (SJS) as a severe immune drug reaction",
+        "weight": 2,
+        "critical_safety": false
+      },
+      {
+        "id": "c3",
+        "item": "IMMEDIATELY stops Cotrimoxazole (Septrin) and warns NEVER to take sulfonamide drugs again (critical safety)",
+        "weight": 4,
+        "critical_safety": true
+      },
+      {
+        "id": "c4",
+        "item": "Initiates emergency hospital/Burns-unit supportive care: IV fluids, analgesia, sterile non-adherent wound dressings & infection monitoring",
+        "weight": 3,
+        "critical_safety": false
+      },
+      {
+        "id": "c5",
+        "item": "Requests URGENT Ophthalmology review to protect corneas and prevent blindness/symblepharon (critical safety)",
+        "weight": 4,
+        "critical_safety": true
+      },
+      {
+        "id": "c6",
+        "item": "Counsels on wearing a MedicAlert bracelet / carrying written allergy card and avoiding all sulfonamides (e.g., Fansidar)",
+        "weight": 2,
+        "critical_safety": false
+      }
+    ],
+    "examiner_viva_notes": "Failure to stop Cotrimoxazole immediately or failure to refer urgently to Ophthalmology in SJS with ocular involvement is a critical safety omission in MDCN OSCE."
+  },
+  {
+    "id": "osce-anaesth-preop-consent-airway",
+    "title": "Pre-Operative Anaesthesia Assessment, Fasting & Informed Consent (Elective Herniorrhaphy)",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_final"
+    ],
+    "station_type": "Counseling & Ethics",
+    "subject": "Anaesthesia & Critical Care",
+    "difficulty": "foundation",
+    "duration_seconds": 300,
+    "candidate_instructions": "You are assessing Mr. Ibrahim, a 52-year-old man with well-controlled hypertension (on Amlodipine) scheduled for elective right inguinal hernia repair tomorrow morning. Conduct a focused pre-anaesthetic evaluation (medical/allergy/airway/prior anaesthesia history), explain fasting rules, discuss Spinal vs General Anaesthesia risks/benefits, and obtain valid informed consent.",
+    "patient_persona": "You are Mr. Ibrahim, 52. You take Amlodipine 5 mg every morning for mild hypertension, have no drug allergies, and have never had surgery before. You are anxious about 'not waking up' if put to sleep. Ask: 'Can I drink water in the morning to swallow my blood pressure tablet? What are the risks of spinal injection?'",
+    "checklist": [
+      {
+        "id": "c1",
+        "item": "Introduces self, confirms identity/procedure, and takes focused pre-op history (medications, allergies, exercise tolerance, prior anaesthesia/family MH)",
+        "weight": 2,
+        "critical_safety": false
+      },
+      {
+        "id": "c2",
+        "item": "Performs airway assessment check (mouth opening/Mallampati, loose teeth/dentures, neck mobility) and assigns ASA Class II",
+        "weight": 3,
+        "critical_safety": false
+      },
+      {
+        "id": "c3",
+        "item": "Gives accurate fasting (NPO) instructions: no solid food for 6 hours, clear water permitted up to 2 hours pre-op — AND advises taking morning Amlodipine with a small sip of water (critical safety)",
+        "weight": 4,
+        "critical_safety": true
+      },
+      {
+        "id": "c4",
+        "item": "Explains Spinal vs General Anaesthesia clearly in plain language without jargon",
+        "weight": 2,
+        "critical_safety": false
+      },
+      {
+        "id": "c5",
+        "item": "Discloses material risks (hypotension, post-dural puncture headache, rare nerve injury/infection for spinal; sore throat, nausea, aspiration for GA) honestly (critical safety)",
+        "weight": 3,
+        "critical_safety": true
+      },
+      {
+        "id": "c6",
+        "item": "Checks patient understanding, answers fears empathetically, and confirms voluntary informed consent",
+        "weight": 2,
+        "critical_safety": false
+      }
+    ],
+    "examiner_viva_notes": "MDCN ethics & pre-op stations test structured ASA/airway assessment, safe fasting + antihypertensive continuation, and honest disclosure of material risks without coercion."
   }
 ]

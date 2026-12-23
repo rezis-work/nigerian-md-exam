@@ -4,16 +4,28 @@ import React from "react";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 
+export interface CitationPreview {
+  index: number;
+  title: string;
+  authority_label?: string;
+  source_authority?: string;
+  owner_id?: string;
+}
+
 interface Props {
   content: string;
   className?: string;
+  citations?: CitationPreview[];
+  showInlineCitations?: boolean;
   onCitationClick?: (citationIndex: number) => void;
 }
 
-const CITE_SPLIT_RE = /(\[\d+\])/g;
+const CITE_SPLIT_RE = /(\s*\[\d+\])/g;
 
 function decorateCitations(
   children: React.ReactNode,
+  citations: CitationPreview[] | undefined,
+  showInlineCitations: boolean,
   onCitationClick?: (citationIndex: number) => void
 ): React.ReactNode {
   return React.Children.map(children, (child) => {
@@ -21,25 +33,51 @@ function decorateCitations(
       if (!CITE_SPLIT_RE.test(child)) return child;
       const parts = child.split(CITE_SPLIT_RE);
       return parts.map((part, i) => {
-        const match = part.match(/^\[(\d+)\]$/);
+        const match = part.match(/^\s*\[(\d+)\]$/);
         if (!match) return part;
+        if (!showInlineCitations) return null;
         const num = Number(match[1]);
+        const meta = citations?.find((c) => c.index === num);
+        const tooltipLabel = meta
+          ? `${meta.title}${meta.authority_label ? ` • ${meta.authority_label}` : ""}`
+          : `Source reference [${num}] — click to view below`;
         return (
-          <button
-            key={i}
-            type="button"
-            onClick={() => onCitationClick?.(num)}
-            className="inline-flex items-center justify-center align-super text-[10px] font-bold leading-none min-w-[16px] h-[16px] px-1 mx-0.5 rounded-full bg-emerald-100 text-emerald-800 border border-emerald-200 hover:bg-emerald-600 hover:text-white transition-colors cursor-pointer"
-            title={`View reference [${num}]`}
-          >
-            {num}
-          </button>
+          <span key={i} className="relative inline-block group/cite align-baseline mx-0.5">
+            <button
+              type="button"
+              onClick={() => onCitationClick?.(num)}
+              className="inline-flex items-center justify-center align-super text-[10px] font-semibold leading-none min-w-[16px] h-[16px] px-1 rounded-md bg-slate-100 text-slate-600 border border-slate-200/90 hover:bg-emerald-600 hover:text-white hover:border-emerald-600 transition-colors cursor-pointer"
+              title={tooltipLabel}
+              aria-label={tooltipLabel}
+            >
+              {num}
+            </button>
+            <span
+              role="tooltip"
+              className="pointer-events-none opacity-0 group-hover/cite:opacity-100 transition-opacity duration-150 absolute bottom-full left-1/2 -translate-x-1/2 mb-1.5 z-40 w-60 max-w-[72vw] rounded-lg bg-slate-900 text-white px-2.5 py-2 text-[11px] leading-snug shadow-lg text-left"
+            >
+              <span className="block text-[9.5px] font-bold uppercase tracking-wider text-emerald-300">
+                Source [{num}]{meta?.authority_label ? ` • ${meta.authority_label}` : ""}
+              </span>
+              <span className="block font-medium text-white mt-0.5 line-clamp-2">
+                {meta ? meta.title : "Verified clinical guideline reference"}
+              </span>
+              <span className="block text-[10px] text-slate-300 mt-1">
+                Click to inspect full excerpt below
+              </span>
+            </span>
+          </span>
         );
       });
     }
     if (React.isValidElement<{ children?: React.ReactNode }>(child) && child.props.children) {
       return React.cloneElement(child, {
-        children: decorateCitations(child.props.children, onCitationClick),
+        children: decorateCitations(
+          child.props.children,
+          citations,
+          showInlineCitations,
+          onCitationClick
+        ),
       });
     }
     return child;
@@ -51,7 +89,13 @@ function normalizeMedicalMarkdown(raw: string): string {
   return (raw || "").replace(/^([ \t]*#{1,6})([A-Za-z])/gm, "$1 $2");
 }
 
-export function MarkdownRenderer({ content, className = "", onCitationClick }: Props) {
+export function MarkdownRenderer({
+  content,
+  className = "",
+  citations,
+  showInlineCitations = true,
+  onCitationClick,
+}: Props) {
   const normalized = normalizeMedicalMarkdown(content);
   return (
     <div className={`medical-prose text-[14.5px] text-slate-800 leading-[1.68] ${className}`}>
@@ -91,7 +135,7 @@ export function MarkdownRenderer({ content, className = "", onCitationClick }: P
           ),
           p: ({ children }) => (
             <p className="mb-3 last:mb-0 leading-[1.68]">
-              {decorateCitations(children, onCitationClick)}
+              {decorateCitations(children, citations, showInlineCitations, onCitationClick)}
             </p>
           ),
           ul: ({ children }) => (
@@ -104,17 +148,17 @@ export function MarkdownRenderer({ content, className = "", onCitationClick }: P
           ),
           li: ({ children }) => (
             <li className="leading-[1.62] pl-0.5">
-              {decorateCitations(children, onCitationClick)}
+              {decorateCitations(children, citations, showInlineCitations, onCitationClick)}
             </li>
           ),
           strong: ({ children }) => (
             <strong className="font-semibold text-slate-950">
-              {decorateCitations(children, onCitationClick)}
+              {decorateCitations(children, citations, showInlineCitations, onCitationClick)}
             </strong>
           ),
           blockquote: ({ children }) => (
             <blockquote className="border-l-4 border-emerald-500 bg-emerald-50/70 rounded-r-xl px-4 py-2.5 my-3 text-slate-800 text-[13.5px]">
-              {children}
+              {decorateCitations(children, citations, showInlineCitations, onCitationClick)}
             </blockquote>
           ),
           code: ({ children, className: codeCls }) => {
@@ -145,7 +189,7 @@ export function MarkdownRenderer({ content, className = "", onCitationClick }: P
           th: ({ children }) => <th className="px-3.5 py-2.5 text-left font-bold text-slate-900">{children}</th>,
           td: ({ children }) => (
             <td className="px-3.5 py-2.5 text-slate-700 align-top leading-relaxed">
-              {decorateCitations(children, onCitationClick)}
+              {decorateCitations(children, citations, showInlineCitations, onCitationClick)}
             </td>
           ),
           hr: () => <hr className="my-3.5 border-slate-200" />,

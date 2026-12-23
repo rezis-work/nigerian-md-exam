@@ -1455,5 +1455,84 @@
         "model_answer": "Entrance wound is smaller, round with inverted edges and an abrasion collar (plus soot/tattooing at close range), whereas Exit wound is larger, irregular with everted edges and no abrasion collar. Greenish discolouration of the right iliac fossa is the earliest external sign of putrefaction (~24–36h post-mortem) caused by caecal bacterial H2S forming sulfhaemoglobin."
       }
     ]
+  },
+  {
+    "id": "meq-final-psych-nms-suicide",
+    "title": "Final MB / MDCN Psychiatry MEQ: Acute Psychosis, Neuroleptic Malignant Syndrome & Suicide Risk",
+    "subject": "Psychiatry",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "vignette": "A 26-year-old man admitted to the psychiatric ward in Yaba for first-episode schizophrenia receives high-dose IM Haloperidol over 48 hours. On day 3 he develops fever of 40.2 °C, severe generalized 'lead-pipe' muscular rigidity, fluctuating BP (170/105 to 95/60 mmHg), diaphoresis, mutism, and serum Creatine Kinase (CK) of 18,500 U/L with dark tea-coloured urine.",
+    "total_marks": 16,
+    "parts": [
+      {
+        "id": "p1",
+        "prompt": "(a) State your immediate diagnosis, list the FOUR classic clinical features (FEVER), and explain the mechanism of his dark urine.",
+        "max_marks": 8
+      },
+      {
+        "id": "p2",
+        "prompt": "(b) Outline his immediate emergency management (including the TWO specific pharmacological agents) and differentiate this condition from Serotonin Syndrome.",
+        "max_marks": 8
+      }
+    ],
+    "model_answers": {
+      "p1": "Diagnosis: Neuroleptic Malignant Syndrome (NMS) — life-threatening idiosyncratic dopamine (D2) receptor blockade reaction to Haloperidol. Four classic features (FEVER): Fever (>38–40 °C), Encephalopathy (confusion/mutism/stupor), Vitals unstable (autonomic instability — labile BP, tachycardia, diaphoresis), Elevated enzymes (markedly raised CK) & Rigidity ('lead-pipe' rigidity). Dark tea-coloured urine: Myoglobinuria secondary to severe rhabdomyolysis from sustained muscle rigidity, putting him at high risk for Acute Kidney Injury (AKI).",
+      "p2": "Emergency management: (1) IMMEDIATELY STOP Haloperidol (and all dopamine antagonists); (2) Admit to ICU/HDU, airway/oxygen, aggressive IV crystalloid hydration to prevent myoglobinuric AKI & alkalinize urine if needed, active external cooling; (3) Specific drugs: Bromocriptine (central dopamine D2 agonist) and/or Dantrolene sodium (skeletal muscle relaxant inhibiting sarcoplasmic Ca2+ release) plus IV Benzodiazepines (Lorazepam) for agitation/rigidity. Differentiation from Serotonin Syndrome: Serotonin Syndrome has rapid onset (<24h after SSRIs/MAOI/Tramadol), HYPERREFLEXIA and inducible CLONUS (especially ankle clonus), and dilated pupils — whereas NMS evolves over days with LEAD-PIPE rigidity and HYPOreflexia/bradykinesia."
+    },
+    "marking_rubric": [
+      "Identifies Neuroleptic Malignant Syndrome (NMS) secondary to Haloperidol (2 marks)",
+      "Lists Fever, Lead-pipe rigidity, Autonomic instability, Altered mental status/Encephalopathy, Elevated CK (3 marks)",
+      "Links dark urine to rhabdomyolysis / myoglobinuria & AKI risk (3 marks)",
+      "Immediate withdrawal of Haloperidol + IV fluid resuscitation + active cooling (3 marks)",
+      "Names Bromocriptine and Dantrolene as specific therapy (3 marks)",
+      "Contrasts NMS (lead-pipe rigidity, slow onset) vs Serotonin Syndrome (clonus, hyperreflexia, rapid onset) (2 marks)"
+    ]
+  },
+  {
+    "id": "meq-final-trauma-ct-airway",
+    "title": "Final MB / MDCN Radiology & Anaesthesia MEQ: Head Trauma CT (EDH), Rapid Sequence Induction & LAST",
+    "subject": "Radiology & Imaging",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "vignette": "A 31-year-old okada rider sustains a temporal skull impact in an RTA. After briefly losing consciousness, he talks coherently for 45 minutes in A&E before rapidly deteriorating to GCS 7/15 with a fixed, dilated right pupil and left hemiparesis. Emergency non-contrast CT head shows a bright, biconvex (lentiform) right temporoparietal collection that does NOT cross suture lines with 10 mm midline shift.",
+    "total_marks": 16,
+    "parts": [
+      {
+        "id": "p1",
+        "prompt": "(a) State the exact CT diagnosis, the vessel most likely torn, the anatomical cause of his right fixed dilated pupil, and the definitive surgical treatment.",
+        "max_marks": 8
+      },
+      {
+        "id": "p2",
+        "prompt": "(b) Because his GCS is 7/15, he requires emergency intubation. Outline the steps of Rapid Sequence Induction (RSI), name the gold-standard method to confirm tracheal tube placement, and state TWO neuroprotective measures to lower ICP while awaiting theatre.",
+        "max_marks": 8
+      }
+    ],
+    "model_answers": {
+      "p1": "CT Diagnosis: Acute Right Extradural (Epidural) Haematoma (EDH) — classic lucid interval + biconvex/lentiform hyperdensity bounded by suture lines. Torn vessel: Middle Meningeal Artery (branch of maxillary artery beneath the pterion). Right fixed dilated pupil: Ipsilateral uncal (transtentorial) herniation compressing parasympathetic fibres of Oculomotor Nerve (CN III) alongside compression of cerebral peduncle causing contralateral (left) hemiparesis. Definitive treatment: Emergency neurosurgical craniotomy and clot evacuation (with vessel ligation).",
+      "p2": "RSI Steps (with manual in-line cervical spine stabilization): Pre-oxygenate 100% O2 -> IV induction agent (e.g., Etomidate/Propofol/Ketamine maintaining CPP) + rapid paralytic (Rocuronium 1.2 mg/kg or Suxamethonium if no contraindication) -> No routine bag-mask ventilation -> Endotracheal intubation. Gold-standard tube confirmation: Continuous waveform capnography (EtCO2). Neuroprotective ICP measures: 30° head-up tilt (neutral neck alignment for venous drainage), IV Osmotic therapy (Mannitol 0.5–1 g/kg or Hypertonic Saline 3%), maintain normocapnia (PaCO2 35–40 mmHg, avoid hypercarbia/hypoxia), maintain MAP/CPP >60–70 mmHg."
+    },
+    "marking_rubric": [
+      "Identifies Acute Right Extradural (Epidural) Haematoma (2 marks)",
+      "Names Middle Meningeal Artery (2 marks)",
+      "Explains uncal herniation compressing CN III (2 marks)",
+      "States emergency craniotomy & evacuation (2 marks)",
+      "Outlines RSI with C-spine immobilization + pre-oxygenation + induction/paralytic (3 marks)",
+      "Names continuous waveform capnography (EtCO2) as gold standard (2 marks)",
+      "Lists >=2 ICP lowering measures (30° head elevation, Mannitol/Hypertonic saline, normoxia/normocapnia) (3 marks)"
+    ]
   }
 ]

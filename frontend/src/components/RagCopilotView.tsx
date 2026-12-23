@@ -189,6 +189,7 @@ export function RagCopilotView({
   // Interactive Message UI State
   const [expandedCite, setExpandedCite] = useState<string | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
+  const [showInlineRefs, setShowInlineRefs] = useState(true);
 
   // Personal Study Notes Side Panel
   const [showNotesPanel, setShowNotesPanel] = useState(false);
@@ -661,6 +662,23 @@ export function RagCopilotView({
               ))}
             </select>
 
+            {/* Inline Source Numbers Toggle */}
+            <button
+              type="button"
+              onClick={() => setShowInlineRefs((v) => !v)}
+              className={`inline-flex items-center gap-1.5 rounded-xl border px-2.5 py-1.5 text-[11px] font-semibold transition-colors ${
+                showInlineRefs
+                  ? "bg-emerald-50 border-emerald-200 text-emerald-800 hover:bg-emerald-100"
+                  : "bg-white border-slate-200 text-slate-500 hover:bg-slate-50 hover:text-slate-700"
+              }`}
+              title="Show or hide clickable source numbers inside answers (sources still appear below every answer)"
+            >
+              <span className="inline-flex items-center justify-center rounded bg-white/80 border border-current/20 px-1 text-[9.5px] font-bold">
+                1
+              </span>
+              {showInlineRefs ? "Refs On" : "Refs Hidden"}
+            </button>
+
             {/* School Notes Drawer Toggle */}
             <button
               onClick={() => setShowNotesPanel((v) => !v)}
@@ -781,9 +799,16 @@ export function RagCopilotView({
                           <div className={msg.streaming ? "streaming-cursor" : ""}>
                             <MarkdownRenderer
                               content={msg.content}
+                              citations={msg.citations}
+                              showInlineCitations={showInlineRefs}
                               onCitationClick={(num) => {
                                 const citeKey = `${msg.id}-${num}`;
                                 setExpandedCite((prev) => (prev === citeKey ? null : citeKey));
+                                requestAnimationFrame(() => {
+                                  document
+                                    .getElementById(`cite-strip-${msg.id}`)
+                                    ?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+                                });
                               }}
                             />
                           </div>
@@ -818,9 +843,9 @@ export function RagCopilotView({
 
                       {/* Interactive Reference Sources Strip */}
                       {!msg.streaming && msg.citations && msg.citations.length > 0 && (
-                        <div className="space-y-2 pt-0.5">
+                        <div id={`cite-strip-${msg.id}`} className="space-y-2 pt-0.5">
                           <div className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
-                            Reference Sources (Click to inspect)
+                            Reference Sources (Click any badge to inspect excerpt)
                           </div>
                           <div className="flex flex-wrap gap-1.5">
                             {msg.citations.map((c) => {

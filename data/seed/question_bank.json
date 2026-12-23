@@ -3537,10 +3537,13 @@
     "id": "ai-mcq-mbbs-a1b273236f",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_npmcn",
+      "primary_wacp"
     ],
     "subject": "Haematology",
     "subtopic": "Microcytic anaemia and Mentzer index",
@@ -3624,10 +3627,13 @@
     "id": "ai-mcq-mbbs-bc2ae46e62",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_npmcn",
+      "primary_wacp"
     ],
     "subject": "Chemical Pathology",
     "subtopic": "High anion gap metabolic acidosis and Winter's formula",
@@ -3653,10 +3659,13 @@
     "id": "ai-mcq-mbbs-424d47f242",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_npmcn",
+      "primary_wacp"
     ],
     "subject": "Chemical Pathology",
     "subtopic": "HbA1c interpretation in sickle cell disease",
@@ -3769,10 +3778,13 @@
     "id": "ai-mcq-mbbs-f65bfb8f5c",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_npmcn",
+      "primary_wacp"
     ],
     "subject": "Chemical Pathology",
     "subtopic": "Serum–ascites albumin gradient and portal hypertension",
@@ -3856,10 +3868,13 @@
     "id": "ai-mcq-mbbs-edafecc08a",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_npmcn",
+      "primary_wacp"
     ],
     "subject": "Haematology",
     "subtopic": "G6PD deficiency and timing of enzyme assay",
@@ -3914,10 +3929,13 @@
     "id": "ai-mcq-mbbs-ebe599c9d3",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_npmcn",
+      "primary_wacp"
     ],
     "subject": "Chemical Pathology",
     "subtopic": "Dynamic adrenal testing: stimulation versus suppression",
@@ -4001,10 +4019,13 @@
     "id": "ai-mcq-mbbs-0c74b04e41",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_npmcn",
+      "primary_wacp"
     ],
     "subject": "Haematology",
     "subtopic": "Haemophilia A and isolated prolonged aPTT",
@@ -4117,10 +4138,13 @@
     "id": "ai-mcq-mbbs-030ef4d751",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_npmcn",
+      "primary_wacp"
     ],
     "subject": "Chemical Pathology",
     "subtopic": "Tumour-marker associations",
@@ -4146,10 +4170,13 @@
     "id": "ai-mcq-mbbs-a232365e4f",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_npmcn",
+      "primary_wacp"
     ],
     "subject": "Haematology",
     "subtopic": "Confirmation of sickle cell disease",
@@ -4204,10 +4231,13 @@
     "id": "ai-mcq-mbbs-3ea915ccf7",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_npmcn",
+      "primary_wacp"
     ],
     "subject": "Chemical Pathology",
     "subtopic": "Obstructive versus hepatocellular liver-test patterns",
@@ -4262,10 +4292,13 @@
     "id": "ai-mcq-mbbs-71ee65fafc",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_npmcn",
+      "primary_wacp"
     ],
     "subject": "Haematology",
     "subtopic": "TTP: urgent management and platelet transfusion",
@@ -4320,10 +4353,13 @@
     "id": "ai-mcq-mbbs-95a9401045",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_npmcn",
+      "primary_wacp"
     ],
     "subject": "Haematology",
     "subtopic": "Acute haemolytic transfusion reaction with DIC-pattern results",
@@ -4547,5 +4583,1511 @@
     "generated_by": "gpt-6-luna-healthcare",
     "owner_id": "global",
     "item_id": "ai-mcq-mdcn-7494918660"
+  },
+  {
+    "id": "ai-mcq-mdcn-c901c1ba8c",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Preventive Dentistry & Periodontology",
+    "subtopic": "Oral health indices and the WHO periodontal probe",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "During a community oral-health survey, a dental officer needs to record periodontal pocketing using the standard probe specified for the periodontal index. Which index-and-instrument pairing is correct?",
+    "options": [
+      "DMFT index—WHO periodontal probe with a 0.5 mm ball tip and 3.5–5.5 mm black band",
+      "OHI-S—WHO periodontal probe with a 0.5 mm ball tip and 3.5–5.5 mm black band",
+      "CPITN/CPI—WHO periodontal probe with a 0.5 mm ball tip and 3.5–5.5 mm black band",
+      "DMFT index—Greene and Vermillion debris and calculus scores on six index teeth",
+      "OHI-S—Klein, Palmer and Knutson count of decayed, missing, and filled permanent teeth"
+    ],
+    "correct_index": 2,
+    "explanation": "CPITN/CPI assesses community periodontal status using the WHO periodontal probe, which has a 0.5 mm ball tip and a 3.5–5.5 mm black band. DMFT measures cumulative caries experience, while OHI-S combines debris and calculus scores on six index teeth; options that interchange these indices are incorrect.",
+    "nigeria_guideline_note": "Do not interchange the indices: DMFT measures caries experience, OHI-S measures debris and calculus, and CPITN/CPI uses the WHO probe for periodontal assessment.",
+    "source_citation": "Preventive Dentistry, Community Oral Health & Periodontology (MDCN Dental BDS)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-c901c1ba8c"
+  },
+  {
+    "id": "ai-mcq-mdcn-4a45511424",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Radiology & Imaging",
+    "subtopic": "Small- versus large-bowel obstruction and sigmoid volvulus",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 55-year-old man presents with colicky abdominal pain, vomiting and distension. An erect abdominal radiograph shows multiple centrally positioned dilated bowel loops with folds extending completely across their lumina and several step-ladder air-fluid levels. Which interpretation best fits this film?",
+    "options": [
+      "Small-bowel obstruction",
+      "Large-bowel obstruction, identified by peripheral loops and partially crossing haustra",
+      "Sigmoid volvulus, identified by a huge inverted-U coffee-bean loop arising from the pelvis",
+      "Pneumoperitoneum, identified by free gas beneath the diaphragm",
+      "Normal bowel gas pattern"
+    ],
+    "correct_index": 0,
+    "explanation": "Central dilated loops with valvulae conniventes crossing the full lumen and step-ladder air-fluid levels are characteristic of small-bowel obstruction. Large-bowel obstruction typically causes peripheral dilated loops with haustra that cross only partway; sigmoid volvulus produces a large inverted-U coffee-bean loop.",
+    "nigeria_guideline_note": "Central loops with full-width valvulae conniventes favour SBO, whereas peripheral loops with partial haustra favour LBO.",
+    "source_citation": "Diagnostic Radiology & Imaging Principles: CXR, Acute Abdomen X-Ray, Head CT, FAST Ultrasound & Safety",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-4a45511424"
+  },
+  {
+    "id": "ai-mcq-mdcn-89d7c55a56",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Ophthalmology & ENT",
+    "subtopic": "Posterior epistaxis",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 71-year-old man presents with heavy epistaxis that continues despite appropriate first aid. No anterior bleeding point is seen, and the clinical team suspects a posterior bleed. Which management plan is specified in the source?",
+    "options": [
+      "Foley or balloon packing and admission",
+      "Silver nitrate cautery of Little's area without further assessment",
+      "Discharge after an ice pack alone",
+      "Topical cyclopentolate and steroid eye drops",
+      "Oral amoxicillin for acute otitis media"
+    ],
+    "correct_index": 0,
+    "explanation": "The source links posterior epistaxis with the sphenopalatine artery and recommends Foley or balloon packing plus admission. Silver nitrate at Little's area is an anterior-bleed measure and is not the specified approach for a suspected posterior bleed. The remaining options do not address posterior epistaxis.",
+    "nigeria_guideline_note": "Suspected posterior epistaxis requires balloon or Foley packing and admission according to the provided Nigerian ENT protocol.",
+    "source_citation": "Ophthalmology & ENT High-Yield (MDCN & MBBS): Red Eye, Glaucoma, Epistaxis & Deep Neck Infections",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-89d7c55a56"
+  },
+  {
+    "id": "ai-mcq-mdcn-16153c5774",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Preventive Dentistry & Periodontology",
+    "subtopic": "Drug-induced gingival overgrowth",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 30-year-old patient receiving long-term treatment for a seizure disorder presents with enlarged gingiva. The dentist explains that this presentation is a recognised drug-induced gingival overgrowth and reviews the classic medication associations. Which set contains the classic associated drug groups?",
+    "options": [
+      "Phenytoin, cyclosporine, and calcium channel blockers such as nifedipine",
+      "Metronidazole, chlorhexidine, and amoxicillin",
+      "Phenytoin, aspirin, and inhaled corticosteroids",
+      "Cyclosporine, paracetamol, and oral antihistamines",
+      "Nifedipine, insulin, and topical fluoride"
+    ],
+    "correct_index": 0,
+    "explanation": "The classic drug-associated gingival overgrowth groups are phenytoin, cyclosporine, and calcium channel blockers, including nifedipine and amlodipine. The other options include medicines or products not identified in the source as part of this classic triad.",
+    "nigeria_guideline_note": "Remember the gingival overgrowth associations: phenytoin, cyclosporine, and calcium channel blockers such as nifedipine.",
+    "source_citation": "Preventive Dentistry, Community Oral Health & Periodontology (MDCN Dental BDS)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-16153c5774"
+  },
+  {
+    "id": "ai-mcq-mdcn-6002038474",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Psychiatry",
+    "subtopic": "Major depressive disorder, suicide risk and initial treatment",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 36-year-old man has had three weeks of depressed mood, anhedonia, insomnia, guilt, poor concentration and reduced appetite. He has no history of mania. On direct, empathetic questioning, he discloses a current suicide plan and intent; he also has a previous suicide attempt and harmful alcohol use. What is the most appropriate immediate management plan?",
+    "options": [
+      "Discharge him with CBT alone because asking about suicide may increase risk",
+      "Start an SSRI as an outpatient and arrange routine follow-up in 2–4 weeks",
+      "Arrange urgent psychiatric admission with constant observation, then treat the moderate-to-severe depression with an SSRI and CBT",
+      "Begin lithium as monotherapy for presumed bipolar disorder",
+      "Use reassurance and defer assessment of suicide risk until the depression improves"
+    ],
+    "correct_index": 2,
+    "explanation": "His current plan and intent, previous attempt (the strongest listed predictor), male sex and substance use indicate high suicide risk, so urgent psychiatric admission and constant observation are required. For moderate-to-severe MDD without a history of mania, an SSRI such as sertraline or fluoxetine with CBT is appropriate; outpatient treatment alone does not address the immediate danger. The history given does not establish bipolar disorder, and suicide risk must be assessed directly rather than deferred.",
+    "nigeria_guideline_note": "Directly ask about suicide risk in every depressed or hopeless patient; high risk requires urgent psychiatric admission and constant observation.",
+    "source_citation": "Psychiatry: Depression, Bipolar Disorder, Suicide Risk Assessment & Anxiety Disorders",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-6002038474"
+  },
+  {
+    "id": "ai-mcq-mdcn-2e39cd9d49",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Dermatology",
+    "subtopic": "Pityriasis versicolor: KOH microscopy",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 22-year-old patient has finely scaly hypo- and hyperpigmented macules over the upper trunk. Which KOH microscopy finding would support the suspected diagnosis?",
+    "options": [
+      "A mixture of hyphae and spores described as “spaghetti and meatballs”",
+      "Intercellular “chicken-wire” IgG deposition",
+      "Linear IgG and C3 along the basement membrane zone",
+      "A burrow containing a mite in an interdigital web space",
+      "Epidermal sloughing with lateral pressure"
+    ],
+    "correct_index": 0,
+    "explanation": "Pityriasis versicolor due to Malassezia furfur causes finely scaly hypo- or hyperpigmented macules on the upper trunk; KOH microscopy shows the characteristic “spaghetti and meatballs” appearance of hyphae and spores. The other findings describe immunofluorescence patterns of blistering disorders, scabies, or the Nikolsky sign.",
+    "nigeria_guideline_note": "For upper-trunk finely scaly pigmentary macules, the “spaghetti and meatballs” KOH finding supports pityriasis versicolor.",
+    "source_citation": "Nigerian & Tropical Dermatology: SJS/TEN, Leprosy, Blistering Diseases, Mycoses & Kaposi Sarcoma",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-2e39cd9d49"
+  },
+  {
+    "id": "ai-mcq-mdcn-a27c17a0bb",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Dermatology",
+    "subtopic": "Scabies: permethrin regimen and household contacts",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "Several members of a household have intense nocturnal itching, and one patient has burrows in the interdigital web spaces and wrists. Which management plan best follows the provided guidance?",
+    "options": [
+      "Apply 5% permethrin cream to the whole body from the neck down, repeat in 7 days, and treat all household contacts simultaneously",
+      "Apply 5% permethrin only to visible burrows once and treat only the patient with the most severe itch",
+      "Use oral ivermectin every 6–12 months for all contacts as the routine first-line regimen",
+      "Use topical ketoconazole shampoo for the patient and observe household contacts",
+      "Give oral griseofulvin for 6–8 weeks and avoid treating asymptomatic contacts"
+    ],
+    "correct_index": 0,
+    "explanation": "Nocturnal pruritus and burrows in typical sites support scabies. The supplied guidance recommends 5% permethrin over the whole body from the neck down, repeated after 7 days, and simultaneous treatment of all household contacts to limit ongoing transmission. The ivermectin interval given in the source is for onchocerciasis, while ketoconazole shampoo and griseofulvin are listed for fungal infections.",
+    "nigeria_guideline_note": "Treat scabies contacts simultaneously and repeat whole-body neck-down 5% permethrin after 7 days.",
+    "source_citation": "Nigerian & Tropical Dermatology: SJS/TEN, Leprosy, Blistering Diseases, Mycoses & Kaposi Sarcoma",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-a27c17a0bb"
+  },
+  {
+    "id": "ai-mcq-mdcn-e8a8177f04",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_dental",
+      "mdcn_medical"
+    ],
+    "subject": "Medical Ethics & Jurisprudence",
+    "subtopic": "Life-saving transfusion for a minor when parents refuse",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 10-year-old with life-threatening anaemia requires an urgent blood transfusion. The child’s parents refuse consent on religious grounds, and delay risks the child’s life. What is the most appropriate course under Nigerian law?",
+    "options": [
+      "Respect the parents’ refusal because they are the child’s legal decision-makers",
+      "Withhold transfusion unless the child personally gives valid adult consent",
+      "Seek an emergency court order or act under parens patriae to save the child’s life",
+      "Discharge the child and document that the parents declined treatment",
+      "Wait until the parents’ religious objections have been resolved through counselling"
+    ],
+    "correct_index": 2,
+    "explanation": "Under the Supreme Court decision in Esabunor v. Faweya (2019), parents cannot refuse life-saving blood transfusion for a minor. The doctor should seek an emergency court order or act under parens patriae to save the child’s life. The adult patient’s right to refuse treatment does not give parents the same authority to refuse life-saving treatment for a child.",
+    "nigeria_guideline_note": "Esabunor v. Faweya distinguishes a competent adult’s transfusion refusal from a parent’s refusal of life-saving transfusion for a minor.",
+    "source_citation": "MDCN Code of Medical Ethics, Clinical Governance, Negligence & Medical Jurisprudence in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-e8a8177f04"
+  },
+  {
+    "id": "ai-mcq-mdcn-94a9b0a314",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical",
+      "primary_wacs"
+    ],
+    "subject": "Orthopaedics & Trauma",
+    "subtopic": "Gustilo-Anderson open fracture management",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 32-year-old man is brought to a Nigerian emergency department after a road traffic collision. He has a contaminated open tibial fracture with extensive soft-tissue injury and periosteal stripping, but the remaining bone can be covered with a flap. What is the best initial management?",
+    "options": [
+      "Give IV ceftriaxone or cefuroxime plus metronidazole and gentamicin, provide tetanus prophylaxis, cover with sterile saline-soaked gauze, splint, and arrange urgent surgical debridement and stabilization",
+      "Give oral antibiotics, apply a dry dressing, and wait for the wound to become clean before arranging debridement",
+      "Give IV ceftriaxone alone and apply a circumferential plaster cast without surgical review",
+      "Delay antibiotics until wound cultures are available, then perform definitive internal fixation",
+      "Give IV metronidazole alone, close the wound in the emergency department, and arrange outpatient follow-up"
+    ],
+    "correct_index": 0,
+    "explanation": "Periosteal stripping requiring flap coverage is a Gustilo-Anderson Grade IIIB injury. The source recommends immediate IV ceftriaxone or cefuroxime plus metronidazole, adding gentamicin for Grade III injuries, alongside tetanus prophylaxis, sterile saline-soaked gauze, splintage, and urgent debridement and stabilization. Oral or delayed antibiotics, emergency wound closure, and definitive casting without urgent surgical management are inappropriate.",
+    "nigeria_guideline_note": "For a Grade III open fracture, start the recommended IV antibiotic combination immediately, add gentamicin, provide tetanus prophylaxis, and arrange urgent debridement.",
+    "source_citation": "Orthopaedics & Trauma: Open Fractures, Wrist/Forearm Eponyms, Compartment Syndrome & Osteomyelitis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-94a9b0a314"
+  },
+  {
+    "id": "ai-mcq-mdcn-35b50c7977",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Psychiatry",
+    "subtopic": "Delirium versus dementia",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "An 82-year-old inpatient who was conversing normally yesterday becomes confused over several hours. His alertness and attention fluctuate markedly during the day, and he cannot sustain attention during an interview. Which is the most likely diagnosis and appropriate initial approach?",
+    "options": [
+      "Dementia; regard the change as an expected chronic progressive decline",
+      "Delirium; search for an underlying cause such as infection, hypoxia, hypoglycaemia or drugs",
+      "Alzheimer disease; confirm it solely from the acute change in attention",
+      "Vascular dementia; attribute the fluctuation to the usual insidious course",
+      "Schizophrenia; treat the impaired attention as a first-rank symptom"
+    ],
+    "correct_index": 1,
+    "explanation": "The acute onset, fluctuating course and impaired attention are characteristic of delirium, not dementia, which typically involves an insidious chronic progressive decline with clear consciousness. Initial assessment should search for a precipitating cause, including infection, hypoxia, hypoglycaemia or drugs.",
+    "nigeria_guideline_note": "Acute fluctuating confusion with impaired attention is delirium until assessed for an underlying medical or drug-related cause.",
+    "source_citation": "Psychiatry: Schizophrenia, Antipsychotics/NMS, Substance Use (Wernicke's) & Delirium vs Dementia",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-35b50c7977"
+  },
+  {
+    "id": "ai-mcq-mdcn-608a8568c2",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Radiology & Imaging",
+    "subtopic": "CXR cardiomegaly and pulmonary oedema",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 62-year-old man presents to a tertiary hospital in Nigeria with acute breathlessness and bilateral basal crackles. An erect PA chest radiograph shows a cardiothoracic ratio of 0.56, short horizontal lines at both lung bases, and bilateral perihilar air-space opacities in a bat-wing distribution. What is the best radiographic interpretation?",
+    "options": [
+      "Cardiomegaly with acute pulmonary oedema",
+      "Miliary pulmonary tuberculosis with a normal heart size",
+      "Isolated pleural effusions without pulmonary oedema",
+      "Right middle lobe consolidation with normal cardiac size",
+      "A technically magnified heart on an AP film with no pulmonary abnormality"
+    ],
+    "correct_index": 0,
+    "explanation": "On an erect PA film, a cardiothoracic ratio greater than 0.50 indicates cardiomegaly. Kerley B lines and bat-wing alveolar opacities are classic radiographic features of acute pulmonary oedema. Miliary TB produces diffuse tiny nodules, while the described findings are not an isolated effusion or lobar consolidation; the film is specified as PA, not AP.",
+    "nigeria_guideline_note": "On an erect PA CXR, CTR >0.50 supports cardiomegaly, and Kerley B lines with bat-wing shadowing point to pulmonary oedema.",
+    "source_citation": "Diagnostic Radiology & Imaging Principles: CXR, Acute Abdomen X-Ray, Head CT, FAST Ultrasound & Safety",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-608a8568c2"
+  },
+  {
+    "id": "ai-mcq-mdcn-1c2da29822",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Preventive Dentistry & Periodontology",
+    "subtopic": "Necrotizing ulcerative gingivitis and prevention of noma",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A malnourished 19-year-old presents to a Nigerian hospital with severe gingival pain, spontaneous bleeding, fetid halitosis, and punched-out necrosis of the interdental papillae. Which management plan is most appropriate to treat the condition and reduce the risk of progression to noma?",
+    "options": [
+      "Immediate gingivectomy followed by systemic antifungal therapy",
+      "Debridement, oral metronidazole, chlorhexidine mouthwash, and nutritional support",
+      "Scaling alone, with review only if attachment loss develops",
+      "Oral acyclovir and nutritional support without local debridement",
+      "Tooth extraction and long-term chlorhexidine use without antimicrobial treatment"
+    ],
+    "correct_index": 1,
+    "explanation": "Painful punched-out interdental papillae, spontaneous bleeding, and fetid halitosis are characteristic of necrotizing ulcerative gingivitis (Vincent’s infection). The source-supported management is debridement, oral metronidazole, chlorhexidine mouthwash, and nutritional support; prompt treatment and nutritional support are important to prevent progression to noma. The other options omit key management or propose therapies not indicated in the source.",
+    "nigeria_guideline_note": "In a malnourished patient with Vincent’s infection, treat promptly and include nutritional support to help prevent noma.",
+    "source_citation": "Preventive Dentistry, Community Oral Health & Periodontology (MDCN Dental BDS)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-1c2da29822"
+  },
+  {
+    "id": "ai-mcq-mdcn-509118e31e",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_dental",
+      "mdcn_medical"
+    ],
+    "subject": "Medical Ethics & Jurisprudence",
+    "subtopic": "Coroner’s cases and Nigerian therapeutic abortion law",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "During a legal review, a consultant considers two unrelated cases: a patient who died in a road traffic accident and a pregnant woman requesting termination because of a severe fetal anomaly, with no threat to the mother’s life described. Which paired advice is consistent with the provided Nigerian medico-legal rules?",
+    "options": [
+      "Sign a routine Medical Certificate of Cause of Death for the road traffic death; termination is permitted for any severe fetal anomaly",
+      "Refer the road traffic death as a coroner’s case and do not sign a routine Medical Certificate of Cause of Death; therapeutic termination is legally permitted only to save the mother’s life, with corroboration by another senior practitioner",
+      "Refer the road traffic death only if the family requests it; termination is permitted whenever two practitioners agree, even if the mother’s life is not at risk",
+      "Sign a routine Medical Certificate of Cause of Death if the road traffic death occurred in hospital; termination is permitted only with the pregnant woman’s consent",
+      "Refer the road traffic death only when the cause is uncertain; termination is permitted to protect the mother’s mental health without senior corroboration"
+    ],
+    "correct_index": 1,
+    "explanation": "A road traffic accident is an unnatural or violent death and must be referred to the coroner; a routine Medical Certificate of Cause of Death should not be signed. Under the provided Nigerian abortion-law summary, therapeutic termination is legally permitted only to save the mother’s life and requires corroboration by another senior practitioner. The fetal anomaly described, without a threat to the mother’s life, does not meet that stated legal indication.",
+    "nigeria_guideline_note": "Unnatural deaths require coroner referral, while the provided Nigerian law summary permits therapeutic termination only to save the mother’s life with senior-practitioner corroboration.",
+    "source_citation": "MDCN Code of Medical Ethics, Clinical Governance, Negligence & Medical Jurisprudence in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-509118e31e"
+  },
+  {
+    "id": "ai-mcq-mdcn-710b44cde5",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical",
+      "primary_wacs"
+    ],
+    "subject": "Anaesthesia & Critical Care",
+    "subtopic": "Modified Mallampati assessment and RSI tube confirmation",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 29-year-old man with intestinal obstruction requires emergency laparotomy. On seated airway assessment with his mouth wide open and tongue protruded without phonation, only the hard palate is visible. After pre-oxygenation and rapid sequence induction, which interpretation and method of confirming tracheal tube placement are correct?",
+    "options": [
+      "Mallampati class III; confirm placement by chest movement alone.",
+      "Mallampati class II; confirm placement with intermittent auscultation alone.",
+      "Mallampati class IV, predicting difficult intubation; confirm placement with continuous waveform capnography.",
+      "Mallampati class I; confirm placement by observing misting in the tube.",
+      "Mallampati class IV, predicting difficult intubation; confirm placement with a single end-tidal CO2 reading only."
+    ],
+    "correct_index": 2,
+    "explanation": "Visibility of the hard palate only is Modified Mallampati class IV and predicts difficult intubation. In RSI for a full-stomach emergency, tracheal tube placement should be confirmed using continuous waveform capnography, the stated gold standard. Classes I–III do not match the described view, and chest movement, auscultation, or tube misting alone is not the specified confirmation method.",
+    "nigeria_guideline_note": "For RSI, pre-oxygenate, avoid bag-mask ventilation as specified in the source, and confirm tube placement with continuous waveform capnography.",
+    "source_citation": "Anaesthesia, Airway Management & Critical Care: ASA, Mallampati, RSI, LAST, Malignant Hyperthermia & ICU Shock",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-710b44cde5"
+  },
+  {
+    "id": "ai-mcq-mdcn-c41a22db91",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Radiology & Imaging",
+    "subtopic": "Extradural versus subdural haematoma on non-contrast CT",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 24-year-old man is brought to the emergency department after a blow to the temple. He briefly lost consciousness, appeared to recover, and then became drowsy. Non-contrast CT of the head shows an acute hyperdense, biconvex collection adjacent to a temporal bone fracture that does not cross suture lines. What is the most likely diagnosis?",
+    "options": [
+      "Extradural (epidural) haematoma",
+      "Acute subdural haematoma",
+      "Chronic subdural haematoma",
+      "Subarachnoid haemorrhage",
+      "Ischaemic infarction"
+    ],
+    "correct_index": 0,
+    "explanation": "An acute biconvex (lentiform) hyperdensity that does not cross suture lines, particularly after temporal trauma with a lucid interval, is an extradural haematoma. Acute subdural blood is typically crescent-shaped and can cross suture lines; chronic subdural blood is typically hypodense, while subarachnoid blood fills cisterns and fissures.",
+    "nigeria_guideline_note": "On non-contrast CT, a biconvex collection limited by suture lines indicates EDH; a crescent-shaped collection favours SDH.",
+    "source_citation": "Diagnostic Radiology & Imaging Principles: CXR, Acute Abdomen X-Ray, Head CT, FAST Ultrasound & Safety",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-c41a22db91"
+  },
+  {
+    "id": "ai-mcq-mdcn-a6273d0706",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical",
+      "primary_wacs"
+    ],
+    "subject": "Orthopaedics & Trauma",
+    "subtopic": "Acute haematogenous osteomyelitis in sickle cell disease",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 10-year-old child with HbSS presents with fever and focal long-bone pain. The initial radiograph is unremarkable, but acute haematogenous osteomyelitis is suspected. Which organism and empiric treatment consideration are most appropriate?",
+    "options": [
+      "Salmonella species; ensure empiric treatment includes anti-Salmonella coverage such as IV ceftriaxone or ciprofloxacin",
+      "Salmonella species; withhold antibiotics until radiographs show bone destruction",
+      "Staphylococcus aureus only; exclude Salmonella because of the HbSS diagnosis",
+      "Streptococcus pneumoniae; treat with oral antibiotics because the X-ray is normal",
+      "Mycobacterium tuberculosis; manage as chronic osteomyelitis without initial antimicrobial treatment"
+    ],
+    "correct_index": 0,
+    "explanation": "Staphylococcus aureus is the leading cause of acute haematogenous osteomyelitis overall, but Salmonella is a classic cause in children with HbSS, so anti-Salmonella coverage such as IV ceftriaxone or ciprofloxacin should be included. An early X-ray may be normal for 10–14 days, so a normal film does not exclude the diagnosis or justify delaying treatment.",
+    "nigeria_guideline_note": "In a Nigerian child with HbSS and suspected acute osteomyelitis, remember Salmonella alongside Staphylococcus aureus and include anti-Salmonella coverage.",
+    "source_citation": "Orthopaedics & Trauma: Open Fractures, Wrist/Forearm Eponyms, Compartment Syndrome & Osteomyelitis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-a6273d0706"
+  },
+  {
+    "id": "ai-mcq-mdcn-b104b95ceb",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Radiology & Imaging",
+    "subtopic": "eFAST Morison's pouch and ultrasound diagnosis of intussusception",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "During a radiology teaching round, a junior doctor reviews two ultrasound studies: an eFAST scan in a supine trauma patient and an abdominal scan in an infant with episodic abdominal pain. Which paired interpretation is correct?",
+    "options": [
+      "Morison's pouch is the most dependent abdominal site to assess for free fluid in a supine patient; a transverse target sign in the infant supports intussusception.",
+      "The splenorenal recess is the most dependent abdominal site in a supine patient; a transverse target sign supports sigmoid volvulus.",
+      "Morison's pouch is the most dependent abdominal site in a supine patient; a transverse target sign supports small-bowel obstruction.",
+      "The pouch of Douglas is the most dependent abdominal site in a supine patient; a transverse target sign supports intussusception.",
+      "The subxiphoid pericardial window is the most dependent abdominal site in a supine patient; a transverse target sign supports large-bowel obstruction."
+    ],
+    "correct_index": 0,
+    "explanation": "In a supine trauma patient, Morison's pouch (the hepatorenal recess) is the most dependent site for free intraperitoneal fluid on eFAST. In an infant, the ultrasound target or doughnut sign in transverse section is characteristic of intussusception. The other options misidentify the dependent eFAST site or the condition associated with the target sign.",
+    "nigeria_guideline_note": "For supine eFAST, assess Morison's pouch as the most dependent abdominal window; an infant target sign suggests intussusception.",
+    "source_citation": "Diagnostic Radiology & Imaging Principles: CXR, Acute Abdomen X-Ray, Head CT, FAST Ultrasound & Safety",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-b104b95ceb"
+  },
+  {
+    "id": "ai-mcq-mdcn-7ba3857149",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Ophthalmology & ENT",
+    "subtopic": "Peritonsillar abscess (quinsy)",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 24-year-old man presents with unilateral severe throat pain, trismus and a hot-potato voice. Examination shows a peritonsillar swelling and the uvula is pushed away from the affected side. Which management is most appropriate according to the source?",
+    "options": [
+      "Needle aspiration or incision and drainage, with IV co-amoxiclav or ceftriaxone plus metronidazole",
+      "Oral amoxicillin alone and routine discharge",
+      "Anterior nasal packing followed by discharge",
+      "Topical pilocarpine and laser peripheral iridotomy",
+      "Silver nitrate cautery of Little's area"
+    ],
+    "correct_index": 0,
+    "explanation": "Unilateral severe throat pain, trismus, hot-potato voice and uvular deviation away from the affected side are the source's features of quinsy. The specified treatment is needle aspiration or incision and drainage with IV co-amoxiclav or ceftriaxone plus metronidazole. The other options address unrelated conditions or omit the source's drainage and IV antimicrobial management.",
+    "nigeria_guideline_note": "Quinsy is suggested by trismus, a hot-potato voice and uvular deviation away from the affected side; the source recommends drainage plus IV antimicrobial therapy.",
+    "source_citation": "Ophthalmology & ENT High-Yield (MDCN & MBBS): Red Eye, Glaucoma, Epistaxis & Deep Neck Infections",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-7ba3857149"
+  },
+  {
+    "id": "ai-mcq-mdcn-d89bb8fb72",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical",
+      "primary_wacs"
+    ],
+    "subject": "Anaesthesia & Critical Care",
+    "subtopic": "ASA physical status and pre-operative fasting",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 46-year-old woman with well-controlled hypertension and no functional limitation is booked for elective surgery. She ate a fried meal 7 hours ago and drank clear water 1 hour ago. Which statement best describes her ASA class and the earliest time at which she will satisfy the stated fasting rules?",
+    "options": [
+      "ASA I; she may proceed now because clear fluids require only 1 hour of fasting.",
+      "ASA II; she may proceed once 8 hours have elapsed after the fried meal and 2 hours after the clear water.",
+      "ASA II; she may proceed once 6 hours have elapsed after the fried meal and 2 hours after the clear water.",
+      "ASA III; she may proceed once 8 hours have elapsed after the fried meal and 2 hours after the clear water.",
+      "ASA II; she must wait 6 hours after the fried meal and 4 hours after the clear water."
+    ],
+    "correct_index": 1,
+    "explanation": "Well-controlled hypertension without functional limitation is ASA II. A fried or fatty meal requires 8 hours of fasting, while clear fluids require 2 hours; because 7 hours and 1 hour have respectively elapsed, she must wait one more hour to meet both intervals. ASA I is inappropriate given her systemic disease, and the other options misclassify her or use incorrect fasting intervals.",
+    "nigeria_guideline_note": "Remember the supplied fasting intervals: clear fluids 2 hours, breast milk 4 hours, infant formula or light meal 6 hours, and fried or fatty meal 8 hours.",
+    "source_citation": "Anaesthesia, Airway Management & Critical Care: ASA, Mallampati, RSI, LAST, Malignant Hyperthermia & ICU Shock",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-d89bb8fb72"
+  },
+  {
+    "id": "ai-mcq-mdcn-3d5e6c8494",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical",
+      "primary_wacs"
+    ],
+    "subject": "Orthopaedics & Trauma",
+    "subtopic": "Forearm and wrist fracture eponyms: Smith fracture",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 56-year-old woman falls onto her hand. Wrist radiographs show an extra-articular distal radius fracture with the distal fragment displaced volarly, producing a garden-spade appearance. Which diagnosis is most likely?",
+    "options": [
+      "Colles fracture",
+      "Smith fracture",
+      "Monteggia fracture-dislocation",
+      "Galeazzi fracture-dislocation",
+      "Scaphoid fracture"
+    ],
+    "correct_index": 1,
+    "explanation": "A Smith fracture is a distal radius fracture with volar displacement, classically described as a garden-spade deformity. Colles is the contrasting distal radius fracture with dorsal displacement or tilt. Monteggia and Galeazzi injuries involve the ulna or distal radioulnar joint, and a scaphoid fracture is not the described distal radius pattern.",
+    "nigeria_guideline_note": "Volar displacement of the distal radius indicates a Smith fracture; dorsal displacement is the defining direction in Colles fracture.",
+    "source_citation": "Orthopaedics & Trauma: Open Fractures, Wrist/Forearm Eponyms, Compartment Syndrome & Osteomyelitis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-3d5e6c8494"
+  },
+  {
+    "id": "ai-mcq-mdcn-9dd7f319c5",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical",
+      "primary_wacs"
+    ],
+    "subject": "Anaesthesia & Critical Care",
+    "subtopic": "Suxamethonium contraindications after burns and with hyperkalaemia",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 35-year-old man requires emergency intubation five days after a severe burn. His serum potassium is 5.8 mmol/L. Which neuromuscular blocking drug should be avoided because of the combination of his clinical findings?",
+    "options": [
+      "Suxamethonium",
+      "Rocuronium",
+      "Cisatracurium",
+      "Atracurium",
+      "Vecuronium"
+    ],
+    "correct_index": 0,
+    "explanation": "Suxamethonium is contraindicated in hyperkalaemia above 5.5 mmol/L and after severe burns beyond the stated 24–48-hour period because of the risk of a dangerous potassium rise. Rocuronium is listed as an alternative rapid-onset paralytic for RSI in the source. The other options are not identified in the supplied material as having these specific contraindications.",
+    "nigeria_guideline_note": "Avoid suxamethonium in hyperkalaemia and after the early period following severe burns; the source also lists rocuronium as an RSI paralytic option.",
+    "source_citation": "Anaesthesia, Airway Management & Critical Care: ASA, Mallampati, RSI, LAST, Malignant Hyperthermia & ICU Shock",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-9dd7f319c5"
+  },
+  {
+    "id": "ai-mcq-mdcn-e13bf5ebb8",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Ophthalmology & ENT",
+    "subtopic": "Persistent anterior epistaxis",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 35-year-old patient has ongoing anterior epistaxis despite sitting forward and pinching the soft nasal alae continuously for 15 minutes. Examination identifies a visible anterior bleeding point. Which next measure best matches the source protocol?",
+    "options": [
+      "Apply a topical vasoconstrictor and cauterize the visible point with silver nitrate",
+      "Proceed directly to laser peripheral iridotomy",
+      "Use topical pilocarpine and timolol",
+      "Treat as quinsy with needle aspiration",
+      "Give oral amoxicillin as the sole haemostatic treatment"
+    ],
+    "correct_index": 0,
+    "explanation": "For persistent anterior epistaxis, the source recommends topical vasoconstrictor followed by silver nitrate cautery or anterior nasal packing. Because this case specifies a visible anterior bleeding point, vasoconstrictor and targeted silver nitrate cautery is the best match. The other options are treatments for unrelated conditions and do not control the nasal bleeding.",
+    "nigeria_guideline_note": "If anterior bleeding persists after appropriate pressure, use a topical vasoconstrictor and consider silver nitrate cautery when the bleeding point is visible.",
+    "source_citation": "Ophthalmology & ENT High-Yield (MDCN & MBBS): Red Eye, Glaucoma, Epistaxis & Deep Neck Infections",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-e13bf5ebb8"
+  },
+  {
+    "id": "ai-mcq-mdcn-6ca357f534",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical",
+      "primary_wacs"
+    ],
+    "subject": "Anaesthesia & Critical Care",
+    "subtopic": "Post-dural puncture headache, septic shock, and ARDS management",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "On a postnatal ward, one patient develops a positional headache after spinal anaesthesia that is worse upright and improves when supine. A second patient has septic shock with bilateral non-cardiogenic pulmonary opacities and a PaO2/FiO2 ratio of 100 mmHg. Which paired management plan best matches the supplied protocols?",
+    "options": [
+      "For the headache, give an epidural blood patch without initial conservative measures; for shock and ARDS, use ephedrine and a tidal volume of 10 mL/kg actual body weight.",
+      "For the headache, use hydration and caffeine and consider an autologous epidural blood patch; for shock, give 30 mL/kg balanced crystalloid and broad-spectrum IV antibiotics within 1 hour, start noradrenaline targeting MAP at least 65 mmHg, and ventilate at 6 mL/kg predicted body weight with plateau pressure no greater than 30 cmH2O.",
+      "For the headache, reassure without treatment; for shock, use IM adrenaline as first-line vasopressor and ventilate at 6 mL/kg actual body weight.",
+      "For the headache, use hydration and caffeine; for shock, use noradrenaline but target MAP below 65 mmHg and ventilate at 12 mL/kg predicted body weight.",
+      "For the headache, use noradrenaline; for shock and ARDS, use an autologous epidural blood patch and a tidal volume of 6 mL/kg predicted body weight."
+    ],
+    "correct_index": 1,
+    "explanation": "The first patient has the characteristic positional post-dural puncture headache; the supplied measures are hydration, caffeine, and an autologous epidural blood patch. The second patient has septic shock and severe ARDS: the source specifies 30 mL/kg balanced crystalloid, broad-spectrum IV antibiotics within 1 hour, first-line noradrenaline targeting MAP at least 65 mmHg, and lung-protective ventilation at 6 mL/kg predicted body weight with plateau pressure no greater than 30 cmH2O. The distractors misassign treatments, use the wrong vasopressor or target, or use excessive tidal volume.",
+    "nigeria_guideline_note": "Keep the protocols distinct: positional PDPH has specific conservative and blood-patch measures, while septic shock and ARDS require noradrenaline-based resuscitation and low-tidal-volume ventilation as specified.",
+    "source_citation": "Anaesthesia, Airway Management & Critical Care: ASA, Mallampati, RSI, LAST, Malignant Hyperthermia & ICU Shock",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-6ca357f534"
+  },
+  {
+    "id": "ai-mcq-mdcn-21f2548d75",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Dermatology",
+    "subtopic": "Pemphigus vulgaris versus bullous pemphigoid",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 46-year-old patient presents with fragile blisters that rupture easily, leaving painful erosions, and has prominent oral involvement. Which underlying mechanism best explains this presentation?",
+    "options": [
+      "Autoantibodies against desmoglein 1 and 3 causing intraepidermal acantholysis",
+      "Autoantibodies against BP180 and BP230 causing subepidermal blistering",
+      "Autoantibodies against basement-membrane-zone components causing linear IgG/C3 deposition",
+      "Malassezia infection producing superficial hyphae and spores in the stratum corneum",
+      "Sarcoptes infestation producing burrows in interdigital web spaces"
+    ],
+    "correct_index": 0,
+    "explanation": "Fragile bullae, painful erosions, and prominent oral mucosal involvement are characteristic of pemphigus vulgaris, caused by autoantibodies against desmoglein 1 and 3 with intraepidermal acantholysis. BP180/BP230 antibodies and linear basement-membrane-zone IgG/C3 are associated with bullous pemphigoid, which typically causes tense pruritic bullae and usually spares oral mucosa.",
+    "nigeria_guideline_note": "Prominent oral erosions with fragile bullae point to pemphigus vulgaris and desmoglein autoantibodies, not bullous pemphigoid.",
+    "source_citation": "Nigerian & Tropical Dermatology: SJS/TEN, Leprosy, Blistering Diseases, Mycoses & Kaposi Sarcoma",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-21f2548d75"
+  },
+  {
+    "id": "ai-mcq-mdcn-323eec04a1",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical",
+      "primary_wacs"
+    ],
+    "subject": "Orthopaedics & Trauma",
+    "subtopic": "Acute compartment syndrome",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 19-year-old man has a closed tibial fracture treated in a tight plaster cast. Several hours later, he develops escalating severe lower-leg pain that is markedly worsened by passive stretching of the toes. The foot remains warm and distal pulses are palpable. What is the most appropriate next step?",
+    "options": [
+      "Reassure him because palpable pulses exclude acute compartment syndrome",
+      "Remove the tight cast or bandages immediately and proceed to emergency fasciotomy",
+      "Elevate the limb and observe until distal pulses become absent",
+      "Apply a tighter cast to stabilize the fracture and reduce movement-related pain",
+      "Wait for sensory loss and paralysis before arranging surgical decompression"
+    ],
+    "correct_index": 1,
+    "explanation": "Severe pain out of proportion, aggravated by passive stretch, is the earliest and most reliable clinical sign of acute compartment syndrome. A tight cast or bandages should be removed immediately, and suspected acute syndrome requires emergency fasciotomy; palpable pulses do not rule it out because pulselessness is a late sign. Waiting for neurological deficits or loss of pulses risks irreversible injury.",
+    "nigeria_guideline_note": "Do not wait for pulselessness: pain out of proportion on passive stretch is the urgent compartment-syndrome warning sign.",
+    "source_citation": "Orthopaedics & Trauma: Open Fractures, Wrist/Forearm Eponyms, Compartment Syndrome & Osteomyelitis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-323eec04a1"
+  },
+  {
+    "id": "ai-mcq-mdcn-b99cfc10e5",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Dermatology",
+    "subtopic": "Onchocerciasis: ivermectin treatment",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A farmer from a riverine community has severe pruritus, depigmented “leopard skin” changes on the shins, and subcutaneous nodules. Which treatment is indicated for the suspected infection?",
+    "options": [
+      "Oral ivermectin every 6–12 months",
+      "5% permethrin cream over the whole body, repeated after 7 days",
+      "Oral griseofulvin or terbinafine for 6–8 weeks",
+      "Topical selenium sulfide or ketoconazole shampoo",
+      "Oral rifampicin plus clarithromycin for 8 weeks"
+    ],
+    "correct_index": 0,
+    "explanation": "Severe pruritus, leopard-skin depigmentation, and subcutaneous nodules are characteristic features of onchocerciasis, for which the supplied guidance recommends oral ivermectin every 6–12 months. Permethrin is a scabies treatment, griseofulvin or terbinafine is used for tinea capitis, selenium sulfide or ketoconazole shampoo is used for pityriasis versicolor, and rifampicin plus clarithromycin is listed for Buruli ulcer.",
+    "nigeria_guideline_note": "Leopard-skin change with nodules and severe pruritus suggests onchocerciasis; the supplied regimen is ivermectin every 6–12 months.",
+    "source_citation": "Nigerian & Tropical Dermatology: SJS/TEN, Leprosy, Blistering Diseases, Mycoses & Kaposi Sarcoma",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-b99cfc10e5"
+  },
+  {
+    "id": "ai-mcq-mdcn-23f30d8683",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical",
+      "primary_wacs"
+    ],
+    "subject": "Anaesthesia & Critical Care",
+    "subtopic": "Local anaesthetic systemic toxicity and lipid emulsion treatment",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "During a peripheral nerve block with bupivacaine, a patient develops circumoral numbness, tinnitus, a generalized seizure, and then a refractory ventricular arrhythmia. Which immediate treatment plan best follows the supplied protocol?",
+    "options": [
+      "Continue the injection, give propofol for the seizure, and observe for spontaneous resolution.",
+      "Stop the injection and give IV 20% Intralipid 0.25 mL/kg as a bolus followed by 1.5 mL/kg/min.",
+      "Stop the injection, give oxygen and airway support, and administer IV 20% Intralipid 1.5 mL/kg over 1 minute followed by 0.25 mL/kg/min infusion.",
+      "Stop the injection and give IV 10% Intralipid 1.5 mL/kg over 1 minute without an infusion.",
+      "Stop the injection and give IV 20% Intralipid 1.5 mL/kg over 10 minutes followed by 0.25 mL/kg/hour."
+    ],
+    "correct_index": 2,
+    "explanation": "The neurological symptoms and cardiovascular collapse after bupivacaine indicate local anaesthetic systemic toxicity. Stop the injection immediately, provide 100% oxygen and airway protection, treat seizures with a benzodiazepine, and administer 20% Intralipid as a 1.5 mL/kg bolus over 1 minute followed by 0.25 mL/kg/min infusion. The other options continue exposure, use the wrong lipid concentration or regimen, or substitute propofol despite cardiovascular instability.",
+    "nigeria_guideline_note": "In severe bupivacaine toxicity, recognise the progression from early CNS symptoms to cardiovascular collapse and use the supplied 20% Intralipid bolus-and-infusion regimen.",
+    "source_citation": "Anaesthesia, Airway Management & Critical Care: ASA, Mallampati, RSI, LAST, Malignant Hyperthermia & ICU Shock",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-23f30d8683"
+  },
+  {
+    "id": "ai-mcq-mdcn-938702771f",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_dental",
+      "mdcn_medical"
+    ],
+    "subject": "Medical Ethics & Jurisprudence",
+    "subtopic": "Medical negligence, res ipsa loquitur and vicarious liability",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A hospital-employed surgeon performs an operation, and a surgical sponge is discovered in the patient’s abdomen after the procedure, causing harm. Which legal analysis is most accurate?",
+    "options": [
+      "The patient must prove only that a duty existed; res ipsa loquitur excludes the need to establish harm",
+      "The four elements are duty, breach assessed using the Bolam test with logical basis, direct causation and harm; res ipsa loquitur may shift the burden to the doctor, and the hospital may be vicariously liable for an employee’s act in the course of employment",
+      "The Bolam test establishes causation and damages, while res ipsa loquitur makes the hospital automatically liable in every surgical complication",
+      "The four elements are consent, confidentiality, capacity and disclosure; only the surgeon can be liable for a retained sponge",
+      "The patient must prove intentional harm; vicarious liability applies only when the doctor is not employed by the hospital"
+    ],
+    "correct_index": 1,
+    "explanation": "The four Ds are duty, dereliction or breach, direct causation and damages. Breach is assessed using the Bolam test and the Bolitho requirement for a logical basis. A retained surgical sponge is an example of res ipsa loquitur, where the circumstances may shift the burden to the doctor. The hospital may also be vicariously liable for a negligent act by its employed doctor committed in the course of employment.",
+    "nigeria_guideline_note": "A retained surgical sponge is a classic res ipsa loquitur example, but the four negligence elements remain duty, breach, causation and damages.",
+    "source_citation": "MDCN Code of Medical Ethics, Clinical Governance, Negligence & Medical Jurisprudence in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-938702771f"
+  },
+  {
+    "id": "ai-mcq-mdcn-1fe4225047",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Psychiatry",
+    "subtopic": "Wernicke encephalopathy and hypoglycaemia",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A malnourished man with chronic alcohol use is brought to the emergency unit confused and ataxic. His blood glucose is low, and IV dextrose is being prepared. What should be administered first to reduce the risk of precipitating acute Wernicke encephalopathy?",
+    "options": [
+      "IV thiamine, followed by IV dextrose",
+      "IV dextrose, followed by thiamine only if confusion persists",
+      "IV haloperidol, followed by oral thiamine",
+      "IV naloxone, followed by IV dextrose",
+      "IV fluid alone, with thiamine deferred until he is eating"
+    ],
+    "correct_index": 0,
+    "explanation": "In a malnourished or chronic alcohol-use patient with confusion or hypoglycaemia, the provided Nigerian exam guidance specifies IV thiamine before IV dextrose to help prevent precipitating acute Wernicke encephalopathy. Giving dextrose first or deferring thiamine does not follow that sequence.",
+    "nigeria_guideline_note": "Give IV thiamine before IV dextrose in a malnourished or chronic alcohol-use patient with confusion or hypoglycaemia.",
+    "source_citation": "Psychiatry: Schizophrenia, Antipsychotics/NMS, Substance Use (Wernicke's) & Delirium vs Dementia",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-1fe4225047"
+  },
+  {
+    "id": "ai-mcq-mdcn-ccb5a68f97",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Dermatology",
+    "subtopic": "Tinea capitis: need for systemic antifungal treatment",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 9-year-old child has patchy scaly alopecia with black dots on the scalp. A topical antifungal cream has not helped. Which treatment approach is most appropriate?",
+    "options": [
+      "Use oral griseofulvin or terbinafine for 6–8 weeks",
+      "Continue topical antifungal cream alone because it penetrates the hair shaft adequately",
+      "Use selenium sulfide shampoo alone as definitive treatment for the scalp infection",
+      "Start oral ivermectin every 6–12 months",
+      "Apply 5% permethrin cream to the scalp and repeat it after 7 days"
+    ],
+    "correct_index": 0,
+    "explanation": "Scaly alopecia and black dots in a child are consistent with tinea capitis. It requires systemic antifungal therapy—oral griseofulvin or terbinafine for 6–8 weeks—because topical creams alone do not adequately penetrate the hair shaft. Selenium sulfide is listed for pityriasis versicolor, while ivermectin and permethrin are used for other conditions.",
+    "nigeria_guideline_note": "Tinea capitis requires oral antifungal treatment; topical creams alone are inadequate because the infection involves the hair shaft.",
+    "source_citation": "Nigerian & Tropical Dermatology: SJS/TEN, Leprosy, Blistering Diseases, Mycoses & Kaposi Sarcoma",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-ccb5a68f97"
+  },
+  {
+    "id": "ai-mcq-mdcn-9a6b4a8bdf",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Ophthalmology & ENT",
+    "subtopic": "Initial management of anterior epistaxis",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 19-year-old student develops a nosebleed after a minor bump during football. He is alert and stable, and the bleeding appears to come from the front of the nose. What should be done first?",
+    "options": [
+      "Sit him forward and pinch the soft nasal alae for 15 minutes",
+      "Insert a Foley catheter and admit for a presumed posterior bleed",
+      "Tilt his head back and release the nasal pressure every few seconds",
+      "Perform immediate mastoidectomy",
+      "Start IV ceftriaxone and metronidazole"
+    ],
+    "correct_index": 0,
+    "explanation": "The source states that most epistaxis is anterior, arising from Little's area, and recommends sitting the patient forward, pinching the soft nasal alae for 15 minutes and using an ice pack. Foley or balloon packing with admission is described for posterior bleeding, not as initial first aid for this stable apparent anterior bleed. The other options are unrelated or contradict the recommended first-aid position.",
+    "nigeria_guideline_note": "For likely anterior epistaxis, sit the patient forward and apply continuous pressure to the soft nasal alae for 15 minutes.",
+    "source_citation": "Ophthalmology & ENT High-Yield (MDCN & MBBS): Red Eye, Glaucoma, Epistaxis & Deep Neck Infections",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-9a6b4a8bdf"
+  },
+  {
+    "id": "ai-mcq-mdcn-361f2c28ac",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Ophthalmology & ENT",
+    "subtopic": "Anterior uveitis versus conjunctivitis",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 28-year-old patient reports a painful red eye and marked photophobia. Examination shows circumcorneal ciliary flush and a small, irregular pupil. There is no discharge, and visual assessment does not show the normal-pupil, normal-vision pattern described for conjunctivitis. Which diagnosis best fits?",
+    "options": [
+      "Anterior uveitis",
+      "Bacterial or viral conjunctivitis",
+      "Acute angle-closure glaucoma",
+      "Trachoma",
+      "Cataract"
+    ],
+    "correct_index": 0,
+    "explanation": "Photophobia, circumcorneal ciliary flush and a small, irregular pupil are the source's features of anterior uveitis. Conjunctivitis is described as having discharge with normal vision and a normal pupil. Acute angle-closure glaucoma instead has a fixed mid-dilated pupil, hazy cornea and severe pain; the remaining options do not match this acute inflammatory presentation.",
+    "nigeria_guideline_note": "Photophobia, ciliary flush and a small or irregular pupil point to anterior uveitis rather than uncomplicated conjunctivitis.",
+    "source_citation": "Ophthalmology & ENT High-Yield (MDCN & MBBS): Red Eye, Glaucoma, Epistaxis & Deep Neck Infections",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-361f2c28ac"
+  },
+  {
+    "id": "ai-mcq-mdcn-85c4dd0085",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical",
+      "primary_wacs"
+    ],
+    "subject": "Anaesthesia & Critical Care",
+    "subtopic": "Recognition and immediate treatment of malignant hyperthermia",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "Soon after induction with a volatile anaesthetic and suxamethonium, a patient develops an unexplained rapid rise in end-tidal CO2 and generalized muscle rigidity. The temperature is not yet markedly elevated. What is the best immediate response?",
+    "options": [
+      "Wait for a temperature above 40 °C before treating, then administer IV dantrolene.",
+      "Treat as local anaesthetic toxicity with IV 20% Intralipid as the definitive antidote.",
+      "Continue the volatile anaesthetic, increase fresh gas flow, and observe the end-tidal CO2 trend.",
+      "Stop the triggering agents, ventilate with 100% oxygen, actively cool and treat hyperkalaemia, and give IV dantrolene 2.5 mg/kg bolus.",
+      "Give IV noradrenaline as the definitive treatment and defer dantrolene unless cardiac arrest occurs."
+    ],
+    "correct_index": 3,
+    "explanation": "An unexplained rapid rise in end-tidal CO2 is the earliest reliable sign of malignant hyperthermia, and the volatile anaesthetic and suxamethonium are recognised triggers. Stop the triggers, hyperventilate with 100% oxygen, actively cool, treat hyperkalaemia, and administer IV dantrolene 2.5 mg/kg bolus. Waiting for severe hyperthermia delays treatment; Intralipid is for local anaesthetic toxicity, and noradrenaline is not the definitive antidote.",
+    "nigeria_guideline_note": "Do not wait for late severe hyperthermia: an unexplained rapid EtCO2 rise during exposure to triggering agents warrants immediate MH treatment.",
+    "source_citation": "Anaesthesia, Airway Management & Critical Care: ASA, Mallampati, RSI, LAST, Malignant Hyperthermia & ICU Shock",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-85c4dd0085"
+  },
+  {
+    "id": "ai-mcq-mdcn-e6ddbe5f02",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Dermatology",
+    "subtopic": "SJS/TEN: Nikolsky sign and urgent ocular assessment",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 27-year-old woman develops fever, painful oral and ocular erosions, atypical target lesions, and widespread epidermal detachment after taking cotrimoxazole. Gentle lateral pressure causes the epidermis to slough. Which interpretation and immediate management are most appropriate?",
+    "options": [
+      "This is consistent with SJS/TEN and a positive Nikolsky sign; stop cotrimoxazole immediately and arrange urgent ophthalmology review",
+      "This is bullous pemphigoid with a negative Nikolsky sign; continue cotrimoxazole and arrange routine ophthalmology review",
+      "This is pemphigus vulgaris with a negative Nikolsky sign; continue cotrimoxazole and start topical antifungal treatment",
+      "This is scabies with a positive Nikolsky sign; treat household contacts with permethrin and defer eye assessment",
+      "This is pityriasis versicolor; confirm with KOH and use ketoconazole shampoo before reviewing the medication"
+    ],
+    "correct_index": 0,
+    "explanation": "Cotrimoxazole is a recognised SJS/TEN trigger, and epidermal sloughing with lateral pressure is a positive Nikolsky sign. Immediate withdrawal of the culprit drug is the most important intervention; ocular involvement requires urgent ophthalmology review to reduce the risk of symblepharon and blindness. Bullous pemphigoid usually has a negative Nikolsky sign, while the fungal and infestation diagnoses do not explain this acute mucocutaneous presentation.",
+    "nigeria_guideline_note": "In suspected SJS/TEN, immediately stop the suspected drug and obtain urgent ophthalmology review when the eyes are involved.",
+    "source_citation": "Nigerian & Tropical Dermatology: SJS/TEN, Leprosy, Blistering Diseases, Mycoses & Kaposi Sarcoma",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-e6ddbe5f02"
+  },
+  {
+    "id": "ai-mcq-mdcn-252e65ac4a",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Preventive Dentistry & Periodontology",
+    "subtopic": "Erythroplakia and biopsy of persistent oral ulceration",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 58-year-old patient presents to a Nigerian dental clinic with an unexplained oral ulcer on the lateral border of the tongue that has persisted for three weeks. Examination also reveals a distinct red mucosal patch. Which is the most appropriate next step?",
+    "options": [
+      "Reassure the patient because oral ulcers commonly persist for more than two weeks",
+      "Prescribe chlorhexidine mouthwash and review the lesion after six months",
+      "Biopsy the persistent ulcer to rule out oral squamous cell carcinoma",
+      "Treat the red patch as low-risk leukoplakia and defer investigation unless it becomes painful",
+      "Record the lesion as gingivitis and perform scaling and root planing"
+    ],
+    "correct_index": 2,
+    "explanation": "An unexplained oral ulcer persisting for more than two weeks must be biopsied to rule out oral squamous cell carcinoma. Erythroplakia has the highest malignant transformation risk among the potentially malignant disorders listed in the source, reinforcing the need not to dismiss the red lesion or defer investigation.",
+    "nigeria_guideline_note": "Biopsy an unexplained oral ulcer persisting beyond two weeks, and regard erythroplakia as the potentially malignant disorder with the highest transformation risk.",
+    "source_citation": "Preventive Dentistry, Community Oral Health & Periodontology (MDCN Dental BDS)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-252e65ac4a"
+  },
+  {
+    "id": "ai-mcq-mdcn-83f7ead849",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_dental",
+      "mdcn_medical"
+    ],
+    "subject": "Medical Ethics & Jurisprudence",
+    "subtopic": "MDCN disciplinary process and appeal route",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A complaint alleging serious professional misconduct by a doctor is referred to the MDCN. After preliminary inquiry, the matter proceeds to the formal disciplinary body. Which statement correctly describes the process and status of that body?",
+    "options": [
+      "The MDPDT conducts the preliminary inquiry, and its decisions are appealed directly to the High Court",
+      "The Investigative Panel conducts the preliminary inquiry, after which the MDPDT—having the status of a High Court—hears the matter; appeals go directly to the Court of Appeal",
+      "The Investigative Panel imposes erasure, and the MDPDT reviews the matter as an administrative advisory committee",
+      "The matter proceeds first to the Court of Appeal, which refers it to the Investigative Panel for final determination",
+      "The MDPDT is a preliminary inquiry body, and appeals from it are heard by the Investigative Panel"
+    ],
+    "correct_index": 1,
+    "explanation": "The MDCN process begins with the Investigative Panel’s preliminary inquiry and proceeds to the Medical and Dental Practitioners Disciplinary Tribunal (MDPDT). The MDPDT has the status of a High Court, and appeals go directly to the Court of Appeal. The Investigative Panel is not the formal tribunal that determines the disciplinary matter.",
+    "nigeria_guideline_note": "Remember the sequence: Investigative Panel first, then the MDPDT; appeals from the MDPDT go directly to the Court of Appeal.",
+    "source_citation": "MDCN Code of Medical Ethics, Clinical Governance, Negligence & Medical Jurisprudence in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-83f7ead849"
+  },
+  {
+    "id": "ai-mcq-mdcn-0e9e8e6d45",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Preventive Dentistry & Periodontology",
+    "subtopic": "Subgingival biofilm and gingivitis versus periodontitis",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 46-year-old patient attending a dental clinic in Enugu has bleeding gums and periodontal pockets measuring 5 mm. Clinical examination shows loss of clinical attachment, and a periapical radiograph demonstrates horizontal alveolar bone loss. Which interpretation best integrates the periodontal findings and the associated subgingival biofilm?",
+    "options": [
+      "Plaque-induced gingivitis associated with aerobic Gram-positive cocci, without periodontal destruction",
+      "Periodontitis associated with anaerobic Gram-negative organisms, including the Red Complex",
+      "Plaque-induced gingivitis associated with the Red Complex, but without attachment or bone loss",
+      "Periodontitis associated with supragingival Streptococcus mutans as the defining subgingival flora",
+      "Healthy periodontium, because bleeding on probing excludes periodontal attachment loss"
+    ],
+    "correct_index": 1,
+    "explanation": "Clinical attachment loss, a periodontal pocket, and radiographic bone loss indicate periodontitis, not gingivitis. The Red Complex—Porphyromonas gingivalis, Tannerella forsythia, and Treponema denticola—is associated with anaerobic subgingival biofilm and periodontitis. Gingivitis is limited to the gingiva and has no clinical attachment or alveolar bone loss.",
+    "nigeria_guideline_note": "For exams, distinguish reversible gingivitis from periodontitis by the presence of clinical attachment loss and radiographic bone loss.",
+    "source_citation": "Preventive Dentistry, Community Oral Health & Periodontology (MDCN Dental BDS)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-0e9e8e6d45"
+  },
+  {
+    "id": "ai-mcq-mdcn-2c7ab93729",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Preventive Dentistry & Periodontology",
+    "subtopic": "Community water fluoridation and acute fluoride toxicity",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A community oral-health team is reviewing its water-fluoridation target while a clinician assesses a child who accidentally ingested 75 mg of fluoride. The child weighs 15 kg. Which statement correctly combines the recommended water level with the fluoride-toxicity protocol in the provided material?",
+    "options": [
+      "Target 0.1–0.3 ppm in water; 75 mg is below the probable toxic dose, so no first aid is indicated",
+      "Target 0.7–1.0 ppm in water; 75 mg equals 5 mg fluoride/kg, the probable toxic dose, and milk or calcium is used to bind fluoride",
+      "Target 2–4 ppm in water; 75 mg equals 1 mg fluoride/kg, and chlorhexidine is used to bind fluoride",
+      "Target 0.7–1.0 ppm in water; probable toxicity begins at 10 mg fluoride/kg, and water alone binds fluoride",
+      "Target 5 ppm in water; 75 mg equals 5 mg fluoride/kg, and metronidazole is used to bind fluoride"
+    ],
+    "correct_index": 1,
+    "explanation": "The child’s exposure is 75 mg ÷ 15 kg = 5 mg fluoride/kg, which matches the source’s probable toxic dose. The stated first aid is milk or calcium to bind fluoride. The optimal community water-fluoridation level is 0.7–1.0 ppm; the other options give incorrect targets, thresholds, or treatments.",
+    "nigeria_guideline_note": "The high-yield figures are 0.7–1.0 ppm for optimal community water fluoridation and 5 mg fluoride/kg as the probable toxic dose.",
+    "source_citation": "Preventive Dentistry, Community Oral Health & Periodontology (MDCN Dental BDS)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-2c7ab93729"
+  },
+  {
+    "id": "ai-mcq-mdcn-d1c39fe5a9",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_dental",
+      "mdcn_medical"
+    ],
+    "subject": "Medical Ethics & Jurisprudence",
+    "subtopic": "Biomedical ethics and a competent adult’s refusal of treatment",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A competent adult Jehovah’s Witness with severe anaemia understands that a blood transfusion may be life-saving, has had the risks and alternatives explained, and consistently refuses transfusion on religious grounds. Which ethical principle most directly supports respecting this decision?",
+    "options": [
+      "Autonomy",
+      "Beneficence",
+      "Non-maleficence",
+      "Justice",
+      "Doctrine of necessity"
+    ],
+    "correct_index": 0,
+    "explanation": "Autonomy requires respect for a competent adult’s informed decision about their own body, including refusal of life-saving treatment. Beneficence concerns acting in the patient’s clinical best interest, but does not remove a competent adult’s right to refuse; non-maleficence and justice address avoiding harm and equitable allocation, respectively. The doctrine of necessity applies to an incapacitated patient when no legal surrogate is immediately available.",
+    "nigeria_guideline_note": "A competent adult may refuse a life-saving blood transfusion on religious grounds after valid informed consent requirements are met.",
+    "source_citation": "MDCN Code of Medical Ethics, Clinical Governance, Negligence & Medical Jurisprudence in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-d1c39fe5a9"
+  },
+  {
+    "id": "ai-mcq-mdcn-3a6d772a9e",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Radiology & Imaging",
+    "subtopic": "Pneumoperitoneum on erect chest radiograph",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 38-year-old man presents with sudden severe abdominal pain and guarding. An erect chest radiograph is obtained while the team evaluates him for a perforated viscus. Which plain-film finding most strongly supports pneumoperitoneum?",
+    "options": [
+      "A crescent of free gas beneath the right hemidiaphragm",
+      "A crescent-shaped opacity with a meniscus at the right lung base",
+      "A central dilated bowel loop with valvulae conniventes crossing its full width",
+      "A peripheral bowel loop with haustra crossing only part of its lumen",
+      "A hyperdense biconvex collection on non-contrast CT of the head"
+    ],
+    "correct_index": 0,
+    "explanation": "Free air beneath the right hemidiaphragm on an erect chest radiograph is the classic plain-film sign of pneumoperitoneum from a perforated viscus. A basal meniscus suggests pleural effusion, while the other options describe bowel obstruction patterns or an intracranial haematoma.",
+    "nigeria_guideline_note": "In a patient with suspected perforation, look for free air beneath the right hemidiaphragm on an erect CXR.",
+    "source_citation": "Diagnostic Radiology & Imaging Principles: CXR, Acute Abdomen X-Ray, Head CT, FAST Ultrasound & Safety",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-3a6d772a9e"
+  },
+  {
+    "id": "ai-mcq-mdcn-bdb6c136db",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Psychiatry",
+    "subtopic": "Schneider first-rank symptoms and clozapine monitoring",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A patient with a year-long history of schizophrenia describes hearing voices commenting on his actions and believes his thoughts are being broadcast to others. He has not improved despite adequate trials of two antipsychotics. Which treatment plan best fits this presentation?",
+    "options": [
+      "Continue the same antipsychotic without further review because thought broadcasting is a negative symptom",
+      "Start clozapine and arrange regular FBC/ANC monitoring",
+      "Start clozapine without blood monitoring because two previous treatments have failed",
+      "Treat with CBT alone because third-person voices exclude schizophrenia",
+      "Diagnose delirium and investigate hypoglycaemia as the sole explanation"
+    ],
+    "correct_index": 1,
+    "explanation": "Third-person running-commentary voices and thought broadcasting are positive, Schneider first-rank symptoms supporting schizophrenia. Failure of two antipsychotics indicates treatment resistance, for which clozapine is recommended. Regular FBC/ANC monitoring is mandatory because of the risk of agranulocytosis; omitting it is unsafe.",
+    "nigeria_guideline_note": "After failure of two antipsychotics, clozapine is an option, but regular FBC/ANC monitoring for agranulocytosis is mandatory.",
+    "source_citation": "Psychiatry: Schizophrenia, Antipsychotics/NMS, Substance Use (Wernicke's) & Delirium vs Dementia",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-bdb6c136db"
+  },
+  {
+    "id": "ai-mcq-mdcn-f1e2d6a2c5",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical",
+      "primary_wacs"
+    ],
+    "subject": "Orthopaedics & Trauma",
+    "subtopic": "Forearm fracture eponyms: Monteggia injury",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 27-year-old man presents after a fall onto his arm. Radiographs show a fracture of the proximal ulna together with dislocation of the radial head. Which eponym best describes this injury?",
+    "options": [
+      "Colles fracture",
+      "Smith fracture",
+      "Monteggia fracture-dislocation",
+      "Galeazzi fracture-dislocation",
+      "Scaphoid fracture"
+    ],
+    "correct_index": 2,
+    "explanation": "A Monteggia injury consists of a proximal ulna fracture with radial head dislocation. A Galeazzi injury instead combines a distal radius fracture with distal radioulnar joint dislocation. Colles and Smith describe distal radius displacement patterns, while a scaphoid fracture is a separate carpal injury.",
+    "nigeria_guideline_note": "Remember MUGR: Monteggia is an Ulna fracture with radial head dislocation.",
+    "source_citation": "Orthopaedics & Trauma: Open Fractures, Wrist/Forearm Eponyms, Compartment Syndrome & Osteomyelitis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-f1e2d6a2c5"
+  },
+  {
+    "id": "ai-mcq-mdcn-9c6a8ce8a7",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Psychiatry",
+    "subtopic": "Bipolar mania and lithium toxicity",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A man with Bipolar I disorder taking lithium develops coarse tremor, unsteady gait and slurred speech after several days of diarrhoea and starting a thiazide. His serum lithium concentration is 1.8 mmol/L. Which is the best interpretation of these findings?",
+    "options": [
+      "Lithium toxicity, precipitated by dehydration and the thiazide, with a concentration above the stated toxic threshold",
+      "Expected lithium adverse effects at a non-toxic concentration, unrelated to the recent illness",
+      "A new manic episode causing tremor, ataxia and dysarthria",
+      "Neuroleptic malignant syndrome caused by lithium",
+      "Serotonin syndrome caused by the thiazide"
+    ],
+    "correct_index": 0,
+    "explanation": "A lithium concentration above 1.5 mmol/L together with coarse tremor, ataxia and dysarthria indicates lithium toxicity. Dehydration and thiazides are listed precipitants. The presentation is not a manic syndrome, and neither NMS nor serotonin syndrome is supported by the history provided.",
+    "nigeria_guideline_note": "Lithium has a narrow therapeutic index: watch for toxicity, especially with dehydration or interacting medicines such as thiazides.",
+    "source_citation": "Psychiatry: Depression, Bipolar Disorder, Suicide Risk Assessment & Anxiety Disorders",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-9c6a8ce8a7"
+  },
+  {
+    "id": "ai-mcq-mdcn-9b670037d1",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Radiology & Imaging",
+    "subtopic": "Iodinated contrast precautions, metformin and MRI contraindications",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 68-year-old woman with diabetes and dehydration, eGFR 27 mL/min, and a non-MRI-conditional pacemaker is being assessed for abdominal imaging. The team is considering a clinically indicated contrast-enhanced CT and has also asked whether MRI is an alternative. Which imaging safety plan best follows the provided principles?",
+    "options": [
+      "Avoid MRI because of the non-MRI-conditional pacemaker; if iodinated contrast CT proceeds, pre-hydrate with IV 0.9% saline and hold metformin for 48 hours.",
+      "Proceed with MRI because pacemakers are not an MRI contraindication; continue metformin and give no hydration before contrast CT.",
+      "Use gadolinium-enhanced MRI because severe renal impairment prevents nephrogenic systemic fibrosis; continue metformin.",
+      "Proceed with iodinated contrast without hydration because diabetes and eGFR 27 do not increase contrast nephropathy risk; continue metformin.",
+      "Avoid both CT and MRI because eGFR below 30 is an absolute contraindication to all contrast imaging, and hydration is not indicated."
+    ],
+    "correct_index": 0,
+    "explanation": "A non-MRI-conditional pacemaker is an MRI contraindication. With eGFR 27 mL/min, diabetes and dehydration, she is at high risk of iodinated contrast nephropathy; if contrast CT is undertaken, the source recommends pre-hydration with IV 0.9% normal saline and withholding metformin for 48 hours when eGFR is reduced. Severe renal failure also raises concern for gadolinium-associated nephrogenic systemic fibrosis, so gadolinium MRI is not the safe alternative proposed in the distractor.",
+    "nigeria_guideline_note": "For reduced eGFR with iodinated contrast, remember IV normal-saline pre-hydration and a 48-hour metformin hold, while checking MRI implant safety.",
+    "source_citation": "Diagnostic Radiology & Imaging Principles: CXR, Acute Abdomen X-Ray, Head CT, FAST Ultrasound & Safety",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-9b670037d1"
+  },
+  {
+    "id": "ai-mcq-mdcn-7e14ad7fe1",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Ophthalmology & ENT",
+    "subtopic": "Acute angle-closure glaucoma",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 62-year-old woman presents to a Nigerian emergency department with sudden severe pain in one eye, headache, vomiting and halos around lights. The cornea is hazy, the pupil is fixed and mid-dilated, and the globe feels stony-hard. Which immediate treatment specified in the source is most appropriate?",
+    "options": [
+      "IV acetazolamide 500 mg",
+      "Topical steroid drops alone",
+      "Topical cyclopentolate alone",
+      "Oral amoxicillin",
+      "Laser peripheral iridotomy as the only immediate measure"
+    ],
+    "correct_index": 0,
+    "explanation": "This presentation is acute angle-closure glaucoma: severe ocular pain with systemic symptoms, halos, hazy cornea, fixed mid-dilated pupil and a stony-hard globe. The source identifies IV acetazolamide 500 mg as emergency treatment, alongside topical pilocarpine/timolol and IV mannitol, followed by laser peripheral iridotomy. Cyclopentolate is listed for anterior uveitis, while topical steroids alone do not treat this emergency.",
+    "nigeria_guideline_note": "A painful red eye with a hazy cornea and fixed mid-dilated pupil is an emergency; the source specifies IV acetazolamide 500 mg.",
+    "source_citation": "Ophthalmology & ENT High-Yield (MDCN & MBBS): Red Eye, Glaucoma, Epistaxis & Deep Neck Infections",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-7e14ad7fe1"
+  },
+  {
+    "id": "ai-mcq-mdcn-5c6af0b3b6",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical"
+    ],
+    "subject": "Psychiatry",
+    "subtopic": "Neuroleptic malignant syndrome versus serotonin syndrome",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A patient recently treated with an antipsychotic develops fever, autonomic instability and severe generalized lead-pipe rigidity. Creatine kinase is 2,400 U/L. Which is the best immediate management?",
+    "options": [
+      "Continue the antipsychotic and give an anticholinergic for acute dystonia",
+      "Stop the antipsychotic, provide supportive cooling and IV fluids, and use dantrolene or bromocriptine",
+      "Diagnose serotonin syndrome on the basis of lead-pipe rigidity and treat the clonus",
+      "Give IV thiamine before glucose as the primary treatment",
+      "Start clozapine and arrange routine outpatient blood monitoring"
+    ],
+    "correct_index": 1,
+    "explanation": "Fever, autonomic instability, lead-pipe rigidity and markedly elevated CK after antipsychotic exposure are characteristic of NMS. Stop the antipsychotic immediately, provide supportive cooling and IV fluids, and use dantrolene or bromocriptine. Serotonin syndrome is classically distinguished by hyperreflexia and clonus, which are not described here.",
+    "nigeria_guideline_note": "In suspected NMS, stop the antipsychotic immediately; lead-pipe rigidity and raised CK contrast with the clonus and hyperreflexia of serotonin syndrome.",
+    "source_citation": "Psychiatry: Schizophrenia, Antipsychotics/NMS, Substance Use (Wernicke's) & Delirium vs Dementia",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-5c6af0b3b6"
+  },
+  {
+    "id": "ai-mcq-mdcn-0f58aea67a",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_dental",
+      "mdcn_medical"
+    ],
+    "subject": "Medical Ethics & Jurisprudence",
+    "subtopic": "Compulsory Treatment and Care for Victims of Gunshot Act 2017",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A man with a gunshot wound is brought to a Nigerian emergency department by bystanders. He is unstable, and no police report accompanies him. What should the hospital do first?",
+    "options": [
+      "Refuse treatment until the police provide a written report",
+      "Commence immediate treatment and notify the police within 2 hours of commencing treatment",
+      "Notify the police and wait for their permission before treating him",
+      "Treat him only after obtaining written consent from a police officer",
+      "Transfer him to a police station before providing emergency care"
+    ],
+    "correct_index": 1,
+    "explanation": "The Compulsory Treatment and Care for Victims of Gunshot Act 2017 requires hospitals to treat gunshot victims immediately without first demanding a police report. The police must then be notified within 2 hours of commencing treatment. Waiting for a report or permission would improperly delay the required treatment.",
+    "nigeria_guideline_note": "For a gunshot victim, treat first without demanding a police report and notify the police within 2 hours of commencing treatment.",
+    "source_citation": "MDCN Code of Medical Ethics, Clinical Governance, Negligence & Medical Jurisprudence in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-0f58aea67a"
+  },
+  {
+    "id": "ai-mcq-mdcn-b9a6e154cd",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs",
+      "mdcn",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_final",
+      "mdcn_medical",
+      "primary_wacs"
+    ],
+    "subject": "Orthopaedics & Trauma",
+    "subtopic": "Fat embolism syndrome after long-bone fracture",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 24-year-old man is admitted with a femoral shaft fracture. Thirty-six hours later, he becomes hypoxic and confused, and develops a petechial rash over his upper chest and conjunctiva. What is the best management approach?",
+    "options": [
+      "Treat as fat embolism syndrome with supportive oxygen and ICU-level care, and arrange early fracture fixation",
+      "Treat as isolated pulmonary embolism with anticoagulation as the sole immediate intervention",
+      "Treat as wound infection with antibiotics alone and defer fracture stabilization",
+      "Perform emergency fasciotomy because petechiae indicate compartment syndrome",
+      "Reassure and observe because hypoxia and confusion are expected after a femoral fracture"
+    ],
+    "correct_index": 0,
+    "explanation": "The timing after a long-bone fracture and the combination of hypoxaemia, neurological confusion, and petechiae are characteristic of fat embolism syndrome. The source recommends supportive oxygen and ICU care with early fracture fixation. The presentation is not explained by isolated wound infection or compartment syndrome, and reassurance or anticoagulation alone does not address the recommended management.",
+    "nigeria_guideline_note": "The 24–72-hour combination of hypoxia, confusion, and petechial rash after a long-bone fracture should prompt supportive care and early fixation for fat embolism syndrome.",
+    "source_citation": "Orthopaedics & Trauma: Open Fractures, Wrist/Forearm Eponyms, Compartment Syndrome & Osteomyelitis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-b9a6e154cd"
   }
 ]
