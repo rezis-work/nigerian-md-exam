@@ -11,11 +11,13 @@ import {
   Layers,
   LayoutDashboard,
   Loader2,
+  LogOut,
   Stethoscope,
   Users,
 } from "lucide-react";
-import { api } from "@/lib/api";
+import { api, clearAuthToken, getStoredToken } from "@/lib/api";
 import type { DashboardData, ExamTrack, ModuleId, TrackId, UserProfile } from "@/lib/types";
+import { AuthScreen } from "@/components/AuthScreen";
 import { DashboardView } from "@/components/DashboardView";
 import { MentorsView } from "@/components/MentorsView";
 import { RagCopilotView } from "@/components/RagCopilotView";
@@ -71,10 +73,9 @@ export default function HomePage() {
   useEffect(() => {
     async function boot() {
       try {
-        const [healthRes, tracksRes, demoRes] = await Promise.all([
+        const [healthRes, tracksRes] = await Promise.all([
           api.health(),
           api.getTracks(),
-          api.demoLogin(),
         ]);
         setAiStatus({
           provider: healthRes.ai_provider,
@@ -82,10 +83,21 @@ export default function HomePage() {
           models: healthRes.models,
         });
         setTracks(tracksRes.tracks);
-        setUser(demoRes.user);
-        setActiveTrackId(demoRes.user.active_track);
-        setActiveSubTrackId(demoRes.user.active_sub_track);
-        await refreshDashboard(demoRes.user.active_track, demoRes.user.active_sub_track);
+
+        // Restore existing student session if a valid token is stored; otherwise present Sign In / Sign Up
+        const token = getStoredToken();
+        if (token) {
+          try {
+            const me = await api.me();
+            setUser(me);
+            setActiveTrackId(me.active_track);
+            setActiveSubTrackId(me.active_sub_track);
+            await refreshDashboard(me.active_track, me.active_sub_track);
+          } catch {
+            clearAuthToken();
+            setUser(null);
+          }
+        }
       } catch (err: unknown) {
         setBootError(err instanceof Error ? err.message : "Could not connect to MedPrep NG backend.");
       } finally {
@@ -94,6 +106,22 @@ export default function HomePage() {
     }
     boot();
   }, []);
+
+  const handleAuthenticated = async (authedUser: UserProfile) => {
+    setUser(authedUser);
+    setActiveTrackId(authedUser.active_track);
+    setActiveSubTrackId(authedUser.active_sub_track);
+    setActiveModule("dashboard");
+    setDashboard(null);
+    await refreshDashboard(authedUser.active_track, authedUser.active_sub_track);
+  };
+
+  const handleSignOut = () => {
+    clearAuthToken();
+    setUser(null);
+    setDashboard(null);
+    setActiveModule("dashboard");
+  };
 
   const currentTrack = tracks.find((t) => t.id === activeTrackId) || tracks[0];
   const currentSubTrack =
@@ -154,6 +182,10 @@ export default function HomePage() {
     );
   }
 
+  if (!user) {
+    return <AuthScreen tracks={tracks} onAuthenticated={handleAuthenticated} />;
+  }
+
   return (
     <div className="min-h-screen flex flex-col bg-slate-50">
       {/* Top Global Header + 3-Track Split Switcher */}
@@ -196,10 +228,10 @@ export default function HomePage() {
             })}
           </div>
 
-          {/* AI & User Pill */}
-          <div className="hidden xl:flex items-center gap-2.5 text-xs">
+          {/* Student Account & Sign Out */}
+          <div className="flex items-center gap-2 text-xs">
             <span
-              className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-medium border ${
+              className={`hidden xl:inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 font-medium border ${
                 aiStatus?.live
                   ? "bg-emerald-50 border-emerald-200 text-emerald-800"
                   : "bg-slate-100 border-slate-200 text-slate-700"
@@ -208,9 +240,30 @@ export default function HomePage() {
               <Database className="h-3.5 w-3.5 text-emerald-600" />
               {aiStatus?.live ? "AI Clinical Tutor • Active" : "Study Library • Active"}
             </span>
-            {user && (
-              <span className="text-slate-600 font-medium truncate max-w-[160px]">{user.full_name}</span>
-            )}
+            <div className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-2.5 py-1">
+              <div className="h-6 w-6 rounded-full bg-emerald-700 text-white text-[10px] font-extrabold flex items-center justify-center shrink-0">
+                {user.full_name
+                  .split(" ")
+                  .filter(Boolean)
+                  .slice(0, 2)
+                  .map((p) => p[0]?.toUpperCase())
+                  .join("") || "ST"}
+              </div>
+              <div className="leading-tight max-w-[140px]">
+                <div className="font-bold text-slate-900 truncate text-[11px]">{user.full_name}</div>
+                <div className="text-[10px] text-slate-500 truncate">
+                  {user.is_demo ? "Demo Student" : "Student"}
+                </div>
+              </div>
+              <button
+                onClick={handleSignOut}
+                className="ml-1 inline-flex items-center gap-1 rounded-lg border border-slate-200 bg-white px-2 py-1 text-[11px] font-semibold text-slate-600 hover:text-rose-700 hover:border-rose-200 hover:bg-rose-50 transition-colors"
+                title="Sign out"
+              >
+                <LogOut className="h-3 w-3" />
+                <span className="hidden sm:inline">Sign Out</span>
+              </button>
+            </div>
           </div>
         </div>
 

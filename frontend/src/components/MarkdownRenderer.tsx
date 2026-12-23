@@ -46,27 +46,48 @@ function decorateCitations(
   });
 }
 
+function normalizeMedicalMarkdown(raw: string): string {
+  // Ensure ATX headings like "###Dose" or "#Malaria" (followed by a letter, not "#1") have a space so react-markdown parses them cleanly
+  return (raw || "").replace(/^([ \t]*#{1,6})([A-Za-z])/gm, "$1 $2");
+}
+
 export function MarkdownRenderer({ content, className = "", onCitationClick }: Props) {
+  const normalized = normalizeMedicalMarkdown(content);
   return (
     <div className={`medical-prose text-[14.5px] text-slate-800 leading-[1.68] ${className}`}>
       <ReactMarkdown
         remarkPlugins={[remarkGfm]}
         components={{
           h1: ({ children }) => (
-            <h1 className="text-[17px] font-extrabold text-slate-950 mt-4 mb-2 pb-1.5 border-b border-slate-100">
+            <h1 className="text-[17px] font-extrabold text-slate-950 mt-4 mb-2 pb-1.5 border-b border-slate-100 first:mt-0">
               {children}
             </h1>
           ),
           h2: ({ children }) => (
-            <h2 className="text-[15.5px] font-bold text-slate-900 mt-4 mb-1.5 tracking-tight">
+            <h2 className="text-[15.5px] font-bold text-slate-900 mt-4 mb-1.5 tracking-tight first:mt-0">
               {children}
             </h2>
           ),
           h3: ({ children }) => (
-            <h3 className="text-[14px] font-bold text-emerald-900 mt-3.5 mb-1.5 flex items-center gap-1.5">
-              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 inline-block" />
+            <h3 className="text-[14px] font-bold text-emerald-900 mt-3.5 mb-1.5 flex items-center gap-1.5 first:mt-0">
+              <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 inline-block shrink-0" />
               {children}
             </h3>
+          ),
+          h4: ({ children }) => (
+            <h4 className="text-[13.5px] font-bold text-slate-800 mt-3 mb-1 first:mt-0">
+              {children}
+            </h4>
+          ),
+          h5: ({ children }) => (
+            <h5 className="text-[13px] font-bold text-slate-700 mt-2.5 mb-1 first:mt-0">
+              {children}
+            </h5>
+          ),
+          h6: ({ children }) => (
+            <h6 className="text-[12.5px] font-bold uppercase tracking-wide text-slate-600 mt-2 mb-1 first:mt-0">
+              {children}
+            </h6>
           ),
           p: ({ children }) => (
             <p className="mb-3 last:mb-0 leading-[1.68]">
@@ -130,7 +151,7 @@ export function MarkdownRenderer({ content, className = "", onCitationClick }: P
           hr: () => <hr className="my-3.5 border-slate-200" />,
         }}
       >
-        {content}
+        {normalized}
       </ReactMarkdown>
     </div>
   );

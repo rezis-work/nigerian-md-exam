@@ -411,4 +411,94 @@ def test_expanded_24_station_mdcn_osce_circuit():
         assert sc["score_percent"] >= 70.0
 
 
+def test_student_auth_isolation_and_flashcard_crud():
+    import uuid as _uuid
+
+    with TestClient(app) as client:
+        # 1. Unauthenticated /api/auth/me must return 401
+        r_unauth = client.get("/api/auth/me")
+        assert r_unauth.status_code == 401
+
+        # 2. Register Student A & Student B (strictly isolated student accounts)
+        tag = _uuid.uuid4().hex[:8]
+        email_a = f"amina.{tag}@medprep.ng"
+        email_b = f"tunde.{tag}@medprep.ng"
+
+        ra = client.post(
+            "/api/auth/register",
+            json={
+                "email": email_a,
+                "full_name": "Dr. Amina Abdullahi",
+                "password": "password123",
+                "active_track": "mdcn",
+                "active_sub_track": "mdcn_medical",
+                "school_or_country": "ABU Zaria",
+            },
+        )
+        assert ra.status_code == 200
+        user_a = ra.json()["user"]
+        assert user_a["role"] == "student"
+        assert user_a["is_demo"] is False
+        headers_a = {"Authorization": f"Bearer {ra.json()['access_token']}"}
+
+        rb = client.post(
+            "/api/auth/register",
+            json={
+                "email": email_b,
+                "full_name": "Tunde Bakare",
+                "password": "password123",
+                "active_track": "mbbs",
+                "active_sub_track": "mbbs_final",
+                "school_or_country": "UNILAG",
+            },
+        )
+        assert rb.status_code == 200
+        headers_b = {"Authorization": f"Bearer {rb.json()['access_token']}"}
+
+        # 3. Both new students start cleanly at Level 0 • Fresh Starter
+        dash_a = client.get("/api/analytics/dashboard?exam_track=mdcn", headers=headers_a).json()
+        assert dash_a["student_level"]["level"] == 0
+        assert dash_a["student_level"]["xp"] == 0
+
+        # 4. Student A creates a Markdown flashcard (with # heading) + generates 2 AI cards via Luna
+        r_fc = client.post(
+            "/api/analytics/flashcards",
+            json={
+                "exam_track": "mdcn",
+                "subject": "Obstetrics & Gynaecology",
+                "front": "### Eclampsia Monitoring\nWhat are the **3 clinical checks** before MgSO4?",
+                "back": "# Pritchard Safety\n- Patellar reflex present\n- RR >= 16/min\n- Urine output >= 30 mL/hr",
+                "citation": "FMOH Nigeria",
+            },
+            headers=headers_a,
+        )
+        assert r_fc.status_code == 200
+        fc_id = r_fc.json()["id"]
+
+        r_gen = client.post(
+            "/api/analytics/flashcards/generate",
+            json={"exam_track": "mdcn", "subject": "Paediatrics", "topic": "Severe Malaria <20kg", "count": 2},
+            headers=headers_a,
+        )
+        assert r_gen.status_code == 200
+        assert r_gen.json()["created_count"] >= 1
+
+        # 5. Strict Isolation: Student B sees 0 flashcards on mdcn and CANNOT delete Student A's card
+        list_b = client.get("/api/analytics/flashcards?exam_track=mdcn", headers=headers_b).json()
+        assert len(list_b["flashcards"]) == 0
+
+        r_del_b = client.delete(f"/api/analytics/flashcards/{fc_id}", headers=headers_b)
+        assert r_del_b.status_code == 404
+
+        # 6. Student A can log back in and delete their own flashcard cleanly
+        r_login = client.post("/api/auth/login", json={"email": email_a, "password": "password123"})
+        assert r_login.status_code == 200
+        assert r_login.json()["user"]["email"] == email_a
+
+        r_del_a = client.delete(f"/api/analytics/flashcards/{fc_id}", headers=headers_a)
+        assert r_del_a.status_code == 200
+        assert r_del_a.json()["deleted"] is True
+
+
+
 

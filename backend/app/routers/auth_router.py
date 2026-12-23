@@ -8,6 +8,7 @@ from app.auth import (
     ensure_demo_user,
     get_current_user,
     register_user,
+    require_authenticated_user,
     verify_password,
 )
 from app.db import User, get_db
@@ -45,6 +46,8 @@ def _user_dict(user: User) -> dict:
         "id": user.id,
         "email": user.email,
         "full_name": user.full_name,
+        "role": "student",
+        "is_demo": user.id == "demo-ng-medstudent",
         "active_track": user.active_track,
         "active_sub_track": user.active_sub_track,
         "school_or_country": user.school_or_country or "",
@@ -57,13 +60,16 @@ def _user_dict(user: User) -> dict:
 def api_register(req: RegisterRequest, db: Session = Depends(get_db)):
     if req.active_track not in TRACKS:
         raise HTTPException(status_code=400, detail="Invalid exam track")
+    track = TRACKS[req.active_track]
+    valid_subs = {s["id"] for s in track["sub_tracks"]}
+    resolved_sub = req.active_sub_track if req.active_sub_track in valid_subs else track["sub_tracks"][0]["id"]
     user = register_user(
         db=db,
         email=req.email,
         full_name=req.full_name,
         password=req.password,
         active_track=req.active_track,
-        active_sub_track=req.active_sub_track,
+        active_sub_track=resolved_sub,
         school_or_country=req.school_or_country,
     )
     return {"access_token": create_access_token(user.id), "user": _user_dict(user)}
@@ -84,7 +90,7 @@ def api_demo_login(db: Session = Depends(get_db)):
 
 
 @router.get("/me")
-def api_me(user: User = Depends(get_current_user)):
+def api_me(user: User = Depends(require_authenticated_user)):
     return _user_dict(user)
 
 

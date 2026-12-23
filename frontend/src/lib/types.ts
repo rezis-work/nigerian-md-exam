@@ -35,9 +35,13 @@ export interface UserProfile {
   id: string;
   email: string;
   full_name: string;
+  role?: string;
+  is_demo?: boolean;
   active_track: TrackId;
   active_sub_track: string;
   school_or_country: string;
+  target_exam_date?: string;
+  daily_question_goal?: number;
 }
 
 export interface Citation {

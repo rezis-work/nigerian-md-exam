@@ -76,6 +76,15 @@ def get_current_user(
     return user
 
 
+def require_authenticated_user(
+    credentials: Optional[HTTPAuthorizationCredentials] = Depends(bearer_scheme),
+    db: Session = Depends(get_db),
+) -> User:
+    if credentials is None or not credentials.credentials:
+        raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Authentication required")
+    return get_current_user(credentials=credentials, db=db)
+
+
 def register_user(
     db: Session,
     email: str,
@@ -85,17 +94,26 @@ def register_user(
     active_sub_track: str = "mdcn_medical",
     school_or_country: str = "",
 ) -> User:
-    existing = db.query(User).filter(User.email == email.lower().strip()).first()
+    norm_email = (email or "").lower().strip()
+    clean_name = (full_name or "").strip()
+    if "@" not in norm_email or "." not in norm_email.split("@")[-1]:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Please enter a valid email address")
+    if len(clean_name) < 2:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Please enter your full name")
+    if len(password or "") < 6:
+        raise HTTPException(status_code=status.HTTP_400_BAD_REQUEST, detail="Password must be at least 6 characters")
+
+    existing = db.query(User).filter(User.email == norm_email).first()
     if existing:
-        raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail="Email already registered")
+        raise HTTPException(status_code=status.HTTP_409_CONFLICT, detail="An account with this email already exists")
     user = User(
         id=f"usr-{uuid.uuid4().hex[:12]}",
-        email=email.lower().strip(),
-        full_name=full_name.strip(),
+        email=norm_email,
+        full_name=clean_name,
         hashed_password=hash_password(password),
         active_track=active_track,
         active_sub_track=active_sub_track,
-        school_or_country=school_or_country.strip(),
+        school_or_country=(school_or_country or "").strip(),
     )
     db.add(user)
     db.commit()

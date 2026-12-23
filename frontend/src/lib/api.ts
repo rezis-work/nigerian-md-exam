@@ -51,6 +51,13 @@ export function getStoredToken(): string | null {
   return authToken;
 }
 
+export function clearAuthToken() {
+  authToken = null;
+  if (typeof window !== "undefined") {
+    localStorage.removeItem("medprep_ng_token");
+  }
+}
+
 async function apiFetch<T>(path: string, init?: RequestInit): Promise<T> {
   const token = getStoredToken();
   const headers: Record<string, string> = {};
@@ -66,7 +73,14 @@ async function apiFetch<T>(path: string, init?: RequestInit): Promise<T> {
   });
   if (!res.ok) {
     const errText = await res.text().catch(() => res.statusText);
-    throw new Error(errText || `Request failed (${res.status})`);
+    let cleanMsg = errText || `Request failed (${res.status})`;
+    try {
+      const parsed = JSON.parse(errText);
+      if (parsed && typeof parsed.detail === "string") cleanMsg = parsed.detail;
+    } catch {
+      // keep raw message
+    }
+    throw new Error(cleanMsg);
   }
   return res.json();
 }
@@ -83,6 +97,31 @@ export const api = {
       qdrant_mode: string;
       qdrant_collections: Record<string, number>;
     }>("/health"),
+
+  register: async (payload: {
+    email: string;
+    full_name: string;
+    password: string;
+    active_track: TrackId;
+    active_sub_track: string;
+    school_or_country?: string;
+  }) => {
+    const res = await apiFetch<{ access_token: string; user: UserProfile }>("/api/auth/register", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    });
+    setAuthToken(res.access_token);
+    return res;
+  },
+
+  login: async (email: string, password: string) => {
+    const res = await apiFetch<{ access_token: string; user: UserProfile }>("/api/auth/login", {
+      method: "POST",
+      body: JSON.stringify({ email, password }),
+    });
+    setAuthToken(res.access_token);
+    return res;
+  },
 
   demoLogin: async () => {
     const res = await apiFetch<{ access_token: string; user: UserProfile }>("/api/auth/demo", {
@@ -378,6 +417,22 @@ export const api = {
         body: JSON.stringify({ rating }),
       }
     ),
+
+  deleteFlashcard: (card_id: string) =>
+    apiFetch<{ deleted: boolean; id: string }>(`/api/analytics/flashcards/${card_id}`, {
+      method: "DELETE",
+    }),
+
+  generateFlashcards: (payload: {
+    exam_track: TrackId;
+    subject: string;
+    topic?: string;
+    count?: number;
+  }) =>
+    apiFetch<{ created_count: number; flashcards: Flashcard[] }>("/api/analytics/flashcards/generate", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    }),
 
   getMentorsOverview: (exam_track: TrackId) =>
     apiFetch<MentorsOverviewData>(`/api/mentors/overview?exam_track=${exam_track}`),

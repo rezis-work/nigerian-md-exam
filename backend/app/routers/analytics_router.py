@@ -8,6 +8,8 @@ from sqlalchemy.orm import Session
 
 from app.auth import get_current_user
 from app.db import ChatSession, CouncilBriefing, ExamAttempt, Flashcard, OsceSession, UploadedDocument, User, get_db
+from app.graphs.rag_graph import rag_retrieval_graph
+from app.services.langchain_components import invoke_lcel_json
 from app.services.qdrant_store import qdrant_store
 from app.taxonomy import get_track
 
@@ -32,6 +34,13 @@ class CreateFlashcardRequest(BaseModel):
 
 class ReviewFlashcardRequest(BaseModel):
     rating: str  # "again" | "good" | "easy"
+
+
+class GenerateFlashcardsRequest(BaseModel):
+    exam_track: str = "mdcn"
+    subject: str = "Internal Medicine"
+    topic: str = ""
+    count: int = 5
 
 
 def _compute_student_level(xp: int) -> Dict[str, Any]:
@@ -520,3 +529,86 @@ def review_flashcard(
         "review_count": card.review_count,
         "next_review_at": card.next_review_at.isoformat(),
     }
+
+
+@router.delete("/flashcards/{card_id}")
+def delete_flashcard(
+    card_id: str,
+    user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    card = db.query(Flashcard).filter(Flashcard.id == card_id, Flashcard.user_id == user.id).first()
+    if not card:
+        raise HTTPException(status_code=404, detail="Flashcard not found")
+    db.delete(card)
+    db.commit()
+    return {"deleted": True, "id": card_id}
+
+
+@router.post("/flashcards/generate")
+def generate_ai_flashcards(
+    req: GenerateFlashcardsRequest,
+    user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    count = max(1, min(8, int(req.count or 5)))
+    query = f"{req.subject} {req.topic or 'high-yield Nigerian medical exam clinchers doses red flags'}".strip()
+    rag_out = rag_retrieval_graph.invoke(
+        {
+            "question": query,
+            "exam_track": req.exam_track,
+            "subject": req.subject if req.subject.lower() != "all" else None,
+            "user_id": user.id,
+            "include_personal": True,
+            "limit": 4,
+        }
+    )
+    docs = rag_out.get("ranked_docs", [])
+    ctx = "\n---\n".join(
+        f"[{d.get('title', 'Clinical Reference')}]: {d.get('content', '')[:900]}"
+        for d in docs
+    )
+    llm_res = invoke_lcel_json(
+        system_prompt=(
+            "You are a Nigerian medical exam tutor creating concise, high-yield spaced-repetition flashcards. "
+            "Use clean Markdown formatting (**bold** for drug doses/key terms and `- ` bullets when listing 2-4 points). "
+            "Do NOT use raw markdown `#` heading hashtags on card fronts or backs."
+        ),
+        user_prompt=(
+            f"Exam Track: {req.exam_track} | Subject: {req.subject} | Focus Topic: {req.topic or 'High-yield exam clinchers'}\n"
+            f"Create EXACTLY {count} distinct flashcards grounded in this Nigerian clinical material:\n{ctx}\n\n"
+            'Return ONLY JSON: {"cards":[{"front":"Crisp clinical prompt/question","back":"Concise high-yield answer with exact doses/bullets","citation":"Source title"}]}'
+        ),
+        tier="luna",
+    )
+    raw_cards = list(llm_res.get("cards") or []) if (llm_res and isinstance(llm_res, dict)) else []
+    created: List[Dict[str, Any]] = []
+    for rc in raw_cards[:count]:
+        f_txt = str(rc.get("front") or "").strip()
+        b_txt = str(rc.get("back") or "").strip()
+        if not f_txt or not b_txt:
+            continue
+        card = Flashcard(
+            id=f"fc-{uuid.uuid4().hex[:12]}",
+            user_id=user.id,
+            exam_track=req.exam_track,
+            subject=req.subject,
+            front=f_txt,
+            back=b_txt,
+            citation=str(rc.get("citation") or "MedPrep NG Study Library").strip(),
+        )
+        db.add(card)
+        created.append(
+            {
+                "id": card.id,
+                "exam_track": card.exam_track,
+                "subject": card.subject,
+                "front": card.front,
+                "back": card.back,
+                "citation": card.citation,
+                "ease_level": card.ease_level,
+                "review_count": card.review_count,
+            }
+        )
+    db.commit()
+    return {"created_count": len(created), "flashcards": created}
