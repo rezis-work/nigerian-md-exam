@@ -120,53 +120,55 @@ def seed_from_directory(seed_dir: Path, force: bool = False) -> Dict[str, int]:
 
     # 1. Knowledge & Nigerian Guidelines
     knowledge_path = seed_dir / "knowledge_guidelines.json"
-    if knowledge_path.exists() and (force or counts.get(COLLECTION_KNOWLEDGE, 0) == 0):
+    if knowledge_path.exists():
         docs = json.loads(knowledge_path.read_text(encoding="utf-8"))
-        prepared: List[Dict[str, Any]] = []
-        for d in docs:
-            authority = d.get("source_authority", "curated_note")
-            priority = SOURCE_AUTHORITY_WEIGHTS.get(authority, 1.05)
-            lc_chunks = chunk_medical_text(d["content"], metadata={"doc_id": d["id"]})
-            for idx, lc_doc in enumerate(lc_chunks):
-                ch = lc_doc.page_content
-                prepared.append(
-                    {
-                        "id": f"{d['id']}-c{idx}",
-                        "doc_id": d["id"],
-                        "owner_id": "global",
-                        "title": d["title"],
-                        "source_citation": d.get("source_citation", d["title"]),
-                        "exam_tracks": d.get("exam_tracks", ["mdcn", "mbbs"]),
-                        "sub_tracks": d.get("sub_tracks", []),
-                        "subject": d.get("subject", "Internal Medicine"),
-                        "subtopic": d.get("subtopic", d["title"]),
-                        "source_authority": authority,
-                        "nigeria_priority_score": priority,
-                        "nigeria_vs_international_note": d.get("nigeria_vs_international_note", ""),
-                        "content": ch,
-                        "embed_text": f"{d['title']} | {d.get('subject', '')} | {d.get('subtopic', '')} | {ch}",
-                    }
-                )
-        inserted["knowledge"] = qdrant_store.upsert_hybrid_points(COLLECTION_KNOWLEDGE, prepared)
+        if force or counts.get(COLLECTION_KNOWLEDGE, 0) < len(docs):
+            prepared: List[Dict[str, Any]] = []
+            for d in docs:
+                authority = d.get("source_authority", "curated_note")
+                priority = SOURCE_AUTHORITY_WEIGHTS.get(authority, 1.05)
+                lc_chunks = chunk_medical_text(d["content"], metadata={"doc_id": d["id"]})
+                for idx, lc_doc in enumerate(lc_chunks):
+                    ch = lc_doc.page_content
+                    prepared.append(
+                        {
+                            "id": f"{d['id']}-c{idx}",
+                            "doc_id": d["id"],
+                            "owner_id": "global",
+                            "title": d["title"],
+                            "source_citation": d.get("source_citation", d["title"]),
+                            "exam_tracks": d.get("exam_tracks", ["mdcn", "mbbs"]),
+                            "sub_tracks": d.get("sub_tracks", []),
+                            "subject": d.get("subject", "Internal Medicine"),
+                            "subtopic": d.get("subtopic", d["title"]),
+                            "source_authority": authority,
+                            "nigeria_priority_score": priority,
+                            "nigeria_vs_international_note": d.get("nigeria_vs_international_note", ""),
+                            "content": ch,
+                            "embed_text": f"{d['title']} | {d.get('subject', '')} | {d.get('subtopic', '')} | {ch}",
+                        }
+                    )
+            inserted["knowledge"] = qdrant_store.upsert_hybrid_points(COLLECTION_KNOWLEDGE, prepared)
 
     # 2. Question Bank (MCQs across all 3 tracks + MEQ cases)
     q_path = seed_dir / "question_bank.json"
     meq_path = seed_dir / "meq_cases.json"
-    if (q_path.exists() or meq_path.exists()) and (force or counts.get(COLLECTION_QUESTIONS, 0) == 0):
-        items: List[Dict[str, Any]] = []
-        if q_path.exists():
-            for q in json.loads(q_path.read_text(encoding="utf-8")):
+    if q_path.exists() or meq_path.exists():
+        q_list = json.loads(q_path.read_text(encoding="utf-8")) if q_path.exists() else []
+        m_list = json.loads(meq_path.read_text(encoding="utf-8")) if meq_path.exists() else []
+        if force or counts.get(COLLECTION_QUESTIONS, 0) < (len(q_list) + len(m_list)):
+            items: List[Dict[str, Any]] = []
+            for q in q_list:
                 q["question_type"] = q.get("question_type", "sba_mcq")
                 opts = " ".join(q.get("options", []))
                 q["embed_text"] = f"{q['subject']} | {q['stem']} | {opts} | {q.get('explanation', '')}"
                 items.append(q)
-        if meq_path.exists():
-            for m in json.loads(meq_path.read_text(encoding="utf-8")):
+            for m in m_list:
                 m["question_type"] = "meq"
                 parts_text = " ".join(p.get("prompt", "") for p in m.get("parts", []))
                 m["embed_text"] = f"{m['subject']} | {m['title']} | {m['vignette']} | {parts_text}"
                 items.append(m)
-        inserted["questions"] = qdrant_store.upsert_hybrid_points(COLLECTION_QUESTIONS, items)
+            inserted["questions"] = qdrant_store.upsert_hybrid_points(COLLECTION_QUESTIONS, items)
 
     # 3. Visual Spotters (MDCN Picture Test + MBBS Steeplechase / Pathology Spotting)
     sp_path = seed_dir / "visual_spotters.json"

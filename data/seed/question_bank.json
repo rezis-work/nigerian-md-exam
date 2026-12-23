@@ -1869,5 +1869,1455 @@
     "generated_by": "gpt-6-luna-healthcare",
     "owner_id": "global",
     "item_id": "ai-mcq-mbbs-28c6ba2d53"
+  },
+  {
+    "id": "ai-mcq-mdcn-e6a9135549",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Oral Surgery & Pathology",
+    "subtopic": "Cancrum oris (noma)",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A severely malnourished child from northern Nigeria develops rapidly spreading gangrenous destruction of the cheek shortly after measles. Which management plan best matches the recommended emergency approach to this condition?",
+    "options": [
+      "Immediate IV broad-spectrum antibiotics, nutritional rehabilitation with SAM F-75, and wound debridement",
+      "Delayed oral antibiotics after the lesion has stopped progressing, followed by immediate reconstruction",
+      "Nutritional rehabilitation alone, postponing antibiotics until the child has recovered",
+      "Immediate reconstructive surgery without antibiotics or nutritional support",
+      "Local wound care alone because the lesion is self-limiting"
+    ],
+    "correct_index": 0,
+    "explanation": "Rapidly destructive orofacial gangrene in a severely malnourished child, often following measles, is cancrum oris (noma). The source calls for immediate IV broad-spectrum antibiotics (benzylpenicillin or ceftriaxone plus metronidazole), nutritional rehabilitation with SAM F-75, and wound debridement; reconstruction is delayed. The other options omit or delay essential emergency treatment or propose premature reconstruction.",
+    "nigeria_guideline_note": "Noma is a rapidly destructive emergency: start IV antibiotics, nutritional rehabilitation, and wound debridement promptly, with reconstruction delayed.",
+    "source_citation": "Dental & Maxillofacial Surgery (MDCN Dental): Local Anaesthesia, Ludwig's Angina, Fractures & Noma",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-e6a9135549"
+  },
+  {
+    "id": "ai-mcq-mbbs-f1ad694cca",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Physiology",
+    "subtopic": "Oxyhaemoglobin dissociation curve",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A student has just completed vigorous exercise in a warm environment. In the exercising muscle, temperature, carbon dioxide production and hydrogen ion concentration are increased. Which change in the oxyhaemoglobin dissociation curve best facilitates oxygen delivery to the tissues?",
+    "options": [
+      "Right shift with increased P50 and easier oxygen unloading",
+      "Left shift with decreased P50 and easier oxygen unloading",
+      "Right shift with decreased P50 and tighter oxygen binding",
+      "Left shift with increased P50 and tighter oxygen binding",
+      "No shift, because these changes affect only oxygen loading in the lungs"
+    ],
+    "correct_index": 0,
+    "explanation": "Increased temperature, CO2 and H+ shift the curve to the right, increasing P50 and reducing haemoglobin’s oxygen affinity so oxygen is unloaded more readily to tissues. A left shift and decreased P50 indicate tighter binding; the other options either mismatch the shift with P50 or incorrectly exclude a tissue-unloading effect.",
+    "nigeria_guideline_note": "For Nigerian physiology examinations, remember that increased CO2, acidity and temperature shift the oxyhaemoglobin curve right and promote tissue oxygen unloading.",
+    "source_citation": "Respiratory & Neurophysiology (2nd MB / WACP / WACS Primaries)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-f1ad694cca"
+  },
+  {
+    "id": "ai-mcq-mdcn-adfb48f403",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Community Health",
+    "subtopic": "Outbreak investigation sequence",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A local investigation confirms that cases of acute gastroenteritis exceed the expected baseline. Investigators have defined suspected, probable, and confirmed cases, completed a line list and descriptive analysis by time, place, and person, and developed a plausible exposure hypothesis. Urgent control measures have already been started. What is the next formal outbreak-investigation step?",
+    "options": [
+      "Test the hypothesis using an appropriate cohort or case-control study.",
+      "Repeat verification of the diagnosis before undertaking any analytic investigation.",
+      "Begin the investigation by preparing for fieldwork, before defining cases.",
+      "Communicate final findings and close the investigation before testing the hypothesis.",
+      "Maintain routine surveillance without assessing the proposed exposure."
+    ],
+    "correct_index": 0,
+    "explanation": "After descriptive epidemiology and hypothesis development, the next formal step is to test the hypothesis, commonly using a cohort or case-control study. Diagnosis and outbreak verification, case definition, and line listing have already been completed in the vignette. Control measures should be implemented immediately and need not wait for hypothesis testing.",
+    "nigeria_guideline_note": "NCDC outbreak investigation proceeds from descriptive epidemiology to hypothesis development and testing, while control and prevention measures should begin immediately when indicated.",
+    "source_citation": "NCDC IDSR Disease Surveillance, Outbreak Investigation, Cholera, Cold Chain & Occupational Health",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-adfb48f403"
+  },
+  {
+    "id": "ai-mcq-mdcn-057eeb7150",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Oral Surgery & Pathology",
+    "subtopic": "Ameloblastoma",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 34-year-old patient has a slowly enlarging posterior mandibular swelling. Imaging shows a multilocular radiolucency with a soap-bubble appearance, and biopsy confirms ameloblastoma. Which definitive surgical approach best addresses the risk of local recurrence?",
+    "options": [
+      "Wide surgical resection with a 1–1.5 cm margin",
+      "Observation with interval imaging because the tumour is benign",
+      "Simple enucleation without a margin",
+      "Antibiotics and nutritional rehabilitation as the sole treatment",
+      "Extraction of the nearest tooth alone"
+    ],
+    "correct_index": 0,
+    "explanation": "The posterior mandibular location and soap-bubble multilocular radiolucency fit ameloblastoma, a locally aggressive benign odontogenic tumour. The source recommends wide surgical resection with a 1–1.5 cm margin to prevent recurrence. Observation, simple enucleation, antibiotics alone, or extraction of a nearby tooth do not provide the stated definitive treatment.",
+    "nigeria_guideline_note": "A soap-bubble multilocular posterior mandibular lesion should raise concern for ameloblastoma, for which wide resection with a 1–1.5 cm margin is recommended.",
+    "source_citation": "Dental & Maxillofacial Surgery (MDCN Dental): Local Anaesthesia, Ludwig's Angina, Fractures & Noma",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-057eeb7150"
+  },
+  {
+    "id": "ai-mcq-mdcn-eeb8b8a1d1",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Obstetrics & Gynaecology",
+    "subtopic": "Primary postpartum haemorrhage",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "Twenty minutes after a vaginal birth, a woman has ongoing heavy bleeding and a boggy uterus despite bimanual massage and commencement of oxytocin. She has severe hypertension. Which option best identifies the likely 4-T cause and the appropriate additional treatment?",
+    "options": [
+      "Tone—uterine atony; give IV tranexamic acid 1 g within 3 hours and avoid ergometrine",
+      "Tissue—retained placenta; give ergometrine because hypertension is not a contraindication",
+      "Trauma—cervical tear; give tranexamic acid only after surgical repair",
+      "Thrombin—coagulopathy; give ergometrine and defer tranexamic acid until bleeding stops",
+      "Tone—uterine atony; give ergometrine as the preferred uterotonic in severe hypertension"
+    ],
+    "correct_index": 0,
+    "explanation": "A boggy uterus indicates the Tone category of the 4 Ts, most commonly uterine atony. The PPH protocol includes IV tranexamic acid 1 g within 3 hours, alongside uterine massage and oxytocin; ergometrine is strictly contraindicated in hypertension. Retained tissue, genital tract trauma and coagulopathy require assessment when suggested by the findings, but they do not best explain the boggy uterus here.",
+    "nigeria_guideline_note": "For primary PPH, give IV tranexamic acid 1 g within 3 hours and never give ergometrine to a hypertensive patient.",
+    "source_citation": "Obstetric Haemorrhage: Placenta Praevia, Abruption, Primary PPH (4 Ts) & Uterine Rupture",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-eeb8b8a1d1"
+  },
+  {
+    "id": "ai-mcq-mbbs-4747d073d3",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Pathology",
+    "subtopic": "Patterns of necrosis",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A pathology tutor asks a student to match three classic lesions with their characteristic patterns of necrosis: a renal infarct, a cerebral infarct, and a tuberculous granuloma. Which sequence is correct?",
+    "options": [
+      "Coagulative; liquefactive; caseous",
+      "Liquefactive; coagulative; caseous",
+      "Coagulative; caseous; liquefactive",
+      "Caseous; liquefactive; coagulative",
+      "Liquefactive; caseous; coagulative"
+    ],
+    "correct_index": 0,
+    "explanation": "Ischaemic infarction in a solid organ such as the kidney typically produces coagulative necrosis. Brain infarction produces liquefactive necrosis, while tuberculosis classically produces caseous necrosis. The distractors incorrectly assign one or more of these characteristic patterns.",
+    "nigeria_guideline_note": "A useful Nigerian examination clincher is coagulative necrosis in most solid-organ infarcts, liquefactive necrosis in brain infarcts, and caseous necrosis in tuberculosis.",
+    "source_citation": "General Pathology & Immunology: Cell Injury, Hypersensitivity (Types I–IV) & Transplant Rejection",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-4747d073d3"
+  },
+  {
+    "id": "ai-mcq-mbbs-0e6a76a830",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Pathology",
+    "subtopic": "Amyloidosis and Congo red staining",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A renal biopsy from a patient with chronic inflammatory disease shows extracellular amorphous deposits. Which staining result would most specifically support a diagnosis of amyloidosis?",
+    "options": [
+      "Ziehl–Neelsen positivity with red bacilli",
+      "Periodic acid–Schiff positivity with magenta basement membranes",
+      "Prussian blue positivity with blue iron deposits",
+      "Congo red positivity with apple-green birefringence under polarized light",
+      "Grocott methenamine silver positivity with black fungal walls"
+    ],
+    "correct_index": 3,
+    "explanation": "Amyloid is identified by Congo red staining with apple-green birefringence under polarized light. The other stains highlight different substances or organisms and do not provide the characteristic amyloid finding. In the supplied source, AA amyloid is associated with chronic inflammation, including tuberculosis and osteomyelitis.",
+    "nigeria_guideline_note": "For amyloidosis, the classic pathology finding is Congo red positivity with apple-green birefringence under polarized light.",
+    "source_citation": "Systemic & Tropical Pathology: MI Timeline, Schistosomiasis, Granulomas & Cancer Genetics",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-0e6a76a830"
+  },
+  {
+    "id": "ai-mcq-mbbs-1d2c897d7e",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Anatomy",
+    "subtopic": "Circle of Willis aneurysms and CN III compression",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 47-year-old woman presents with sudden severe headache and a painful, ptotic eye that is deviated down and out, with a dilated pupil. Imaging identifies an aneurysm at the arterial connection between the internal carotid and posterior cerebral circulations. Which statement best identifies the lesion and contrasts it with the commonest berry aneurysm site?",
+    "options": [
+      "The lesion is at the anterior communicating artery; the posterior communicating artery is the commonest berry aneurysm site",
+      "The lesion is at the posterior communicating artery, where it may compress superficial parasympathetic fibres of CN III; the anterior communicating artery is the commonest berry aneurysm site",
+      "The lesion is at the middle cerebral artery; the anterior communicating artery compresses CN VI and is the commonest berry aneurysm site",
+      "The lesion is at the anterior communicating artery, where it compresses CN III; the posterior communicating artery is the commonest berry aneurysm site",
+      "The lesion is at the posterior cerebral artery; the anterior communicating artery compresses CN II and is the commonest berry aneurysm site"
+    ],
+    "correct_index": 1,
+    "explanation": "A posterior communicating artery aneurysm can compress the superficial parasympathetic fibres of CN III, producing a painful third-nerve palsy with a blown pupil, ptosis and a down-and-out eye. The anterior communicating artery is identified in the source as the number-one site of berry aneurysms. The other options misidentify the aneurysm location, compressed nerve, or commonest site.",
+    "nigeria_guideline_note": "Remember the exam distinction: PComA aneurysm may cause a blown-pupil CN III palsy, whereas AComA is the commonest berry aneurysm site.",
+    "source_citation": "Head, Neck & Neuroanatomy (2nd MB / WACS / WACP): Cranial Nerves, Circle of Willis & Spinal Tracts",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-1d2c897d7e"
+  },
+  {
+    "id": "ai-mcq-mdcn-9141b78e98",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Surgery",
+    "subtopic": "ATLS tension pneumothorax",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A man with blunt chest trauma becomes hypotensive and increasingly breathless. He has distended neck veins, tracheal deviation away from the right side, and absent breath sounds with hyperresonance on the right. What is the most appropriate immediate action?",
+    "options": [
+      "Obtain a chest radiograph before intervention",
+      "Perform immediate needle thoracostomy on the right",
+      "Insert a chest tube without prior decompression",
+      "Perform pericardiocentesis",
+      "Observe while administering supplemental oxygen"
+    ],
+    "correct_index": 1,
+    "explanation": "This is a clinical diagnosis of right tension pneumothorax causing obstructive shock. Immediate needle thoracostomy is required before imaging; a chest tube with underwater seal follows. A radiograph must not delay decompression, while pericardiocentesis treats tamponade and observation is unsafe.",
+    "nigeria_guideline_note": "In ATLS, decompress suspected tension pneumothorax immediately on clinical grounds—do not wait for a chest radiograph.",
+    "source_citation": "Trauma (ATLS), Haemorrhagic Shock, Head Injury & Burns Resuscitation (Parkland)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-9141b78e98"
+  },
+  {
+    "id": "ai-mcq-mdcn-b69f5406c6",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Community Health",
+    "subtopic": "Initial management of suspected cholera",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "During a community outbreak, a 28-year-old man arrives at a Nigerian health facility after repeated profuse rice-water stools. He is lethargic, has a weak pulse, and is clinically in hypovolaemic shock. What is the best immediate management?",
+    "options": [
+      "Begin aggressive rehydration with intravenous Ringer's lactate together with oral rehydration solution as appropriate.",
+      "Give oral doxycycline as the sole immediate treatment and reassess after the stools stop.",
+      "Withhold fluids until stool culture confirms Vibrio cholerae O1 or O139.",
+      "Give zinc and safe-water advice first, and arrange rehydration only if shock persists.",
+      "Use oral rehydration solution alone despite the patient's hypovolaemic shock."
+    ],
+    "correct_index": 0,
+    "explanation": "Cholera can rapidly cause fatal hypovolaemic shock, so aggressive rehydration is the cornerstone of management; the source specifies IV Ringer's lactate plus ORS. Antibiotics, zinc, and prevention measures do not replace immediate fluid resuscitation, and treatment should not be delayed for laboratory confirmation.",
+    "nigeria_guideline_note": "In suspected cholera with shock, prioritize aggressive rehydration with IV Ringer's lactate and ORS rather than waiting for confirmation or relying on antibiotics alone.",
+    "source_citation": "NCDC IDSR Disease Surveillance, Outbreak Investigation, Cholera, Cold Chain & Occupational Health",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-b69f5406c6"
+  },
+  {
+    "id": "ai-mcq-mbbs-15bd8d02a7",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Anatomy",
+    "subtopic": "Cavernous sinus contents",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 32-year-old man develops fever and progressive diplopia after an infected facial lesion. Examination shows impaired abduction of the right eye, and imaging suggests cavernous sinus involvement. Which nerve is located inside the sinus alongside the internal carotid artery and is particularly vulnerable to injury?",
+    "options": [
+      "Oculomotor nerve (CN III)",
+      "Trochlear nerve (CN IV)",
+      "Ophthalmic division of the trigeminal nerve (CN V1)",
+      "Maxillary division of the trigeminal nerve (CN V2)",
+      "Abducens nerve (CN VI)"
+    ],
+    "correct_index": 4,
+    "explanation": "CN VI runs inside the cavernous sinus next to the internal carotid artery and is therefore especially vulnerable; its injury causes loss of eye abduction. CN III, CN IV, CN V1 and CN V2 lie in the lateral wall of the cavernous sinus rather than inside it.",
+    "nigeria_guideline_note": "A cavernous sinus lesion with early abduction weakness points to CN VI, which runs within the sinus close to the internal carotid artery.",
+    "source_citation": "Head, Neck & Neuroanatomy (2nd MB / WACS / WACP): Cranial Nerves, Circle of Willis & Spinal Tracts",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-15bd8d02a7"
+  },
+  {
+    "id": "ai-mcq-mdcn-7ffa5cdd15",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Community Health",
+    "subtopic": "Screening test performance and prevalence",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A primary-care screening programme tests 1,000 adults. Against the reference standard, 40 people have a positive screening result and the disease, 60 have a positive result without the disease, 10 have a negative result despite the disease, and 890 have a negative result without the disease. Which statement correctly interprets these results and the effect of a subsequent increase in disease prevalence?",
+    "options": [
+      "The positive predictive value is 40%; it would tend to rise as prevalence rises, while sensitivity and specificity are intrinsic test properties.",
+      "The sensitivity is 40%; it would rise as prevalence rises, while the positive predictive value remains constant.",
+      "The specificity is 80%; it would fall as prevalence rises, while the negative predictive value remains constant.",
+      "The positive predictive value is 80%; it would fall as prevalence rises, while sensitivity remains constant.",
+      "The negative predictive value is 98.9%; it would rise as prevalence rises, while specificity changes."
+    ],
+    "correct_index": 0,
+    "explanation": "The positive predictive value is TP/(TP+FP) = 40/(40+60) = 40%. As prevalence increases, PPV tends to increase and NPV tends to decrease; sensitivity and specificity are intrinsic properties of the test and are not affected by prevalence. The other options miscalculate a measure or reverse the prevalence effect.",
+    "nigeria_guideline_note": "For Nigerian screening questions, remember that higher disease prevalence raises PPV and lowers NPV, but does not alter sensitivity or specificity.",
+    "source_citation": "Epidemiology & Biostatistics Mastery: Study Designs, 2x2 Screening Tables, Bias & Vital Rates",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-7ffa5cdd15"
+  },
+  {
+    "id": "ai-mcq-mbbs-0759bbb654",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Physiology",
+    "subtopic": "Coagulation pathways and screening tests",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A preoperative coagulation screen shows a prolonged prothrombin time (PT) with a normal activated partial thromboplastin time (aPTT). Which pathway-factor association is most directly assessed by the abnormal test?",
+    "options": [
+      "Intrinsic pathway, involving factors VIII and IX, assessed by PT",
+      "Extrinsic pathway, involving tissue factor and factor VII, assessed by PT",
+      "Intrinsic pathway, involving factors XI and XII, assessed by PT",
+      "Common pathway, involving factor I alone, assessed by aPTT",
+      "Platelet adhesion through vWF and GpIb, assessed by PT"
+    ],
+    "correct_index": 1,
+    "explanation": "PT/INR assesses the extrinsic pathway, including tissue factor and factor VII. The intrinsic pathway, including factors XII, XI, IX and VIII, is assessed by aPTT. Platelet adhesion is part of primary haemostasis and is not what PT measures; the remaining options misidentify the test or pathway.",
+    "nigeria_guideline_note": "For exam recall, extrinsic pathway factor VII maps to PT/INR, while intrinsic pathway factors map to aPTT.",
+    "source_citation": "Endocrine, GI & Haematology Physiology (2nd MB / WACP / WACS)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-0759bbb654"
+  },
+  {
+    "id": "ai-mcq-mdcn-a2c85c4fc6",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Oral Surgery & Pathology",
+    "subtopic": "Dry socket (alveolar osteitis)",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 29-year-old smoker returns on the third day after extraction of a mandibular molar with severe throbbing pain. The socket appears to have lost its blood clot, and there is no fever or other evidence of systemic infection. What is the best management?",
+    "options": [
+      "Warm saline irrigation, a zinc oxide eugenol or Alvogyl dressing, and analgesia",
+      "Routine systemic antibiotics without local socket treatment",
+      "Immediate surgical decompression of the submandibular space",
+      "Leave the socket untouched and provide no analgesia",
+      "Repeat extraction of the adjacent tooth"
+    ],
+    "correct_index": 0,
+    "explanation": "Severe pain on days 2–4 after extraction with loss of the clot is characteristic of dry socket (alveolar osteitis), with smoking as a risk factor. The stated treatment is warm saline irrigation, zinc oxide eugenol or Alvogyl dressing, and analgesia. Routine antibiotics are not indicated in the absence of systemic infection; the other options do not treat alveolar osteitis.",
+    "nigeria_guideline_note": "Treat uncomplicated dry socket locally and with analgesia; do not prescribe routine antibiotics without systemic infection.",
+    "source_citation": "Dental & Maxillofacial Surgery (MDCN Dental): Local Anaesthesia, Ludwig's Angina, Fractures & Noma",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-a2c85c4fc6"
+  },
+  {
+    "id": "ai-mcq-mdcn-93f2473725",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Surgery",
+    "subtopic": "Acute compartment syndrome",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A 24-year-old man is admitted after a tibial fracture sustained in a road traffic collision. Several hours after splinting, he develops escalating severe leg pain despite analgesia; passive toe extension markedly worsens it. The foot remains warm with palpable pulses. After the splint is removed, compartment pressure is 34 mmHg and diastolic blood pressure is 58 mmHg. What is the best next step?",
+    "options": [
+      "Emergency fasciotomy of the affected compartments",
+      "Observe closely and repeat compartment pressures in six hours",
+      "Elevate the leg above the level of the heart and continue analgesia",
+      "Wait for loss of distal pulses before undertaking surgery",
+      "Apply a tighter cast to stabilize the fracture and reduce movement"
+    ],
+    "correct_index": 0,
+    "explanation": "The severe pain aggravated by passive stretch is an early, reliable sign of compartment syndrome. The delta pressure is 58 − 34 = 24 mmHg, below the 30 mmHg threshold; this requires immediate emergency fasciotomy. Palpable pulses do not exclude the diagnosis, and waiting for pulselessness risks irreversible injury.",
+    "nigeria_guideline_note": "In suspected compartment syndrome, promptly remove constricting casts or bandages and do not wait for absent pulses before fasciotomy.",
+    "source_citation": "Orthopaedics & Trauma: Open Fractures, Wrist/Forearm Eponyms, Compartment Syndrome & Osteomyelitis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-93f2473725"
+  },
+  {
+    "id": "ai-mcq-mdcn-e313018af2",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Surgery",
+    "subtopic": "Benign prostatic hyperplasia medical treatment",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A 68-year-old man reports a gradually weakening urinary stream and hesitancy. Digital rectal examination finds a smooth, firm, symmetrically enlarged prostate with the median sulcus preserved. Which medication from the options provides rapid symptomatic relief?",
+    "options": [
+      "Finasteride",
+      "Tamsulosin",
+      "Ciprofloxacin",
+      "Tranexamic acid",
+      "Metronidazole"
+    ],
+    "correct_index": 1,
+    "explanation": "The symptoms and examination are consistent with benign prostatic hyperplasia. Tamsulosin, an alpha-1 blocker, provides rapid symptom relief. Finasteride can shrink a prostate larger than 40 g but acts over months; the other options are not the BPH therapies described in the source.",
+    "nigeria_guideline_note": "For BPH, remember the distinction: tamsulosin offers rapid relief, whereas finasteride reduces prostate size over months.",
+    "source_citation": "Urology Essentials: BPH, Urethral Trauma, Prostate Cancer, Stones & Testicular Torsion",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-e313018af2"
+  },
+  {
+    "id": "ai-mcq-mdcn-9337ca8da3",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Surgery",
+    "subtopic": "Parkland burns resuscitation",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A 60 kg adult with burns involving 25% of total body surface area arrives two hours after the injury. Using the Parkland formula, which fluid schedule correctly describes the first half of the calculated resuscitation volume?",
+    "options": [
+      "Give 6,000 mL over the next 8 hours from hospital arrival",
+      "Give 3,000 mL over the next 6 hours, completing the first 8 hours from the time of burn",
+      "Give 3,000 mL over the next 8 hours from hospital arrival",
+      "Give 1,500 mL over the next 6 hours, completing the first 8 hours from the time of burn",
+      "Give 6,000 mL over 24 hours, with the first half over the next 6 hours"
+    ],
+    "correct_index": 1,
+    "explanation": "Parkland volume is 4 mL × 60 kg × 25 = 6,000 mL of Ringer's Lactate over 24 hours. Half, 3,000 mL, is due in the first 8 hours counted from the burn; because two hours have elapsed, that half must be given over the next six hours. The other options use the wrong volume or incorrectly count the timing from hospital arrival.",
+    "nigeria_guideline_note": "Count the first eight hours of Parkland resuscitation from the time of injury, not the time the patient reaches hospital.",
+    "source_citation": "Trauma (ATLS), Haemorrhagic Shock, Head Injury & Burns Resuscitation (Parkland)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-9337ca8da3"
+  },
+  {
+    "id": "ai-mcq-mdcn-1c261f7505",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Community Health",
+    "subtopic": "Cohort study and relative risk",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A Nigerian public-health team follows two groups of workers for one year to assess an occupational exposure. Disease develops in 30 of 300 exposed workers and 10 of 300 unexposed workers. Which is the appropriate measure of association and its value?",
+    "options": [
+      "Relative risk = 3.0",
+      "Odds ratio = 3.0",
+      "Relative risk = 0.33",
+      "Odds ratio = 0.10",
+      "Prevalence ratio = 3.0"
+    ],
+    "correct_index": 0,
+    "explanation": "This is a cohort study, so compare incidence: exposed risk = 30/300 = 0.10 and unexposed risk = 10/300 ≈ 0.033. RR = 0.10/0.033 ≈ 3.0. An odds ratio is the usual measure emphasized for case-control studies; 0.33 reverses the comparison, and a prevalence ratio is not the appropriate cohort measure here.",
+    "nigeria_guideline_note": "A cohort study measures incidence and supports calculation of relative risk; case-control studies conventionally use the odds ratio.",
+    "source_citation": "Epidemiology & Biostatistics Mastery: Study Designs, 2x2 Screening Tables, Bias & Vital Rates",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-1c261f7505"
+  },
+  {
+    "id": "ai-mcq-mdcn-b047341188",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Paediatrics",
+    "subtopic": "Nigerian NPI immunization schedule at 14 weeks",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A healthy infant attends a Nigerian primary health-care clinic for the scheduled 14-week immunization visit. The caregiver confirms that the infant received the vaccines due at 10 weeks. Which set of vaccines is due today according to the provided Nigerian NPI schedule?",
+    "options": [
+      "Pentavalent 3, OPV3, PCV3, Rotavirus 3 and IPV2",
+      "Pentavalent 2, OPV2, PCV2 and Rotavirus 2",
+      "BCG, OPV0 and HepB0",
+      "Measles 1, Yellow Fever and meningitis A conjugate vaccine",
+      "Measles 2 only"
+    ],
+    "correct_index": 0,
+    "explanation": "The Nigerian NPI schedule lists Pentavalent 3, OPV3, PCV3, Rotavirus 3 and IPV2 at 14 weeks. The second doses of pentavalent, OPV, PCV and rotavirus are due at 10 weeks; birth vaccines are given at birth, while measles 1, Yellow Fever and meningitis A are scheduled at 9 months and measles 2 at 15 months.",
+    "nigeria_guideline_note": "At 14 weeks, the Nigerian NPI schedule includes the third doses of pentavalent, OPV, PCV and rotavirus, plus IPV2.",
+    "source_citation": "Nigerian NPI Immunization Schedule, Paediatric Malaria, TB & Meningitis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-b047341188"
+  },
+  {
+    "id": "ai-mcq-mdcn-d319f010a7",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Obstetrics & Gynaecology",
+    "subtopic": "Placenta praevia",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 32-year-old woman at 34 weeks’ gestation presents with recurrent painless, bright-red vaginal bleeding. Her uterus is soft and non-tender, the fetal heart rate is normal, and the presenting part is high. She is haemodynamically stable. What is the best next step to assess the cause of bleeding before any digital vaginal examination?",
+    "options": [
+      "Perform a digital vaginal examination to assess cervical dilatation",
+      "Perform a transabdominal ultrasound scan to locate the placenta",
+      "Induce labour and reassess the bleeding",
+      "Perform an immediate caesarean section without further assessment",
+      "Perform a digital examination after applying a cervical ripening agent"
+    ],
+    "correct_index": 1,
+    "explanation": "The painless bright-red bleeding, soft non-tender uterus and high presenting part are characteristic of placenta praevia. After resuscitation as needed, transabdominal ultrasound should locate the placenta; a digital vaginal examination must not be performed before praevia has been excluded. Induction or cervical assessment could provoke severe haemorrhage, while immediate caesarean delivery is not indicated solely by this stable presentation.",
+    "nigeria_guideline_note": "In antepartum haemorrhage, never perform a digital vaginal examination until ultrasound has excluded placenta praevia.",
+    "source_citation": "Obstetric Haemorrhage: Placenta Praevia, Abruption, Primary PPH (4 Ts) & Uterine Rupture",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-d319f010a7"
+  },
+  {
+    "id": "ai-mcq-mdcn-30b2c65b83",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Paediatrics",
+    "subtopic": "Neonatal jaundice: camphor-associated G6PD deficiency and acute bilirubin encephalopathy",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 3-day-old infant is brought to a Nigerian hospital with worsening jaundice, lethargy, a high-pitched cry and opisthotonus. The family reports placing camphor near the infant’s bedding. Which is the best management response?",
+    "options": [
+      "Stop the camphor exposure and arrange urgent exchange blood transfusion with intensive phototherapy",
+      "Stop the camphor exposure and observe without treatment because jaundice in the first week is usually physiological",
+      "Treat only with oral fluids and reassess the bilirubin level the following day",
+      "Start phototherapy only if jaundice persists beyond 14 days",
+      "Give antibiotics alone because camphor exposure does not cause haemolysis"
+    ],
+    "correct_index": 0,
+    "explanation": "Camphor exposure can trigger haemolysis in an infant with G6PD deficiency, and the lethargy, high-pitched cry and opisthotonus indicate acute bilirubin encephalopathy. The source recommends urgent phototherapy or exchange transfusion and specifically supports double-volume exchange transfusion when encephalopathy signs are present. Observation or waiting for prolonged jaundice risks delaying urgent treatment; antibiotics alone do not address the stated bilirubin encephalopathy.",
+    "nigeria_guideline_note": "Ask about camphor, mentholatum and naphthalene exposure in jaundiced Nigerian newborns, and treat signs of bilirubin encephalopathy urgently.",
+    "source_citation": "Neonatology Mastery: HBB Resuscitation, Neonatal Jaundice, Sepsis, Tetanus & RDS",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-30b2c65b83"
+  },
+  {
+    "id": "ai-mcq-mdcn-f6b9670c38",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Obstetrics & Gynaecology",
+    "subtopic": "WHO MEC and combined oral contraceptive pills during breastfeeding",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A 28-year-old woman who is exclusively breastfeeding presents 3 weeks after delivery requesting contraception. She has no other medical problems and asks to restart her combined oral contraceptive pill. Under the WHO Medical Eligibility Criteria, how is this method classified for her now?",
+    "options": [
+      "Category 1: no restriction",
+      "Category 2: benefits generally outweigh risks",
+      "Category 3: risks generally outweigh benefits",
+      "Category 4: unacceptable health risk",
+      "Not classified because breastfeeding is not relevant to eligibility"
+    ],
+    "correct_index": 3,
+    "explanation": "Combined oral contraceptive pills are WHO MEC Category 4 during breastfeeding less than 6 weeks postpartum, so they should not be used in this patient. Progestogen-only methods and the copper IUCD are listed as breastfeeding-compatible options; Categories 1–3 do not express the absolute contraindication specified in the source.",
+    "nigeria_guideline_note": "In the Nigerian family-planning exam note, breastfeeding less than 6 weeks postpartum is a WHO MEC Category 4 contraindication to COCP use.",
+    "source_citation": "Family Planning (WHO MEC & GATHER) & Infertility Workup",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-f6b9670c38"
+  },
+  {
+    "id": "ai-mcq-mbbs-ed69e3cdb9",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Anatomy",
+    "subtopic": "Inguinal canal walls",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "During a surgical anatomy discussion at a Nigerian teaching hospital, a student is asked to describe the walls of the inguinal canal using the MALT mnemonic. Which description is correct?",
+    "options": [
+      "Roof: inguinal ligament; anterior wall: transversalis fascia; floor: external oblique aponeurosis; posterior wall: internal oblique and transversus abdominis",
+      "Roof: internal oblique and transversus abdominis arching as the conjoint tendon; anterior wall: external oblique aponeurosis, reinforced laterally by internal oblique; floor: inguinal and lacunar ligaments; posterior wall: transversalis fascia, reinforced medially by the conjoint tendon",
+      "Roof: transversalis fascia; anterior wall: inguinal and lacunar ligaments; floor: internal oblique and transversus abdominis; posterior wall: external oblique aponeurosis",
+      "Roof: external oblique aponeurosis; anterior wall: conjoint tendon; floor: transversalis fascia; posterior wall: inguinal ligament",
+      "Roof: internal oblique alone; anterior wall: inguinal ligament; floor: transversalis fascia and conjoint tendon; posterior wall: lacunar ligament"
+    ],
+    "correct_index": 1,
+    "explanation": "MALT maps the roof to the arching internal oblique and transversus abdominis, the anterior wall mainly to the external oblique aponeurosis, the floor to the inguinal and lacunar ligaments, and the posterior wall to transversalis fascia reinforced medially by the conjoint tendon. The other options misassign one or more boundaries.",
+    "nigeria_guideline_note": "The MALT mnemonic is a high-yield Nigerian anatomy examination aid: Muscles form the roof, Aponeurosis the anterior wall, Ligaments the floor, and Transversalis fascia the posterior wall.",
+    "source_citation": "Gross Anatomy (2nd MB / WACS): Thorax, Diaphragm, Inguinal Canal, GI Blood Supply & Pelvis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-ed69e3cdb9"
+  },
+  {
+    "id": "ai-mcq-mdcn-2552d952f1",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Oral Surgery & Pathology",
+    "subtopic": "Lignocaine maximum dose",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 60-kg adult requires a dental procedure under local anaesthesia. The clinician plans to use 2% lignocaine with 1:80,000 adrenaline. Using the stated Nigerian dental dosing limits, what is the maximum total dose for this patient?",
+    "options": [
+      "220 mg",
+      "264 mg",
+      "300 mg",
+      "420 mg",
+      "500 mg"
+    ],
+    "correct_index": 3,
+    "explanation": "For lignocaine with adrenaline, the limit is 7.0 mg/kg, subject to a maximum of 500 mg. For 60 kg, 7.0 × 60 = 420 mg, which is below the 500 mg cap, so 420 mg is the maximum. The 264 mg option is the weight-based limit for plain lignocaine (4.4 × 60); 300 mg is its absolute cap, and 500 mg is the with-adrenaline cap rather than this patient's weight-based limit.",
+    "nigeria_guideline_note": "Always calculate the weight-based limit for the specific lignocaine formulation and then apply its absolute maximum.",
+    "source_citation": "Dental & Maxillofacial Surgery (MDCN Dental): Local Anaesthesia, Ludwig's Angina, Fractures & Noma",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-2552d952f1"
+  },
+  {
+    "id": "ai-mcq-mdcn-a8509ce9b3",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Obstetrics & Gynaecology",
+    "subtopic": "Management of ruptured ectopic pregnancy",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A woman with 7 weeks of amenorrhoea develops sudden unilateral lower abdominal pain, shoulder-tip pain, and collapse. She is haemodynamically unstable, and ruptured ectopic pregnancy is suspected. What is the best immediate management?",
+    "options": [
+      "Resuscitate and proceed to emergency laparotomy with salpingectomy",
+      "Wait for a formal ultrasound before beginning treatment",
+      "Give methotrexate and discharge for outpatient follow-up",
+      "Observe until the pregnancy test becomes negative",
+      "Perform elective laparoscopy after the patient has been discharged"
+    ],
+    "correct_index": 0,
+    "explanation": "The source states that a ruptured or unstable ectopic pregnancy requires immediate resuscitation and emergency laparotomy with salpingectomy; treatment must not be delayed for ultrasound. Methotrexate and observation are inappropriate for a collapsed, unstable patient, and elective outpatient management would dangerously delay definitive care.",
+    "nigeria_guideline_note": "In a woman of reproductive age with amenorrhoea, abdominal pain, shoulder-tip pain, and collapse, treat ruptured ectopic pregnancy as an emergency and do not delay for ultrasound.",
+    "source_citation": "Early Pregnancy Emergencies: Miscarriage, Ruptured Ectopic Pregnancy & Hydatidiform Mole",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-a8509ce9b3"
+  },
+  {
+    "id": "ai-mcq-mdcn-08ff1b402f",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Surgery",
+    "subtopic": "Acute haematogenous osteomyelitis in sickle cell disease",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A 10-year-old child with HbSS presents with fever and focal tenderness over the left tibia. There is no overlying wound or adjacent joint effusion. Symptoms began two days ago, and the plain radiograph shows no bony abnormality. MRI demonstrates changes consistent with acute osteomyelitis. Which organism is a classic cause in this clinical setting?",
+    "options": [
+      "Salmonella species",
+      "Neisseria gonorrhoeae",
+      "Mycobacterium tuberculosis",
+      "Pseudomonas aeruginosa",
+      "Kingella kingae"
+    ],
+    "correct_index": 0,
+    "explanation": "Salmonella species are a classic cause of acute osteomyelitis in children with sickle cell disease, although Staphylococcus aureus remains the most common cause overall. An early plain radiograph may be normal for 10–14 days, whereas MRI is sensitive for early disease. The other listed organisms are not the classic association specified for HbSS in the source material.",
+    "nigeria_guideline_note": "In a Nigerian child with HbSS and suspected acute osteomyelitis, remember Salmonella and ensure empiric treatment includes anti-Salmonella coverage.",
+    "source_citation": "Orthopaedics & Trauma: Open Fractures, Wrist/Forearm Eponyms, Compartment Syndrome & Osteomyelitis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-08ff1b402f"
+  },
+  {
+    "id": "ai-mcq-mdcn-c8d391b0fc",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Obstetrics & Gynaecology",
+    "subtopic": "Vesicovaginal fistula",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A woman presents three weeks after a prolonged obstructed labour with continuous leakage of urine through the vagina despite being able to pass urine normally. Which examination and test combination is recommended to confirm the suspected diagnosis?",
+    "options": [
+      "Cusco’s speculum examination followed by a cervical smear",
+      "Digital vaginal examination followed by urine culture",
+      "Cystoscopy alone, without vaginal examination or dye testing",
+      "Transabdominal ultrasound followed by a three-swab test using plain water",
+      "Sims’ speculum examination with a three-swab methylene blue dye test"
+    ],
+    "correct_index": 4,
+    "explanation": "Continuous urinary leakage after prolonged obstructed labour is strongly suggestive of vesicovaginal fistula. The recommended assessment is a Sims’ speculum examination with a three-swab methylene blue dye test. The supplied guidance specifically cautions against Cusco’s speculum because it obscures the anterior and posterior vaginal walls; the other options do not provide the recommended diagnostic combination.",
+    "nigeria_guideline_note": "For suspected obstetric VVF, use Sims’ speculum and the three-swab methylene blue test—not Cusco’s speculum.",
+    "source_citation": "Gynaecology & Oncology: Fibroids, Cervical Cancer Screening, PID, Ovarian Cysts & VVF",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-c8d391b0fc"
+  },
+  {
+    "id": "ai-mcq-mdcn-ed9ab6f79c",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Paediatrics",
+    "subtopic": "Neonatal resuscitation: Golden Minute initial ventilation",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A term newborn remains apnoeic after being dried, stimulated and positioned with the airway in neutral sniffing position. The heart rate is 90/min at 30 seconds of life, and there is no airway obstruction. What is the best next step?",
+    "options": [
+      "Begin bag-valve-mask ventilation with room air at 40–60 breaths/min, checking for chest rise",
+      "Begin bag-valve-mask ventilation with 100% oxygen at 40–60 breaths/min",
+      "Start chest compressions with 100% oxygen before providing ventilation",
+      "Perform routine deep suctioning before starting ventilation",
+      "Continue stimulation and reassess the heart rate after another 60 seconds"
+    ],
+    "correct_index": 0,
+    "explanation": "For a term newborn who is apnoeic or has a heart rate below 100/min at 30 seconds, effective bag-valve-mask ventilation should begin within the Golden Minute using room air (21% oxygen), at 40–60 breaths/min with attention to chest rise. Initial ventilation is not started with 100% oxygen; compressions are reserved for a heart rate below 60/min after 30 seconds of effective ventilation, and suction is only indicated if the airway is obstructed.",
+    "nigeria_guideline_note": "For initial ventilation of a term newborn in the Golden Minute, use room air (21% oxygen), not 100% oxygen.",
+    "source_citation": "Neonatology Mastery: HBB Resuscitation, Neonatal Jaundice, Sepsis, Tetanus & RDS",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-ed9ab6f79c"
+  },
+  {
+    "id": "ai-mcq-mdcn-84136af076",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Obstetrics & Gynaecology",
+    "subtopic": "HIV prevention of mother-to-child transmission",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A pregnant woman is newly diagnosed with HIV at her booking visit. Her CD4 count is high, and she asks whether antiretroviral treatment can wait until later in pregnancy. Which maternal management is recommended by the Nigerian PMTCT protocol in the source?",
+    "options": [
+      "Start lifelong TDF + 3TC + DTG, irrespective of CD4 count",
+      "Start TDF + 3TC + DTG only if the CD4 count falls below a treatment threshold",
+      "Give antiretroviral treatment only during labour",
+      "Defer maternal treatment until after delivery and give prophylaxis only to the infant",
+      "Use cotrimoxazole as the sole HIV treatment throughout pregnancy"
+    ],
+    "correct_index": 0,
+    "explanation": "The source specifies lifelong maternal ART with TDF + 3TC + DTG for every HIV-positive pregnant woman, regardless of CD4 count. Waiting for a CD4 threshold, treating only during labour, or withholding maternal ART is inconsistent with the stated PMTCT protocol; cotrimoxazole is not HIV treatment.",
+    "nigeria_guideline_note": "Nigerian PMTCT guidance in the source calls for lifelong TDF + 3TC + DTG for all HIV-positive pregnant women, regardless of CD4 count.",
+    "source_citation": "Antenatal Care, IPTp-SP Malaria, HIV PMTCT, Preterm Labour, PPROM & Instrumental Delivery",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-84136af076"
+  },
+  {
+    "id": "ai-mcq-mdcn-73c20c30ec",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Obstetrics & Gynaecology",
+    "subtopic": "Complete hydatidiform mole",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A woman presents with amenorrhoea, severe vomiting and vaginal bleeding at 12 weeks’ gestation. Her uterus is larger than expected, serum β-hCG is markedly elevated, and ultrasound shows diffuse echogenic material with a snowstorm appearance and no fetus. Which diagnosis and initial management are most appropriate?",
+    "options": [
+      "Partial hydatidiform mole; observe for spontaneous resolution and repeat ultrasound in six weeks",
+      "Missed miscarriage; start oxytocin before any uterine evacuation",
+      "Ectopic pregnancy; administer methotrexate based on the ultrasound appearance",
+      "Complete hydatidiform mole; obtain a baseline chest X-ray and arrange suction evacuation and curettage",
+      "Complete hydatidiform mole; remove the theca-lutein cysts before evacuating the uterus"
+    ],
+    "correct_index": 3,
+    "explanation": "A snowstorm ultrasound appearance, markedly raised β-hCG, a uterus larger than dates and absence of a fetus are characteristic of a complete hydatidiform mole. The provided protocol calls for a baseline chest X-ray followed by suction evacuation and curettage; oxytocin is used only after evacuation begins. A partial mole typically has an abnormal fetus, and theca-lutein cysts should not be removed.",
+    "nigeria_guideline_note": "A snowstorm scan with no fetus strongly suggests a complete mole; arrange baseline chest X-ray and suction evacuation, using oxytocin only after evacuation begins.",
+    "source_citation": "Early Pregnancy Emergencies: Miscarriage, Ruptured Ectopic Pregnancy & Hydatidiform Mole",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-73c20c30ec"
+  },
+  {
+    "id": "ai-mcq-mbbs-668c89ed0c",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Anatomy",
+    "subtopic": "Common peroneal nerve injury",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 24-year-old man sustains a fracture around the neck of the fibula in a road traffic crash. He develops foot drop, weak foot eversion and reduced sensation over the dorsum of the foot, including the first web space. Which nerve is most likely injured?",
+    "options": [
+      "Tibial nerve",
+      "Femoral nerve",
+      "Common peroneal (fibular) nerve",
+      "Obturator nerve",
+      "Superior gluteal nerve"
+    ],
+    "correct_index": 2,
+    "explanation": "The common peroneal nerve winds around the neck of the fibula and is vulnerable to injury there. Its injury causes weakness of dorsiflexion and eversion, producing foot drop, with sensory loss over the dorsum of the foot and first web space. Tibial nerve injury primarily affects plantarflexion, while the femoral, obturator and superior gluteal nerves do not account for this pattern.",
+    "nigeria_guideline_note": "After a neck-of-fibula injury, foot drop with dorsum-of-foot sensory loss is a classic clue to common peroneal nerve damage.",
+    "source_citation": "Lower Limb Anatomy & Clinical Embryology (2nd MB / WACS Primaries)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-668c89ed0c"
+  },
+  {
+    "id": "ai-mcq-mbbs-a6aa9f9f27",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Physiology",
+    "subtopic": "Parietal cells and intrinsic factor",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A patient has impaired vitamin B12 absorption in the terminal ileum. A gastric secretory cell normally produces a substance that binds vitamin B12 and is necessary for its absorption at that site. Which parietal-cell product is implicated?",
+    "options": [
+      "Hydrochloric acid",
+      "Pepsinogen",
+      "Intrinsic factor",
+      "Secretin",
+      "Gastrin"
+    ],
+    "correct_index": 2,
+    "explanation": "Parietal cells secrete intrinsic factor, which binds vitamin B12 for absorption in the terminal ileum. Hydrochloric acid is also secreted by parietal cells but is not the binding factor. Pepsinogen is secreted by chief cells, while secretin and gastrin are GI hormones.",
+    "nigeria_guideline_note": "Remember the parietal-cell link: intrinsic factor binds vitamin B12, which is absorbed in the terminal ileum.",
+    "source_citation": "Endocrine, GI & Haematology Physiology (2nd MB / WACP / WACS)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-a6aa9f9f27"
+  },
+  {
+    "id": "ai-mcq-mdcn-38a20b59df",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Obstetrics & Gynaecology",
+    "subtopic": "Timing of IPTp-SP in pregnancy",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A 24-year-old pregnant woman attends her first antenatal visit at 15 weeks’ gestation. She is not taking cotrimoxazole and has no stated contraindication to sulfadoxine-pyrimethamine (SP). When should intermittent preventive treatment with SP be started?",
+    "options": [
+      "Immediately in the first trimester, then monthly",
+      "At 13–16 weeks in the second trimester, then monthly until delivery",
+      "Only after 28 weeks, then once more before delivery",
+      "Only during labour",
+      "After delivery, while breastfeeding"
+    ],
+    "correct_index": 1,
+    "explanation": "The source states that IPTp-SP begins at 13–16 weeks in the second trimester and is given monthly until delivery. Starting in the first trimester is specifically discouraged, and waiting until late pregnancy or labour misses the recommended start period.",
+    "nigeria_guideline_note": "Start IPTp-SP only from 13–16 weeks, give it monthly until delivery, and do not give it concurrently with cotrimoxazole.",
+    "source_citation": "Antenatal Care, IPTp-SP Malaria, HIV PMTCT, Preterm Labour, PPROM & Instrumental Delivery",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-38a20b59df"
+  },
+  {
+    "id": "ai-mcq-mdcn-afb283afce",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Surgery",
+    "subtopic": "Acute angle-closure glaucoma",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A 59-year-old woman presents with sudden severe pain in one eye, a frontal headache, vomiting and coloured halos around lights. The cornea is hazy, the pupil is fixed and mid-dilated, and the globe feels stony-hard. While arranging definitive ophthalmic treatment, which immediate regimen is most appropriate?",
+    "options": [
+      "Intravenous acetazolamide 500 mg, topical pilocarpine and timolol, and intravenous mannitol",
+      "Topical corticosteroid alone, followed by review the next day",
+      "Topical cyclopentolate and corticosteroid for presumed anterior uveitis",
+      "Topical acyclovir alone and discharge when the pain improves",
+      "Oral analgesia and urgent laser peripheral iridotomy without initial pressure-lowering treatment"
+    ],
+    "correct_index": 0,
+    "explanation": "The painful red eye, vomiting, halos, hazy cornea, fixed mid-dilated pupil and hard globe indicate acute angle-closure glaucoma. This is an emergency requiring immediate intraocular-pressure reduction with the listed regimen, followed by laser peripheral iridotomy. Cyclopentolate is used for anterior uveitis, while corticosteroids alone do not address this emergency.",
+    "nigeria_guideline_note": "Recognise acute angle-closure glaucoma as an emergency, lower intraocular pressure promptly and arrange laser peripheral iridotomy.",
+    "source_citation": "Ophthalmology & ENT High-Yield (MDCN & MBBS): Red Eye, Glaucoma, Epistaxis & Deep Neck Infections",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-afb283afce"
+  },
+  {
+    "id": "ai-mcq-mbbs-13534e4195",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Physiology",
+    "subtopic": "Parathyroid hormone and calcium-phosphate homeostasis",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A patient has a low serum calcium concentration and an elevated serum phosphate concentration. The parathyroid glands respond by increasing secretion of parathyroid hormone (PTH). What is the expected direction of change in serum calcium and phosphate as PTH acts?",
+    "options": [
+      "Calcium decreases and phosphate increases",
+      "Calcium increases and phosphate increases",
+      "Calcium decreases and phosphate decreases",
+      "Calcium increases and phosphate decreases",
+      "Neither calcium nor phosphate changes"
+    ],
+    "correct_index": 3,
+    "explanation": "PTH raises serum calcium through effects on bone and renal calcium reabsorption, and by stimulating renal activation of vitamin D. It lowers serum phosphate by promoting phosphate loss in the proximal tubule. The other options reverse or omit one or both of these characteristic effects.",
+    "nigeria_guideline_note": "The high-yield PTH pattern is increased serum calcium with decreased serum phosphate.",
+    "source_citation": "Endocrine, GI & Haematology Physiology (2nd MB / WACP / WACS)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-13534e4195"
+  },
+  {
+    "id": "ai-mcq-mdcn-d32e9a397d",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Obstetrics & Gynaecology",
+    "subtopic": "Pelvic inflammatory disease: clinical pattern and causative organisms",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A 22-year-old woman presents with lower abdominal pain and mucopurulent vaginal discharge. Examination reveals cervical motion tenderness and adnexal tenderness. Which organisms are identified in the provided source as causes of this clinical syndrome?",
+    "options": [
+      "Chlamydia trachomatis and Neisseria gonorrhoeae",
+      "Treponema pallidum and herpes simplex virus",
+      "Candida albicans and Gardnerella vaginalis",
+      "Escherichia coli and Staphylococcus aureus",
+      "Human papillomavirus types 16 and 18"
+    ],
+    "correct_index": 0,
+    "explanation": "The combination of lower abdominal pain, cervical motion tenderness, adnexal tenderness, and mucopurulent discharge is the PID presentation described in the source, which identifies Chlamydia trachomatis and Neisseria gonorrhoeae as causes. The other options list organisms associated with different infections or conditions. The provided source does not state a PID antibiotic regimen, so this item tests only the supported PID presentation and aetiology.",
+    "nigeria_guideline_note": "The supplied source links PID with cervical motion and adnexal tenderness and identifies Chlamydia trachomatis and Neisseria gonorrhoeae as causes.",
+    "source_citation": "Gynaecology & Oncology: Fibroids, Cervical Cancer Screening, PID, Ovarian Cysts & VVF",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-d32e9a397d"
+  },
+  {
+    "id": "ai-mcq-mdcn-a90c14ba57",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Surgery",
+    "subtopic": "Urethral trauma",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "After a pelvic fracture, a man has blood at the external urethral meatus and is unable to void. What is the appropriate next management approach?",
+    "options": [
+      "Pass a urethral Foley catheter gently to assess urine output",
+      "Attempt urethral catheterization after administering lignocaine gel",
+      "Perform suprapubic cystostomy and arrange a retrograde urethrogram",
+      "Inflate a urethral catheter balloon before checking for urine flow",
+      "Defer urinary drainage until the pelvic fracture has been stabilized"
+    ],
+    "correct_index": 2,
+    "explanation": "Blood at the meatus after pelvic fracture indicates possible urethral injury and is an absolute contraindication to blind urethral catheterization. The source recommends suprapubic cystostomy and retrograde urethrogram. Lubrication does not make blind catheter passage safe, and delaying drainage is not the recommended approach.",
+    "nigeria_guideline_note": "Blood at the urethral meatus after pelvic trauma means no blind Foley catheterization; use suprapubic drainage and obtain a retrograde urethrogram.",
+    "source_citation": "Urology Essentials: BPH, Urethral Trauma, Prostate Cancer, Stones & Testicular Torsion",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-a90c14ba57"
+  },
+  {
+    "id": "ai-mcq-mbbs-c05e1f0b3f",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Pathology",
+    "subtopic": "Gell and Coombs hypersensitivity reactions",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A third-year medical student is reviewing the mechanisms underlying four classic reactions: anaphylaxis, an ABO-incompatible transfusion reaction, serum sickness, and a delayed Mantoux reaction. Which option correctly classifies all four reactions, respectively?",
+    "options": [
+      "Type II; Type I; Type III; Type IV",
+      "Type I; Type II; Type III; Type IV",
+      "Type I; Type II; Type IV; Type III",
+      "Type III; Type II; Type I; Type IV",
+      "Type I; Type III; Type II; Type IV"
+    ],
+    "correct_index": 1,
+    "explanation": "Anaphylaxis is Type I, mediated by IgE and mast cells; an ABO transfusion reaction is Type II, mediated by antibodies against cells; serum sickness is Type III, caused by immune-complex deposition; and the delayed Mantoux reaction is Type IV, mediated by T cells without antibodies. The other options incorrectly interchange one or more of these mechanisms.",
+    "nigeria_guideline_note": "For Nigerian pathology examinations, remember the sequence: anaphylaxis Type I, ABO incompatibility Type II, serum sickness Type III, and Mantoux reaction Type IV.",
+    "source_citation": "General Pathology & Immunology: Cell Injury, Hypersensitivity (Types I–IV) & Transplant Rejection",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-c05e1f0b3f"
+  },
+  {
+    "id": "ai-mcq-mbbs-b84a5e6a85",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Anatomy",
+    "subtopic": "Diaphragmatic openings",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 56-year-old man undergoing thoracic surgery is asked to identify the structures passing through the diaphragm at its three major vertebral levels. Which combination is correct?",
+    "options": [
+      "T8: oesophagus and vagal trunks; T10: inferior vena cava and right phrenic nerve; T12: aorta, thoracic duct and azygos vein",
+      "T8: inferior vena cava and right phrenic nerve; T10: oesophagus and vagal trunks; T12: aorta, thoracic duct and azygos vein",
+      "T8: inferior vena cava and thoracic duct; T10: aorta and vagal trunks; T12: oesophagus and azygos vein",
+      "T8: aorta and thoracic duct; T10: inferior vena cava and right phrenic nerve; T12: oesophagus and vagal trunks",
+      "T8: inferior vena cava and vagal trunks; T10: oesophagus and right phrenic nerve; T12: aorta and thoracic duct"
+    ],
+    "correct_index": 1,
+    "explanation": "The correct sequence is T8 for the caval opening carrying the IVC and right phrenic nerve, T10 for the oesophageal hiatus carrying the oesophagus and vagal trunks, and T12 for the aortic hiatus carrying the aorta, thoracic duct and azygos vein. The other options transpose structures between the levels.",
+    "nigeria_guideline_note": "For Nigerian anatomy examinations, retain the sequence T8 IVC, T10 oesophagus and vagal trunks, and T12 aorta with thoracic duct and azygos vein.",
+    "source_citation": "Gross Anatomy (2nd MB / WACS): Thorax, Diaphragm, Inguinal Canal, GI Blood Supply & Pelvis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-b84a5e6a85"
+  },
+  {
+    "id": "ai-mcq-mbbs-3ec80632c8",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Pathology",
+    "subtopic": "Schistosoma haematobium and bladder carcinoma",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 48-year-old man from an endemic area presents with recurrent terminal haematuria. Urine microscopy shows ova with a terminal spine, and imaging reveals calcification of the bladder wall. Which bladder malignancy is most strongly associated with this chronic infection?",
+    "options": [
+      "Urothelial carcinoma",
+      "Adenocarcinoma",
+      "Squamous cell carcinoma",
+      "Small-cell neuroendocrine carcinoma",
+      "Prostatic adenocarcinoma"
+    ],
+    "correct_index": 2,
+    "explanation": "Chronic Schistosoma haematobium infection causes granulomatous cystitis and bladder calcification and is associated with squamous cell carcinoma of the bladder. Urothelial carcinoma is the contrasting association highlighted in the source for Western smokers; the other listed tumours are not the characteristic malignancy linked to this infection.",
+    "nigeria_guideline_note": "In Nigerian tropical pathology, terminal haematuria with terminal-spined urinary ova should prompt the association of S. haematobium with bladder squamous cell carcinoma.",
+    "source_citation": "Systemic & Tropical Pathology: MI Timeline, Schistosomiasis, Granulomas & Cancer Genetics",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-3ec80632c8"
+  },
+  {
+    "id": "ai-mcq-mbbs-4912becf85",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Pathology",
+    "subtopic": "Myocardial infarction histology and rupture risk",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 62-year-old man is admitted to a Nigerian teaching hospital after an acute myocardial infarction. On the fifth day, he suddenly develops hypotension and signs of cardiac tamponade; echocardiography shows a new haemopericardium. Which myocardial histological change is most consistent with this timing and complication?",
+    "options": [
+      "Early neutrophil infiltration with coagulative necrosis, typically at 4–24 hours",
+      "Macrophages phagocytosing dead myocardium, with the highest risk of free-wall rupture",
+      "Dense collagen scar replacing the infarcted myocardium",
+      "Granulation tissue formation with proliferating vessels and fibroblasts",
+      "No light-microscopic changes in the infarcted myocardium"
+    ],
+    "correct_index": 1,
+    "explanation": "Days 4–7 after infarction are marked by macrophage phagocytosis of dead myocardium, weakening the infarcted wall and creating the highest risk of free-wall rupture, ventricular septal rupture, or papillary muscle rupture. Early neutrophils and coagulative necrosis occur earlier; granulation tissue appears in weeks 1–3, while a dense collagen scar forms later. No light-microscopic changes are expected only in the earliest hours.",
+    "nigeria_guideline_note": "The high-yield MI rupture window is days 4–7, when macrophage-mediated removal of dead myocardium weakens the wall.",
+    "source_citation": "Systemic & Tropical Pathology: MI Timeline, Schistosomiasis, Granulomas & Cancer Genetics",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-4912becf85"
+  },
+  {
+    "id": "ai-mcq-mdcn-e8005b096d",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Paediatrics",
+    "subtopic": "Neonatal resuscitation: compressions after effective ventilation",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A term newborn is receiving bag-valve-mask ventilation with visible chest rise. After 30 seconds of effective ventilation, the heart rate remains 50/min. Which intervention should be instituted now?",
+    "options": [
+      "Continue ventilation with room air alone and reassess in 30 seconds",
+      "Give chest compressions at a 3:1 ratio with ventilation using 100% oxygen",
+      "Give chest compressions at a 15:2 ratio with ventilation using room air",
+      "Stop ventilation and administer intravenous adrenaline immediately",
+      "Increase ventilation to 80 breaths/min using 100% oxygen without compressions"
+    ],
+    "correct_index": 1,
+    "explanation": "If the heart rate remains below 60/min after 30 seconds of effective bag-valve-mask ventilation, the protocol calls for 2-thumb encircling chest compressions coordinated with ventilation at a 3:1 ratio, using 100% oxygen. Continuing room-air ventilation alone delays the indicated escalation; the source places adrenaline after the heart rate remains below 60/min despite compressions and ventilation.",
+    "nigeria_guideline_note": "In neonatal resuscitation, persistent heart rate below 60/min after effective ventilation calls for 3:1 compressions with 100% oxygen.",
+    "source_citation": "Neonatology Mastery: HBB Resuscitation, Neonatal Jaundice, Sepsis, Tetanus & RDS",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-e8005b096d"
+  },
+  {
+    "id": "ai-mcq-mdcn-51831fc410",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Surgery",
+    "subtopic": "Sigmoid volvulus",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A 71-year-old man presents with progressive abdominal distension, colicky pain and obstipation. Supine abdominal radiography shows a markedly dilated, ahaustral loop of large bowel forming an inverted-U configuration, with its apex directed towards the right upper quadrant. He is haemodynamically stable, and examination reveals no guarding or rebound tenderness. What is the best initial definitive management?",
+    "options": [
+      "Rigid or flexible sigmoidoscopy with flatus-tube decompression, followed by elective sigmoid colectomy",
+      "Immediate emergency laparotomy and Hartmann's procedure",
+      "Oral laxatives and observation until the volvulus resolves spontaneously",
+      "Nasogastric decompression followed by elective right hemicolectomy",
+      "Immediate laparotomy with primary anastomosis regardless of bowel viability"
+    ],
+    "correct_index": 0,
+    "explanation": "The giant ahaustral coffee-bean loop pointing towards the right upper quadrant is characteristic of sigmoid volvulus. In a stable patient without peritonitis or evidence of gangrene, endoscopic decompression with a flatus tube is appropriate, followed by elective sigmoid colectomy to reduce recurrence. Hartmann's procedure is indicated when the bowel is gangrenous or peritonitis is present.",
+    "nigeria_guideline_note": "For viable sigmoid volvulus without peritonitis, decompress endoscopically first and plan elective sigmoid colectomy.",
+    "source_citation": "GI & Hepatobiliary Surgery: Appendicitis, Bowel Obstruction, Volvulus, Hernias & Pancreatitis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-51831fc410"
+  },
+  {
+    "id": "ai-mcq-mdcn-785edf73b1",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Paediatrics",
+    "subtopic": "Intussusception: late presentation with shock or peritonitis",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 9-month-old infant presents after two days of episodic abdominal pain and vomiting. The abdomen is distended and tender with guarding, and the child is in shock. Intussusception is suspected. What is the best management plan?",
+    "options": [
+      "Resuscitate the child and proceed directly to laparotomy",
+      "Attempt pneumatic enema reduction before resuscitation",
+      "Attempt hydrostatic enema reduction despite the shock and peritonitis",
+      "Give oral fluids and observe for spontaneous reduction",
+      "Discharge for outpatient imaging because the symptoms have been present for more than 24 hours"
+    ],
+    "correct_index": 0,
+    "explanation": "The provided Nigerian paediatric surgery guidance states that enema reduction is contraindicated in late-presenting intussusception with peritonitis or shock. The child should be resuscitated and taken directly for laparotomy. Pneumatic or hydrostatic enema reduction is therefore inappropriate in this presentation, and observation or discharge would dangerously delay definitive care.",
+    "nigeria_guideline_note": "In late-presenting intussusception with shock or peritonitis, avoid enema reduction: resuscitate and proceed to laparotomy.",
+    "source_citation": "Paediatric Surgery Classics: Intussusception, Pyloric Stenosis, Hirschsprung & Abdominal Wall Defects",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-785edf73b1"
+  },
+  {
+    "id": "ai-mcq-mdcn-fd05335557",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Surgery",
+    "subtopic": "Post-thyroidectomy haematoma",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "Two hours after total thyroidectomy, a patient develops rapidly increasing neck swelling, stridor and respiratory distress. The wound is tense, and oxygen saturation is falling. Which immediate action is most appropriate?",
+    "options": [
+      "Open the wound at the bedside by removing the clips or sutures to decompress the neck",
+      "Give intravenous calcium gluconate and reassess the airway after the tingling resolves",
+      "Obtain urgent neck imaging before deciding whether the wound should be opened",
+      "Transfer the patient to theatre without first relieving the wound compression",
+      "Administer nebulised bronchodilator and observe for improvement"
+    ],
+    "correct_index": 0,
+    "explanation": "Rapid neck swelling with stridor soon after thyroidectomy indicates a postoperative haematoma compressing the airway. The wound must be opened immediately at the bedside to decompress the trachea, followed by return to theatre. Calcium gluconate treats symptomatic hypocalcaemia, which may cause circumoral tingling or carpopedal spasm, but it does not relieve a compressive haematoma.",
+    "nigeria_guideline_note": "Post-thyroidectomy stridor with neck swelling is an airway emergency: open the wound at the bedside immediately, then return to theatre.",
+    "source_citation": "Breast, Thyroid, Vascular Surgery & Post-Operative Care",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-fd05335557"
+  },
+  {
+    "id": "ai-mcq-mdcn-b2796711a7",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Obstetrics & Gynaecology",
+    "subtopic": "Abruptio placentae",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A multiparous woman with pre-eclampsia at 36 weeks develops sudden severe abdominal pain and dark vaginal bleeding. Her uterus is tense and tender, she is in shock despite only modest visible blood loss, and the fetus has persistent bradycardia. What is the best management?",
+    "options": [
+      "Observe and repeat fetal monitoring after the bleeding settles",
+      "Resuscitate aggressively with blood and fresh frozen plasma, and expedite delivery by emergency caesarean section",
+      "Perform a digital vaginal examination and induce labour because the bleeding is visible",
+      "Give tocolysis and arrange an ultrasound before treating the shock",
+      "Proceed with vaginal delivery because caesarean section is contraindicated in placental abruption"
+    ],
+    "correct_index": 1,
+    "explanation": "Painful bleeding, a woody-hard tender uterus and shock disproportionate to visible blood loss suggest abruptio placentae, with risk of coagulopathy. Maternal resuscitation with blood and fresh frozen plasma is urgent, and a live fetus with distress requires expedited delivery by emergency caesarean section. Observation, tocolysis or delaying treatment for ultrasound is inappropriate; vaginal delivery is the stated option when the fetus is demised and the mother is stable.",
+    "nigeria_guideline_note": "With suspected abruption and a live fetus in distress, resuscitate urgently and expedite delivery by emergency caesarean section.",
+    "source_citation": "Obstetric Haemorrhage: Placenta Praevia, Abruption, Primary PPH (4 Ts) & Uterine Rupture",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-b2796711a7"
+  },
+  {
+    "id": "ai-mcq-mbbs-4bd468fd0f",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Physiology",
+    "subtopic": "Obstructive versus restrictive spirometry",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 46-year-old patient with progressive exertional breathlessness undergoes simple spirometry. The FEV1 is 1.4 L and the FVC is 1.7 L, giving an FEV1/FVC ratio of 0.82; both the FEV1 and FVC are below the laboratory reference range. Which interpretation best fits this pattern?",
+    "options": [
+      "Obstructive pattern, because the FEV1 is reduced",
+      "Restrictive pattern, with reduced FVC and a preserved FEV1/FVC ratio",
+      "Obstructive pattern, because the FEV1/FVC ratio is above 0.70",
+      "Normal spirometry, because the FEV1/FVC ratio is preserved",
+      "Restrictive pattern confirmed by a TLC value directly measured by simple spirometry"
+    ],
+    "correct_index": 1,
+    "explanation": "The ratio is 0.82, which is preserved, while FVC is reduced; this is the spirometric pattern of restriction. Obstruction is associated with an FEV1/FVC ratio below 0.70. Simple spirometry cannot measure TLC, so restriction cannot be confirmed by a TLC value obtained from that test.",
+    "nigeria_guideline_note": "A preserved or raised FEV1/FVC ratio with reduced FVC suggests restriction, whereas a ratio below 0.70 supports obstruction; TLC requires a method beyond simple spirometry.",
+    "source_citation": "Respiratory & Neurophysiology (2nd MB / WACP / WACS Primaries)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-4bd468fd0f"
+  },
+  {
+    "id": "ai-mcq-mdcn-7364b6d193",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Community Health",
+    "subtopic": "IDSR immediate notification",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A clinician at a district hospital in Nigeria sees a patient with profuse painless rice-water stools and rapidly worsening dehydration, raising strong suspicion of cholera. What is the appropriate immediate IDSR notification action?",
+    "options": [
+      "Notify the LGA Disease Surveillance and Notification Officer immediately, within 24 hours.",
+      "Wait for laboratory confirmation before informing any surveillance officer.",
+      "Send the first notification only to the NCDC national office after completing treatment.",
+      "Notify the State Epidemiologist only at the end of the weekly reporting period.",
+      "Report the case only if a second patient from the same community becomes ill."
+    ],
+    "correct_index": 0,
+    "explanation": "Cholera is an immediate-notifiable disease under Nigeria's IDSR framework. The health facility should notify the LGA DSNO immediately, within 24 hours; reporting should not wait for confirmation or for additional cases. The IDSR pathway then proceeds from the LGA DSNO to the State Epidemiologist and NCDC.",
+    "nigeria_guideline_note": "Suspected cholera requires immediate IDSR notification to the LGA DSNO within 24 hours, without waiting for a cluster or laboratory confirmation.",
+    "source_citation": "NCDC IDSR Disease Surveillance, Outbreak Investigation, Cholera, Cold Chain & Occupational Health",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-7364b6d193"
+  },
+  {
+    "id": "ai-mcq-mdcn-27ca9f9959",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Surgery",
+    "subtopic": "Acute urinary retention in BPH",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A man with known benign prostatic hyperplasia presents with painful acute urinary retention and a palpable suprapubic mass. A Foley catheter has been passed aseptically with lignocaine gel, but no urine has yet been observed in the catheter. What should be done before inflating the balloon?",
+    "options": [
+      "Inflate the balloon with 10 mL of sterile water",
+      "Inflate the balloon with 10 mL of normal saline",
+      "Confirm urine flow through the catheter",
+      "Withdraw the catheter and perform a retrograde urethrogram",
+      "Remove the catheter and arrange suprapubic cystostomy"
+    ],
+    "correct_index": 2,
+    "explanation": "After catheter insertion for acute urinary retention, confirm urine flow before inflating the balloon; the source specifies 10 mL of sterile water for balloon inflation. Inflating before confirming urine flow risks inflating the balloon in the wrong location. Suprapubic cystostomy and retrograde urethrogram are indicated when urethral trauma is suspected, not routinely in this presentation.",
+    "nigeria_guideline_note": "In uncomplicated acute urinary retention, confirm urine flow before balloon inflation, use sterile water in the balloon, and replace the foreskin after catheterization.",
+    "source_citation": "Urology Essentials: BPH, Urethral Trauma, Prostate Cancer, Stones & Testicular Torsion",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-27ca9f9959"
+  },
+  {
+    "id": "ai-mcq-mdcn-4c4c66e684",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Oral Surgery & Pathology",
+    "subtopic": "Ludwig angina airway management",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 48-year-old man presents to a Nigerian emergency department with rapidly progressive bilateral submandibular swelling after a lower molar infection. His floor of mouth is woody and elevated, his tongue is pushed upwards, and he is drooling with stridor. What is the most important immediate management step?",
+    "options": [
+      "Secure the airway, using awake fibreoptic intubation or tracheostomy as appropriate",
+      "Administer intravenous antibiotics before taking any airway action",
+      "Extract the offending molar immediately",
+      "Perform surgical decompression before addressing the airway",
+      "Observe closely until the swelling responds to antibiotics"
+    ],
+    "correct_index": 0,
+    "explanation": "This is Ludwig angina with stridor and threatened airway; the source identifies it as an airway emergency and specifies securing the airway first, by awake fibreoptic intubation or tracheostomy. IV antibiotics, surgical decompression, and extraction of the offending tooth are also part of management, but none should precede airway protection in this presentation.",
+    "nigeria_guideline_note": "In Ludwig angina with airway compromise, secure the airway first; antibiotics and source control follow.",
+    "source_citation": "Dental & Maxillofacial Surgery (MDCN Dental): Local Anaesthesia, Ludwig's Angina, Fractures & Noma",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-4c4c66e684"
   }
 ]
