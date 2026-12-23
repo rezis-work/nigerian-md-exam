@@ -1182,5 +1182,278 @@
         "model_answer": "Competitive inhibitor binds active site -> increases apparent Km while Vmax stays unchanged (overcome by excess substrate). Non-competitive inhibitor binds allosteric site -> decreases Vmax while Km stays unchanged."
       }
     ]
+  },
+  {
+    "id": "meq-3rd-chempath-liver-acidbase",
+    "title": "3rd MB Chemical Pathology MEQ: Obstructive Jaundice & High Anion Gap Acidosis",
+    "subject": "Chemical Pathology",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "vignette": "Patient A (58y man) has painless progressive jaundice, pale stools, dark tea-coloured urine, itching, Total Bilirubin 210 µmol/L (Conjugated 185), ALP 680 U/L (ref <130), GGT 420 U/L, ALT 65 U/L. Patient B (26y man) presents with pH 7.16, HCO3- 10 mmol/L, Na+ 138, Cl- 100, PaCO2 24 mmHg.",
+    "parts": [
+      {
+        "id": "p1",
+        "prompt": "(a) Classify Patient A's jaundice, explain why GGT was measured alongside ALP, and state the urinary bilirubin & urobilinogen findings.",
+        "marking_points": [
+          {
+            "id": "p1m1",
+            "point": "Post-hepatic / Obstructive (Cholestatic) Jaundice (predominantly conjugated hyperbilirubinaemia + marked ALP/GGT rise)",
+            "marks": 3,
+            "keywords": [
+              "obstructive",
+              "post-hepatic",
+              "cholestatic",
+              "conjugated"
+            ]
+          },
+          {
+            "id": "p1m2",
+            "point": "GGT confirms the elevated ALP is of hepatobiliary origin rather than bone/placental/intestinal origin",
+            "marks": 2,
+            "keywords": [
+              "ggt",
+              "bone",
+              "hepatic",
+              "biliary",
+              "liver"
+            ]
+          },
+          {
+            "id": "p1m3",
+            "point": "Urine: Bilirubin POSITIVE (dark water-soluble conjugated bilirubin) and Urobilinogen ABSENT/low (pale stools)",
+            "marks": 3,
+            "keywords": [
+              "bilirubin",
+              "positive",
+              "urobilinogen",
+              "absent",
+              "pale"
+            ]
+          }
+        ],
+        "model_answer": "Post-hepatic (Obstructive/Cholestatic) Jaundice (e.g., head of pancreas carcinoma or choledocholithiasis). Elevated GGT confirms the high ALP is hepatobiliary rather than osseous. Urine shows positive conjugated bilirubin (dark urine) with absent/markedly reduced urobilinogen (pale stools)."
+      },
+      {
+        "id": "p2",
+        "prompt": "(b) Calculate Patient B's Anion Gap and Expected PaCO2 (Winter's Formula), interpret his exact acid-base status, and list FOUR causes (MUDPILES).",
+        "marking_points": [
+          {
+            "id": "p2m1",
+            "point": "Anion Gap = 138 - (100 + 10) = 28 mmol/L (Elevated -> High Anion Gap Metabolic Acidosis)",
+            "marks": 3,
+            "keywords": [
+              "28",
+              "high anion gap",
+              "hagma"
+            ]
+          },
+          {
+            "id": "p2m2",
+            "point": "Winter's Expected PaCO2 = 1.5(10) + 8 ± 2 = 23 ± 2 (21–25 mmHg); measured 24 mmHg -> Appropriate respiratory compensation",
+            "marks": 3,
+            "keywords": [
+              "23",
+              "21",
+              "25",
+              "appropriate",
+              "compensated"
+            ]
+          },
+          {
+            "id": "p2m3",
+            "point": "Causes (MUDPILES): DKA, Lactic acidosis, Uraemia/Renal failure, Salicylates, Methanol/Ethylene glycol",
+            "marks": 2,
+            "keywords": [
+              "dka",
+              "lactic",
+              "uraemia",
+              "salicylate",
+              "methanol",
+              "ethylene"
+            ]
+          }
+        ],
+        "model_answer": "Anion Gap = 138 - (100 + 10) = 28 mmol/L (HAGMA). Winter's formula: Expected PaCO2 = 1.5(10) + 8 ± 2 = 21–25 mmHg; measured PaCO2 24 mmHg confirms appropriate respiratory compensation. Causes: DKA, Lactic acidosis, Uraemia, Salicylate/Methanol/Ethylene glycol toxicity."
+      }
+    ]
+  },
+  {
+    "id": "meq-3rd-haem-dic-transfusion",
+    "title": "3rd MB Haematology MEQ: Disseminated Intravascular Coagulation (DIC) & Transfusion Reaction",
+    "subject": "Haematology",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "vignette": "A 30-year-old woman with severe abruptio placentae is oozing persistently from IV cannula sites. Labs: Hb 6.4 g/dL, Platelets 42 x 10^9/L, PT 24s (control 12s), aPTT 62s (control 30s), Fibrinogen 0.8 g/L, markedly elevated D-dimer, and schistocytes on peripheral smear.",
+    "parts": [
+      {
+        "id": "p1",
+        "prompt": "(a) State the haematological diagnosis, explain the pathogenesis of the schistocytes and abnormal clotting profile, and outline definitive + blood-component management.",
+        "marking_points": [
+          {
+            "id": "p1m1",
+            "point": "Diagnosis: Acute Disseminated Intravascular Coagulation (DIC) secondary to Abruptio Placentae",
+            "marks": 2,
+            "keywords": [
+              "dic",
+              "disseminated intravascular"
+            ]
+          },
+          {
+            "id": "p1m2",
+            "point": "Widespread tissue-factor activation consumes platelets, fibrinogen & clotting factors (↑PT/↑aPTT/↓fibrinogen) while microthrombi shear RBCs into schistocytes (MAHA) + secondary fibrinolysis (↑D-dimer)",
+            "marks": 3,
+            "keywords": [
+              "consum",
+              "fibrin",
+              "microthromb",
+              "shear",
+              "fibrinolysis",
+              "d-dimer"
+            ]
+          },
+          {
+            "id": "p1m3",
+            "point": "Management: Treat underlying cause (deliver/evacuate uterus) + Packed RBCs, Fresh Frozen Plasma (FFP), Cryoprecipitate (for fibrinogen <1.5 g/L), and Platelets",
+            "marks": 3,
+            "keywords": [
+              "underlying",
+              "ffp",
+              "cryoprecipitate",
+              "platelet",
+              "packed"
+            ]
+          }
+        ],
+        "model_answer": "Acute DIC secondary to abruptio placentae. Massive tissue-factor release causes widespread microvascular fibrin thrombosis (shearing RBCs -> schistocytes), consumption of platelets & clotting factors (↑PT, ↑aPTT, ↓fibrinogen), and secondary fibrinolysis (↑D-dimer). Treatment: Urgent obstetric evacuation/delivery + supportive blood products (Packed RBCs, FFP, Cryoprecipitate for fibrinogen <1.5 g/L, Platelets)."
+      },
+      {
+        "id": "p2",
+        "prompt": "(b) Ten minutes after starting blood transfusion she develops fever, rigors, loin pain, dark urine, and BP 80/50 mmHg. Name the complication, its immunological type, and FOUR immediate bedside steps.",
+        "marking_points": [
+          {
+            "id": "p2m1",
+            "point": "Acute Haemolytic Transfusion Reaction (ABO incompatibility — Type II IgM complement-mediated hypersensitivity)",
+            "marks": 3,
+            "keywords": [
+              "haemolytic",
+              "hemolytic",
+              "abo",
+              "type ii",
+              "type 2"
+            ]
+          },
+          {
+            "id": "p2m2",
+            "point": "Immediate steps: (1) STOP transfusion immediately, (2) Maintain IV line with 0.9% NaCl (new tubing) & resuscitate/protect kidneys (UO >=1 mL/kg/hr), (3) Re-verify patient/bag labels, (4) Return remaining bag + post-tx blood (DAT/Coombs) & urine to blood bank",
+            "marks": 4,
+            "keywords": [
+              "stop",
+              "saline",
+              "label",
+              "blood bank",
+              "bag",
+              "coombs",
+              "dat"
+            ]
+          }
+        ],
+        "model_answer": "Acute Haemolytic Transfusion Reaction (ABO incompatibility — Type II hypersensitivity). Immediate steps: (1) STOP transfusion immediately; (2) Keep vein open with 0.9% Normal Saline via fresh giving set & resuscitate to prevent AKI; (3) Re-check all patient & unit labels; (4) Send blood bag + post-transfusion blood (Direct Coombs/DAT, repeat crossmatch) and urine (haemoglobinuria) to blood bank."
+      }
+    ]
+  },
+  {
+    "id": "meq-3rd-morbid-granuloma-neoplasia",
+    "title": "3rd MB Morbid Anatomy MEQ: Granulomatous Inflammation, Neoplasia & Forensic Pathology",
+    "subject": "Morbid Anatomy",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "vignette": "Part 1: Cervical lymph node biopsy from a 24-year-old Nigerian shows central pink amorphous acellular debris surrounded by epithelioid cells, multinucleated giant cells with horseshoe-arranged nuclei, and lymphocytes. Part 2: A medicolegal autopsy is ordered on an unidentified RTA/gunshot victim.",
+    "parts": [
+      {
+        "id": "p1",
+        "prompt": "(a) Identify the pathological lesion, the exact necrosis & giant cell type, the immunological mechanism (Gell & Coombs), and TWO stains used to confirm the organism.",
+        "marking_points": [
+          {
+            "id": "p1m1",
+            "point": "Tuberculous Granuloma (Caseating Granulomatous Inflammation)",
+            "marks": 2,
+            "keywords": [
+              "granuloma",
+              "tubercul",
+              "caseating",
+              "caseous"
+            ]
+          },
+          {
+            "id": "p1m2",
+            "point": "Caseous necrosis + Langhans multinucleated giant cells; Type IV (Delayed T-cell / IFN-gamma mediated) Hypersensitivity",
+            "marks": 3,
+            "keywords": [
+              "langhans",
+              "type iv",
+              "type 4",
+              "t-cell",
+              "delayed"
+            ]
+          },
+          {
+            "id": "p1m3",
+            "point": "Ziehl-Neelsen (ZN) acid-fast stain and Auramine-Rhodamine fluorescent stain",
+            "marks": 2,
+            "keywords": [
+              "ziehl",
+              "zn",
+              "auramine",
+              "acid-fast"
+            ]
+          }
+        ],
+        "model_answer": "Caseating Tuberculous Granuloma featuring central caseous necrosis, epithelioid histiocytes, and Langhans multinucleated giant cells driven by Type IV (delayed T-cell / Th1 IFN-gamma) hypersensitivity. Confirm with Ziehl-Neelsen (ZN) or Auramine-Rhodamine stain."
+      },
+      {
+        "id": "p2",
+        "prompt": "(b) Contrast an Entrance vs Exit gunshot wound AND explain what greenish discolouration of the right iliac fossa signifies on autopsy.",
+        "marking_points": [
+          {
+            "id": "p2m1",
+            "point": "Entrance wound: smaller, circular, INVERTED margins, abrasion collar (+/- soot/tattooing); Exit wound: larger, irregular/stellate, EVERTED margins, NO abrasion collar/soot",
+            "marks": 4,
+            "keywords": [
+              "inverted",
+              "abrasion",
+              "everted",
+              "larger",
+              "soot"
+            ]
+          },
+          {
+            "id": "p2m2",
+            "point": "Greenish right iliac fossa discolouration = early Putrefaction (typically 24–36h post-mortem; sulfhaemoglobin formed by caecal bacteria)",
+            "marks": 3,
+            "keywords": [
+              "putrefaction",
+              "24",
+              "36",
+              "caecum",
+              "cecum",
+              "bacteria"
+            ]
+          }
+        ],
+        "model_answer": "Entrance wound is smaller, round with inverted edges and an abrasion collar (plus soot/tattooing at close range), whereas Exit wound is larger, irregular with everted edges and no abrasion collar. Greenish discolouration of the right iliac fossa is the earliest external sign of putrefaction (~24–36h post-mortem) caused by caecal bacterial H2S forming sulfhaemoglobin."
+      }
+    ]
   }
 ]

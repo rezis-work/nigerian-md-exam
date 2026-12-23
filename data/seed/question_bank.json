@@ -598,10 +598,14 @@
     "id": "ai-mcq-mbbs-75ccad5cd1",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Pharmacology",
     "subtopic": "Severe malaria treatment in a child weighing less than 20 kg",
@@ -627,10 +631,14 @@
     "id": "ai-mcq-mbbs-8fc4ff0727",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Microbiology & Parasitology",
     "subtopic": "Immediate infection prevention and control for suspected Lassa fever",
@@ -685,10 +693,12 @@
     "id": "ai-mcq-mdcn-29c133215f",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Paediatrics",
     "subtopic": "Rehydration and iron use in severe acute malnutrition",
@@ -714,10 +724,12 @@
     "id": "ai-mcq-mdcn-5f62ec2f69",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Paediatrics",
     "subtopic": "Severe acute malnutrition and dehydration",
@@ -743,10 +755,12 @@
     "id": "ai-mcq-mdcn-76756934f1",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Internal Medicine",
     "subtopic": "Parasitological confirmation of malaria",
@@ -772,10 +786,14 @@
     "id": "ai-mcq-mbbs-0435ca914d",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Microbiology & Parasitology",
     "subtopic": "Parasitological confirmation before malaria treatment",
@@ -801,10 +819,12 @@
     "id": "ai-mcq-mdcn-654fd5fbb5",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Internal Medicine",
     "subtopic": "Uncomplicated malaria in the first trimester",
@@ -830,10 +850,12 @@
     "id": "ai-mcq-mdcn-0529d92b22",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Community Health",
     "subtopic": "Levels of prevention",
@@ -888,10 +910,14 @@
     "id": "ai-mcq-mbbs-02c9479b98",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Pharmacology",
     "subtopic": "Emergency treatment of organophosphate poisoning",
@@ -917,10 +943,14 @@
     "id": "ai-mcq-mbbs-5412c2e060",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Biochemistry",
     "subtopic": "G6PD deficiency and erythrocyte antioxidant defence",
@@ -1062,10 +1092,12 @@
     "id": "ai-mcq-mdcn-c7a411379d",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Obstetrics & Gynaecology",
     "subtopic": "Uncomplicated malaria in first-trimester pregnancy",
@@ -1091,10 +1123,12 @@
     "id": "ai-mcq-mdcn-9c439bd051",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Internal Medicine",
     "subtopic": "Severe malaria",
@@ -1120,10 +1154,14 @@
     "id": "ai-mcq-mbbs-1664eba5f0",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Biochemistry",
     "subtopic": "Peripheral blood film findings in G6PD deficiency",
@@ -1207,10 +1245,14 @@
     "id": "ai-mcq-mbbs-20a87c507b",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Physiology",
     "subtopic": "Atropine endpoint in organophosphate poisoning",
@@ -1236,10 +1278,12 @@
     "id": "ai-mcq-mdcn-404495e3eb",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Internal Medicine",
     "subtopic": "Severe malaria in a child",
@@ -1323,10 +1367,12 @@
     "id": "ai-mcq-mdcn-11530d2deb",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Internal Medicine",
     "subtopic": "Dolutegravir adjustment during rifampicin-based TB treatment",
@@ -1352,10 +1398,12 @@
     "id": "ai-mcq-mdcn-8ec9502c32",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Paediatrics",
     "subtopic": "Dehydration management in severe acute malnutrition",
@@ -1381,10 +1429,14 @@
     "id": "ai-mcq-mbbs-3c3a6a66b4",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Physiology",
     "subtopic": "Organophosphate poisoning and cholinergic crisis",
@@ -1497,10 +1549,12 @@
     "id": "ai-mcq-mdcn-256aa6cb46",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Internal Medicine",
     "subtopic": "Organophosphate poisoning",
@@ -1555,10 +1609,12 @@
     "id": "ai-mcq-mdcn-1ab80825f4",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Internal Medicine",
     "subtopic": "Diagnosis of pulmonary tuberculosis",
@@ -1613,10 +1669,12 @@
     "id": "ai-mcq-mdcn-170c3c59d8",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Internal Medicine",
     "subtopic": "HIV and tuberculosis co-treatment",
@@ -1642,10 +1700,14 @@
     "id": "ai-mcq-mbbs-771b0951d2",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Biochemistry",
     "subtopic": "Inheritance of G6PD deficiency",
@@ -1671,10 +1733,12 @@
     "id": "ai-mcq-mdcn-dbaaccd126",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Internal Medicine",
     "subtopic": "Emergency treatment of organophosphate poisoning",
@@ -1903,10 +1967,14 @@
     "id": "ai-mcq-mbbs-f1ad694cca",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Physiology",
     "subtopic": "Oxyhaemoglobin dissociation curve",
@@ -1932,10 +2000,12 @@
     "id": "ai-mcq-mdcn-adfb48f403",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Community Health",
     "subtopic": "Outbreak investigation sequence",
@@ -1990,10 +2060,12 @@
     "id": "ai-mcq-mdcn-eeb8b8a1d1",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Obstetrics & Gynaecology",
     "subtopic": "Primary postpartum haemorrhage",
@@ -2019,10 +2091,14 @@
     "id": "ai-mcq-mbbs-4747d073d3",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Pathology",
     "subtopic": "Patterns of necrosis",
@@ -2048,10 +2124,14 @@
     "id": "ai-mcq-mbbs-0e6a76a830",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Pathology",
     "subtopic": "Amyloidosis and Congo red staining",
@@ -2077,10 +2157,14 @@
     "id": "ai-mcq-mbbs-1d2c897d7e",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Anatomy",
     "subtopic": "Circle of Willis aneurysms and CN III compression",
@@ -2106,10 +2190,12 @@
     "id": "ai-mcq-mdcn-9141b78e98",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Surgery",
     "subtopic": "ATLS tension pneumothorax",
@@ -2135,10 +2221,12 @@
     "id": "ai-mcq-mdcn-b69f5406c6",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Community Health",
     "subtopic": "Initial management of suspected cholera",
@@ -2164,10 +2252,14 @@
     "id": "ai-mcq-mbbs-15bd8d02a7",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Anatomy",
     "subtopic": "Cavernous sinus contents",
@@ -2193,10 +2285,12 @@
     "id": "ai-mcq-mdcn-7ffa5cdd15",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Community Health",
     "subtopic": "Screening test performance and prevalence",
@@ -2222,10 +2316,14 @@
     "id": "ai-mcq-mbbs-0759bbb654",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Physiology",
     "subtopic": "Coagulation pathways and screening tests",
@@ -2280,10 +2378,12 @@
     "id": "ai-mcq-mdcn-93f2473725",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Surgery",
     "subtopic": "Acute compartment syndrome",
@@ -2309,10 +2409,12 @@
     "id": "ai-mcq-mdcn-e313018af2",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Surgery",
     "subtopic": "Benign prostatic hyperplasia medical treatment",
@@ -2338,10 +2440,12 @@
     "id": "ai-mcq-mdcn-9337ca8da3",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Surgery",
     "subtopic": "Parkland burns resuscitation",
@@ -2367,10 +2471,12 @@
     "id": "ai-mcq-mdcn-1c261f7505",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Community Health",
     "subtopic": "Cohort study and relative risk",
@@ -2396,10 +2502,12 @@
     "id": "ai-mcq-mdcn-b047341188",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Paediatrics",
     "subtopic": "Nigerian NPI immunization schedule at 14 weeks",
@@ -2425,10 +2533,12 @@
     "id": "ai-mcq-mdcn-d319f010a7",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Obstetrics & Gynaecology",
     "subtopic": "Placenta praevia",
@@ -2454,10 +2564,12 @@
     "id": "ai-mcq-mdcn-30b2c65b83",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Paediatrics",
     "subtopic": "Neonatal jaundice: camphor-associated G6PD deficiency and acute bilirubin encephalopathy",
@@ -2483,10 +2595,12 @@
     "id": "ai-mcq-mdcn-f6b9670c38",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Obstetrics & Gynaecology",
     "subtopic": "WHO MEC and combined oral contraceptive pills during breastfeeding",
@@ -2512,10 +2626,14 @@
     "id": "ai-mcq-mbbs-ed69e3cdb9",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Anatomy",
     "subtopic": "Inguinal canal walls",
@@ -2570,10 +2688,12 @@
     "id": "ai-mcq-mdcn-a8509ce9b3",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Obstetrics & Gynaecology",
     "subtopic": "Management of ruptured ectopic pregnancy",
@@ -2599,10 +2719,12 @@
     "id": "ai-mcq-mdcn-08ff1b402f",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Surgery",
     "subtopic": "Acute haematogenous osteomyelitis in sickle cell disease",
@@ -2628,10 +2750,12 @@
     "id": "ai-mcq-mdcn-c8d391b0fc",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Obstetrics & Gynaecology",
     "subtopic": "Vesicovaginal fistula",
@@ -2657,10 +2781,12 @@
     "id": "ai-mcq-mdcn-ed9ab6f79c",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Paediatrics",
     "subtopic": "Neonatal resuscitation: Golden Minute initial ventilation",
@@ -2686,10 +2812,12 @@
     "id": "ai-mcq-mdcn-84136af076",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Obstetrics & Gynaecology",
     "subtopic": "HIV prevention of mother-to-child transmission",
@@ -2715,10 +2843,12 @@
     "id": "ai-mcq-mdcn-73c20c30ec",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Obstetrics & Gynaecology",
     "subtopic": "Complete hydatidiform mole",
@@ -2744,10 +2874,14 @@
     "id": "ai-mcq-mbbs-668c89ed0c",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Anatomy",
     "subtopic": "Common peroneal nerve injury",
@@ -2773,10 +2907,14 @@
     "id": "ai-mcq-mbbs-a6aa9f9f27",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Physiology",
     "subtopic": "Parietal cells and intrinsic factor",
@@ -2802,10 +2940,12 @@
     "id": "ai-mcq-mdcn-38a20b59df",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Obstetrics & Gynaecology",
     "subtopic": "Timing of IPTp-SP in pregnancy",
@@ -2831,10 +2971,12 @@
     "id": "ai-mcq-mdcn-afb283afce",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Surgery",
     "subtopic": "Acute angle-closure glaucoma",
@@ -2860,10 +3002,14 @@
     "id": "ai-mcq-mbbs-13534e4195",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Physiology",
     "subtopic": "Parathyroid hormone and calcium-phosphate homeostasis",
@@ -2889,10 +3035,12 @@
     "id": "ai-mcq-mdcn-d32e9a397d",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Obstetrics & Gynaecology",
     "subtopic": "Pelvic inflammatory disease: clinical pattern and causative organisms",
@@ -2918,10 +3066,12 @@
     "id": "ai-mcq-mdcn-a90c14ba57",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Surgery",
     "subtopic": "Urethral trauma",
@@ -2947,10 +3097,14 @@
     "id": "ai-mcq-mbbs-c05e1f0b3f",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Pathology",
     "subtopic": "Gell and Coombs hypersensitivity reactions",
@@ -2976,10 +3130,14 @@
     "id": "ai-mcq-mbbs-b84a5e6a85",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Anatomy",
     "subtopic": "Diaphragmatic openings",
@@ -3005,10 +3163,14 @@
     "id": "ai-mcq-mbbs-3ec80632c8",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Pathology",
     "subtopic": "Schistosoma haematobium and bladder carcinoma",
@@ -3034,10 +3196,14 @@
     "id": "ai-mcq-mbbs-4912becf85",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_3rd"
+      "mbbs_3rd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Pathology",
     "subtopic": "Myocardial infarction histology and rupture risk",
@@ -3063,10 +3229,12 @@
     "id": "ai-mcq-mdcn-e8005b096d",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Paediatrics",
     "subtopic": "Neonatal resuscitation: compressions after effective ventilation",
@@ -3092,10 +3260,12 @@
     "id": "ai-mcq-mdcn-51831fc410",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Surgery",
     "subtopic": "Sigmoid volvulus",
@@ -3121,10 +3291,12 @@
     "id": "ai-mcq-mdcn-785edf73b1",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Paediatrics",
     "subtopic": "Intussusception: late presentation with shock or peritonitis",
@@ -3150,10 +3322,12 @@
     "id": "ai-mcq-mdcn-fd05335557",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Surgery",
     "subtopic": "Post-thyroidectomy haematoma",
@@ -3179,10 +3353,12 @@
     "id": "ai-mcq-mdcn-b2796711a7",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Obstetrics & Gynaecology",
     "subtopic": "Abruptio placentae",
@@ -3208,10 +3384,14 @@
     "id": "ai-mcq-mbbs-4bd468fd0f",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mbbs"
+      "mbbs",
+      "primaries"
     ],
     "sub_tracks": [
-      "mbbs_2nd"
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
     ],
     "subject": "Physiology",
     "subtopic": "Obstructive versus restrictive spirometry",
@@ -3237,10 +3417,12 @@
     "id": "ai-mcq-mdcn-7364b6d193",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Community Health",
     "subtopic": "IDSR immediate notification",
@@ -3266,10 +3448,12 @@
     "id": "ai-mcq-mdcn-27ca9f9959",
     "question_type": "sba_mcq",
     "exam_tracks": [
-      "mdcn"
+      "mdcn",
+      "mbbs"
     ],
     "sub_tracks": [
-      "mdcn_medical"
+      "mdcn_medical",
+      "mbbs_final"
     ],
     "subject": "Surgery",
     "subtopic": "Acute urinary retention in BPH",
@@ -3319,5 +3503,1049 @@
     "generated_by": "gpt-6-luna-healthcare",
     "owner_id": "global",
     "item_id": "ai-mcq-mdcn-4c4c66e684"
+  },
+  {
+    "id": "ai-mcq-mdcn-1aef482f1d",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Child Dental Health",
+    "subtopic": "Pulp therapy for a primary molar",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 5-year-old has a deeply carious primary molar with a pulp exposure encountered during caries removal. The tooth is vital, has no mobility, and radiographs show no furcation radiolucency. Which is the most appropriate pulp treatment?",
+    "options": [
+      "Pulpotomy, followed by a suitable dressing of the radicular pulp and a stainless steel crown",
+      "Pulpectomy using gutta-percha, followed by a stainless steel crown",
+      "Pulpectomy using resorbable paste because any pulp exposure means the pulp is necrotic",
+      "Extraction because pulp exposure in a primary molar always indicates infection",
+      "Direct placement of a permanent root canal filling without removing coronal pulp"
+    ],
+    "correct_index": 0,
+    "explanation": "A vital primary molar with carious pulp exposure and no signs of furcation pathology or mobility is indicated for pulpotomy: remove the coronal pulp, dress the radicular pulp with an appropriate material such as ferric sulfate, MTA, or formocresol, and restore with a stainless steel crown. Pulpectomy is for a necrotic or abscessed primary molar and uses resorbable materials such as ZOE or Vitapex, never gutta-percha. Exposure alone does not mandate extraction.",
+    "nigeria_guideline_note": "For a vital primary molar without furcation radiolucency or mobility, choose pulpotomy rather than pulpectomy.",
+    "source_citation": "Child Dental Health (MDCN Dental): Paedodontics, Dental Trauma, Orthodontics & Preventive Dentistry",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-1aef482f1d"
+  },
+  {
+    "id": "ai-mcq-mbbs-a1b273236f",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Haematology",
+    "subtopic": "Microcytic anaemia and Mentzer index",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 19-year-old man is referred from a Nigerian primary-care clinic after persistent microcytosis is found on a blood count. He is not fatigued, has no history of blood loss, and his ferritin is normal. His MCV is 64 fL and RBC count is 5.6 × 10¹²/L; the blood film shows target cells, and HbA2 is 4.2%. Which diagnosis best fits these findings?",
+    "options": [
+      "Iron deficiency anaemia",
+      "Anaemia of chronic disease",
+      "β-thalassaemia trait",
+      "Sideroblastic anaemia",
+      "Vitamin B12 deficiency"
+    ],
+    "correct_index": 2,
+    "explanation": "The Mentzer index is MCV/RBC count = 64/5.6 = 11.4, which is below 13 and supports β-thalassaemia trait. Normal ferritin, target cells, and HbA2 above 3.5% reinforce this diagnosis. Iron deficiency typically has low ferritin and increased RDW; anaemia of chronic disease typically has increased ferritin and low TIBC. Sideroblastic anaemia is associated with increased iron/ferritin, while B12 deficiency is usually macrocytic.",
+    "nigeria_guideline_note": "In a microcytic patient, calculate the Mentzer index and assess ferritin and HbA2 rather than assuming iron deficiency from MCV alone.",
+    "source_citation": "Haematology I: Anaemias, Nigerian Haemoglobinopathies (SCD/Thalassaemia) & Haemolysis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-a1b273236f"
+  },
+  {
+    "id": "ai-mcq-mdcn-18aa1f7033",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Restorative Dentistry",
+    "subtopic": "Irreversible pulpitis and root canal treatment",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A patient has spontaneous throbbing pain in a restorable molar that worsens at night and lingers for several minutes after a thermal stimulus is removed. Root canal treatment is planned. Which approach best matches the diagnosis and essential treatment protocol?",
+    "options": [
+      "Place a sedative restoration without endodontic treatment",
+      "Perform root canal treatment under rubber dam isolation and irrigate with sodium hypochlorite",
+      "Perform root canal treatment without isolation and irrigate with water",
+      "Use glass ionomer cement as the definitive treatment for the pulpal pain",
+      "Defer treatment because lingering thermal pain indicates normal pulpal status"
+    ],
+    "correct_index": 1,
+    "explanation": "Spontaneous, lingering throbbing pain is consistent with irreversible pulpitis, for which root canal treatment or extraction is indicated; because the tooth is restorable, RCT is appropriate. Rubber dam isolation is mandatory for RCT, and sodium hypochlorite irrigation at 2.5–5.25% is specified in the source. A sedative restoration alone is appropriate to the reversible-pulpitis pathway, while treatment without isolation is unsafe.",
+    "nigeria_guideline_note": "Lingering spontaneous pain points to irreversible pulpitis, and RCT requires rubber dam isolation with sodium hypochlorite irrigation.",
+    "source_citation": "Restorative Dentistry (MDCN Dental): Caries, Endodontics, Dental Materials, Periodontology & Prosthodontics",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-18aa1f7033"
+  },
+  {
+    "id": "ai-mcq-mdcn-0a8e0ea255",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Basic Medical Sciences",
+    "subtopic": "Antidotes for organophosphate poisoning",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A farm worker is brought to hospital after suspected exposure to the insecticide Sniper. He is profusely sweating and salivating, has pinpoint pupils, and develops muscle fasciculations. Which antidote combination is identified in the provided reference for this poisoning?",
+    "options": [
+      "Atropine and pralidoxime (2-PAM)",
+      "Naloxone and atropine",
+      "N-acetylcysteine and pralidoxime",
+      "Calcium gluconate and atropine",
+      "Naloxone and N-acetylcysteine"
+    ],
+    "correct_index": 0,
+    "explanation": "The presentation is consistent with organophosphate poisoning, and the provided reference identifies atropine plus pralidoxime (2-PAM) as the antidote combination. Naloxone is listed for opioid poisoning, N-acetylcysteine for paracetamol toxicity, and calcium gluconate for magnesium sulphate toxicity.",
+    "nigeria_guideline_note": "For the organophosphate insecticide poisoning named in the reference as Sniper, recall atropine plus pralidoxime (2-PAM).",
+    "source_citation": "MDCN Applied Basic Medical Sciences: High-Yield Clinical Anatomy, Physiology, Pathology & Pharmacology",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-0a8e0ea255"
+  },
+  {
+    "id": "ai-mcq-mbbs-bc2ae46e62",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Chemical Pathology",
+    "subtopic": "High anion gap metabolic acidosis and Winter's formula",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 19-year-old man with diabetes presents with vomiting and deep, laboured breathing. Results show Na+ 140 mmol/L, Cl− 102 mmol/L, HCO3− 10 mmol/L and PaCO2 36 mmHg. Using the supplied results, which acid–base interpretation is best?",
+    "options": [
+      "High anion gap metabolic acidosis due to DKA with concomitant respiratory acidosis",
+      "High anion gap metabolic acidosis due to DKA with appropriate respiratory compensation",
+      "High anion gap metabolic acidosis due to DKA with concomitant respiratory alkalosis",
+      "Normal anion gap metabolic acidosis with appropriate respiratory compensation",
+      "Primary respiratory acidosis with renal compensation"
+    ],
+    "correct_index": 0,
+    "explanation": "The anion gap is 140 − (102 + 10) = 28 mmol/L, indicating high anion gap metabolic acidosis; DKA is a MUDPILES cause. Winter's formula gives expected PaCO2 = 1.5 × 10 + 8 ± 2 = 23 ± 2 mmHg, or 21–25 mmHg. The measured PaCO2 of 36 mmHg is higher than expected, indicating concomitant respiratory acidosis. It is therefore not appropriate compensation or respiratory alkalosis, and the elevated anion gap excludes normal-gap acidosis.",
+    "nigeria_guideline_note": "Calculate the anion gap and compare measured PaCO2 with Winter's expected range: a measured value above the range indicates concomitant respiratory acidosis.",
+    "source_citation": "Chemical Pathology I: LFT Patterns, Renal Diagnostics, Acid-Base (Anion/Osmolar Gap) & Bone Profile",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-bc2ae46e62"
+  },
+  {
+    "id": "ai-mcq-mbbs-424d47f242",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Chemical Pathology",
+    "subtopic": "HbA1c interpretation in sickle cell disease",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 27-year-old woman with HbSS attends follow-up after several weeks of symptoms suggestive of poor glycaemic control. Her HbA1c result appears reassuring, but her clinician is concerned that the result may not reflect her recent glucose exposure. What is the best approach?",
+    "options": [
+      "Use fructosamine or assess glycaemia with fasting glucose or an oral glucose tolerance test",
+      "Rely on HbA1c because it reflects glycaemia over 8–12 weeks regardless of haemoglobinopathy",
+      "Repeat HbA1c after one week because it reflects only the preceding week",
+      "Use serum albumin as a direct replacement for HbA1c",
+      "Use urinary urobilinogen as the preferred measure of glycaemic control"
+    ],
+    "correct_index": 0,
+    "explanation": "HbA1c is unreliable in HbSS because shortened red-cell survival and haemolysis alter the time available for haemoglobin glycation; recent transfusion can also make it unreliable. Fructosamine or fasting glucose/OGTT are appropriate alternatives. HbA1c reflects approximately 8–12 weeks, not one week, and albumin or urinary urobilinogen is not a direct measure of glycaemia.",
+    "nigeria_guideline_note": "Do not rely on HbA1c in sickle cell disease; use fructosamine or glucose-based assessment instead.",
+    "source_citation": "Chemical Pathology II: Endocrine Function Tests, Lipids, Tumour Markers & Body Fluid Biochemistry",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-424d47f242"
+  },
+  {
+    "id": "ai-mcq-mbbs-f3be05871e",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Morbid Anatomy",
+    "subtopic": "Virchow's triad and Lines of Zahn",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "At autopsy, a patient who had been immobilised for several days is found to have a thrombus in a deep leg vein. The thrombus has alternating pale and dark layers. Which statement best interprets these findings?",
+    "options": [
+      "Stasis is one component of Virchow's triad, and the layered Lines of Zahn indicate an antemortem thrombus",
+      "Hypercoagulability is the only component of Virchow's triad, and the layers indicate a postmortem clot",
+      "Endothelial injury is the only component of Virchow's triad, and the layers indicate a postmortem clot",
+      "Stasis is not part of Virchow's triad, and the layers indicate an antemortem thrombus",
+      "Turbulence is the only component of Virchow's triad, and the layers indicate a postmortem clot"
+    ],
+    "correct_index": 0,
+    "explanation": "Virchow's triad comprises endothelial injury, stasis or turbulence, and hypercoagulability; prolonged immobilisation promotes stasis. Alternating pale and dark Lines of Zahn distinguish antemortem thrombi from postmortem clots. The other options either misstate the triad or incorrectly interpret the layered appearance.",
+    "nigeria_guideline_note": "A useful exam pairing is Virchow's triad for thrombosis and Lines of Zahn as evidence that a thrombus formed during life.",
+    "source_citation": "Morbid Anatomy I: General Pathology, Cell Adaptation, Granulomas, Haemodynamics & Neoplasia",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-f3be05871e"
+  },
+  {
+    "id": "ai-mcq-mbbs-1f19b7b34b",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Morbid Anatomy",
+    "subtopic": "Rigor mortis and putrefaction",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "During a medicolegal examination, a body has rigor involving the jaw and eyelids, and greenish discolouration is noted over the right iliac fossa. Which paired interpretation of these post-mortem changes is most accurate?",
+    "options": [
+      "Rigor begins in small muscles at 2–4 hours; greenish right iliac fossa discolouration is the first putrefactive change and appears at about 24–36 hours",
+      "Rigor begins in small muscles at 8–12 hours; greenish right iliac fossa discolouration first appears at about 1–2 hours",
+      "Rigor begins only after putrefaction; greenish right iliac fossa discolouration is due to dependent blood pooling",
+      "Rigor is complete by 2–4 hours; greenish right iliac fossa discolouration first appears after 8–12 hours",
+      "Rigor starts in the limbs after 24–36 hours; greenish discolouration of the left iliac fossa is the first putrefactive change"
+    ],
+    "correct_index": 0,
+    "explanation": "Rigor mortis starts in small muscles, including the eyelids and jaw, at about 2–4 hours and becomes complete by about 12 hours. Putrefaction classically begins with greenish discolouration of the right iliac fossa at about 24–36 hours due to caecal bacteria. The other options give incorrect timing, sequence, or location.",
+    "nigeria_guideline_note": "For post-mortem timing, recall early jaw and eyelid rigor and the right iliac fossa as the first site of putrefactive green discolouration.",
+    "source_citation": "Morbid Anatomy II: Systemic Organ Pathology & Nigerian Forensic Pathology (Autopsy & Thanatology)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-1f19b7b34b"
+  },
+  {
+    "id": "ai-mcq-mdcn-bc737e810d",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Restorative Dentistry",
+    "subtopic": "Kennedy classification of partially edentulous arches",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A patient requires a removable partial denture. The mandibular arch has a unilateral posterior edentulous saddle extending distally from the last remaining tooth; the opposite posterior segment has teeth, and there is no anterior edentulous space crossing the midline. What is the Kennedy classification?",
+    "options": [
+      "Class I",
+      "Class II",
+      "Class III",
+      "Class IV",
+      "Class V"
+    ],
+    "correct_index": 1,
+    "explanation": "Kennedy Class II is a unilateral free-end edentulous saddle posterior to the remaining teeth. Class I is bilateral free-end, Class III is a bounded saddle with teeth anterior and posterior to the space, and Class IV is a single anterior space crossing the midline. Class V is not one of the four Kennedy classes in the supplied material.",
+    "nigeria_guideline_note": "A unilateral posterior free-end saddle is Kennedy Class II; bilateral posterior free-end saddles are Class I.",
+    "source_citation": "Restorative Dentistry (MDCN Dental): Caries, Endodontics, Dental Materials, Periodontology & Prosthodontics",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-bc737e810d"
+  },
+  {
+    "id": "ai-mcq-mbbs-f65bfb8f5c",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Chemical Pathology",
+    "subtopic": "Serum–ascites albumin gradient and portal hypertension",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 60-year-old man with ascites has a serum albumin concentration of 3.0 g/dL and an ascitic-fluid albumin concentration of 1.8 g/dL. What does the calculated serum–ascites albumin gradient (SAAG) indicate?",
+    "options": [
+      "SAAG 1.2 g/dL, supporting portal hypertension",
+      "SAAG 1.2 g/dL, supporting peritoneal carcinomatosis",
+      "SAAG 1.8 g/dL, supporting portal hypertension",
+      "SAAG 4.8 g/dL, supporting nephrotic syndrome",
+      "SAAG 0.6 g/dL, supporting heart failure"
+    ],
+    "correct_index": 0,
+    "explanation": "SAAG is serum albumin minus ascitic albumin: 3.0 − 1.8 = 1.2 g/dL. A gradient of at least 1.1 g/dL supports portal hypertension, as may occur with cirrhosis or heart failure. Peritoneal carcinomatosis and nephrotic causes are associated with a SAAG below 1.1 g/dL; the other options miscalculate the gradient or misinterpret it.",
+    "nigeria_guideline_note": "A SAAG of 1.1 g/dL or greater indicates portal hypertension, while a value below 1.1 g/dL points towards non-portal causes such as TB peritonitis or peritoneal carcinomatosis.",
+    "source_citation": "Chemical Pathology II: Endocrine Function Tests, Lipids, Tumour Markers & Body Fluid Biochemistry",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-f65bfb8f5c"
+  },
+  {
+    "id": "ai-mcq-mdcn-f4bf831c4b",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Restorative Dentistry",
+    "subtopic": "G.V. Black cavity classification",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A patient presents with caries on the mesial surface of a maxillary central incisor, extending through the incisal angle. Which G.V. Black class best describes this cavity?",
+    "options": [
+      "Class I",
+      "Class III",
+      "Class IV",
+      "Class V",
+      "Class VI"
+    ],
+    "correct_index": 2,
+    "explanation": "Class IV describes a proximal cavity on an anterior tooth that involves the incisal angle. Class III is proximal but does not involve the incisal angle; Class I is pit-and-fissure, Class V is cervical, and Class VI involves an incisal edge or cusp tip without the defining proximal involvement.",
+    "nigeria_guideline_note": "For G.V. Black classification, an anterior proximal lesion involving the incisal angle is Class IV.",
+    "source_citation": "Restorative Dentistry (MDCN Dental): Caries, Endodontics, Dental Materials, Periodontology & Prosthodontics",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-f4bf831c4b"
+  },
+  {
+    "id": "ai-mcq-mdcn-bc5d2bc0aa",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Restorative Dentistry",
+    "subtopic": "Acute necrotizing ulcerative gingivitis",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A patient presents with painful, punched-out necrotic interdental papillae and fetor oris. Which management plan is most consistent with the supplied protocol for acute necrotizing ulcerative gingivitis?",
+    "options": [
+      "Debridement, oral metronidazole 400 mg three times daily for 5 days, and chlorhexidine",
+      "Root canal treatment of the most tender tooth and oral metronidazole 400 mg once daily for 5 days",
+      "Scaling and root planing alone, with no local antiseptic or antimicrobial treatment",
+      "Oral metronidazole 400 mg three times daily for 5 days without debridement",
+      "Extraction of all teeth adjacent to the necrotic papillae"
+    ],
+    "correct_index": 0,
+    "explanation": "Punched-out necrotic papillae with fetor oris are characteristic of ANUG. The supplied management is debridement plus oral metronidazole 400 mg TDS for 5 days and chlorhexidine. The other options omit elements of that protocol or propose treatment, such as RCT or multiple extractions, that does not address the described condition.",
+    "nigeria_guideline_note": "For ANUG in this source, pair debridement and chlorhexidine with oral metronidazole 400 mg TDS for 5 days.",
+    "source_citation": "Restorative Dentistry (MDCN Dental): Caries, Endodontics, Dental Materials, Periodontology & Prosthodontics",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-bc5d2bc0aa"
+  },
+  {
+    "id": "ai-mcq-mbbs-edafecc08a",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Haematology",
+    "subtopic": "G6PD deficiency and timing of enzyme assay",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 24-year-old man develops jaundice and dark urine two days after using a camphor-containing preparation. His blood film shows bite cells, and a supravital stain demonstrates Heinz bodies. A G6PD assay taken during this haemolytic episode is reported as normal. What is the best next step to assess for G6PD deficiency?",
+    "options": [
+      "Exclude G6PD deficiency because the current assay is normal",
+      "Repeat the assay immediately using the same blood sample",
+      "Repeat the G6PD assay 6–8 weeks after the acute crisis",
+      "Use a direct antiglobulin test as the confirmatory assay",
+      "Diagnose autoimmune haemolytic anaemia and start steroids"
+    ],
+    "correct_index": 2,
+    "explanation": "The timing, oxidant exposure, bite cells, and Heinz bodies are consistent with G6PD-related haemolysis. During an acute crisis, reticulocytes may have falsely normal G6PD activity, so the assay should be performed 6–8 weeks after the crisis. A normal acute-phase result therefore does not exclude deficiency; DAT assesses immune haemolysis rather than G6PD activity.",
+    "nigeria_guideline_note": "In suspected G6PD deficiency, do not rely on an assay taken during acute haemolysis; repeat it 6–8 weeks after the crisis.",
+    "source_citation": "Haematology I: Anaemias, Nigerian Haemoglobinopathies (SCD/Thalassaemia) & Haemolysis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-edafecc08a"
+  },
+  {
+    "id": "ai-mcq-mdcn-af71344275",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Restorative Dentistry",
+    "subtopic": "Glass ionomer cement and atraumatic restorative treatment",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "In a community clinic, a patient has a cervical carious lesion suitable for atraumatic restorative treatment. The dentist wants a material that can chemically adhere to enamel and dentine and release fluoride. Which material is the best choice?",
+    "options": [
+      "Glass ionomer cement",
+      "Composite resin",
+      "Dental amalgam",
+      "Zinc oxide-eugenol cement",
+      "Calcium hydroxide"
+    ],
+    "correct_index": 0,
+    "explanation": "Glass ionomer cement chemically adheres to enamel and dentine through carboxyl-calcium chelation and releases fluoride, making it suitable for ART and cervical lesions. Composite relies on micromechanical bonding after etching, amalgam requires mechanical retention, and the other materials do not match the stated combination of properties and indication.",
+    "nigeria_guideline_note": "GIC is a high-yield choice for ART and cervical lesions because it chemically bonds and releases fluoride.",
+    "source_citation": "Restorative Dentistry (MDCN Dental): Caries, Endodontics, Dental Materials, Periodontology & Prosthodontics",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-af71344275"
+  },
+  {
+    "id": "ai-mcq-mbbs-ebe599c9d3",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Chemical Pathology",
+    "subtopic": "Dynamic adrenal testing: stimulation versus suppression",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 34-year-old woman has persistent postural dizziness, weight loss and increased skin pigmentation. Her clinician suspects adrenal hormone deficiency and requests a dynamic test to assess adrenal reserve. Which test is most appropriate?",
+    "options": [
+      "Short Synacthen stimulation test with baseline and 30- or 60-minute cortisol measurement",
+      "Overnight 1 mg dexamethasone suppression test",
+      "24-hour urinary free cortisol measurement",
+      "Late-night salivary cortisol measurement",
+      "Plasma fractionated metanephrine measurement"
+    ],
+    "correct_index": 0,
+    "explanation": "Suspected Addison's disease is assessed with a Short Synacthen (ACTH) stimulation test, measuring cortisol at baseline and after stimulation; failure to rise above approximately 500–550 nmol/L supports adrenal insufficiency. Dexamethasone suppression, urinary free cortisol and late-night salivary cortisol are tests for cortisol excess, while fractionated metanephrines assess for phaeochromocytoma.",
+    "nigeria_guideline_note": "The exam rule is to use stimulation testing for suspected hormone deficiency and suppression testing for suspected hormone excess.",
+    "source_citation": "Chemical Pathology II: Endocrine Function Tests, Lipids, Tumour Markers & Body Fluid Biochemistry",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-ebe599c9d3"
+  },
+  {
+    "id": "ai-mcq-mbbs-02716c4362",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Morbid Anatomy",
+    "subtopic": "Entrance and exit gunshot wounds",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A medicolegal autopsy is performed on a man with a gunshot wound to the trunk. One wound is circular, smaller, and has inwardly turned edges with an abrasion collar; the other is larger, irregular, and has outwardly turned edges without an abrasion collar. Which interpretation is correct?",
+    "options": [
+      "The smaller wound is the entrance and the larger wound is the exit",
+      "The smaller wound is the exit and the larger wound is the entrance",
+      "Both wounds are entrances because both are visible on the skin",
+      "Both wounds are exits because neither wound has soot described",
+      "The smaller wound is an exit and the larger wound is an entrance because exit wounds are usually smaller"
+    ],
+    "correct_index": 0,
+    "explanation": "An entrance wound is typically smaller and circular, with inverted edges and an abrasion collar; an exit wound is typically larger and irregular, with everted edges and no abrasion collar. The alternative interpretations reverse or disregard these characteristic features. Soot is associated with close-range entrance wounds but is not required to identify the entrance wound here.",
+    "nigeria_guideline_note": "The key forensic distinction is a smaller inverted entrance wound with an abrasion collar versus a larger irregular everted exit wound without one.",
+    "source_citation": "Morbid Anatomy II: Systemic Organ Pathology & Nigerian Forensic Pathology (Autopsy & Thanatology)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-02716c4362"
+  },
+  {
+    "id": "ai-mcq-mdcn-58c7810eca",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Child Dental Health",
+    "subtopic": "Cleft lip repair timing and community water fluoridation",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A paediatric dental team reviews a 10-week-old infant with cleft lip who weighs 4.6 kg and has haemoglobin of 10.2 g/dL. The team is also advising a local community water-fluoridation programme. Which paired recommendation is correct?",
+    "options": [
+      "The infant meets the Rule of 10s criteria for cleft lip repair; the optimal community water fluoride concentration is 0.7–1.0 ppm",
+      "The infant does not meet the Rule of 10s until 18 months; the optimal community water fluoride concentration is 1.5–2.0 ppm",
+      "The infant meets the Rule of 10s criteria only if haemoglobin is below 10 g/dL; the optimal concentration is 0.1–0.3 ppm",
+      "Cleft lip repair should be delayed until speech develops; the optimal concentration is above 2 ppm",
+      "The infant meets the Rule of 10s criteria only at 10 years of age; community water should contain no fluoride"
+    ],
+    "correct_index": 0,
+    "explanation": "The Rule of 10s for cleft lip repair is age 10 weeks, weight 10 lb (about 4.5 kg), and haemoglobin at least 10 g/dL; this infant meets all three criteria. The optimal community water fluoride concentration is 0.7–1.0 ppm. Concentrations above 1.5–2 ppm risk dental fluorosis, and the 9–18-month timing before speech development applies to cleft palate repair, not cleft lip repair.",
+    "nigeria_guideline_note": "For cleft lip, apply the Rule of 10s; for community water fluoridation, the optimal range is 0.7–1.0 ppm.",
+    "source_citation": "Child Dental Health (MDCN Dental): Paedodontics, Dental Trauma, Orthodontics & Preventive Dentistry",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-58c7810eca"
+  },
+  {
+    "id": "ai-mcq-mbbs-0c74b04e41",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Haematology",
+    "subtopic": "Haemophilia A and isolated prolonged aPTT",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 10-year-old boy is brought to a Nigerian hospital with recurrent knee swelling after minor trauma and a history of deep-tissue bleeding. His platelet count and bleeding time are normal, PT is normal, and aPTT is prolonged; the aPTT corrects in a 50:50 mixing study. Which deficiency is the most likely cause?",
+    "options": [
+      "Factor VIII deficiency",
+      "Factor IX deficiency",
+      "Von Willebrand factor deficiency",
+      "Vitamin K deficiency",
+      "Platelet-function disorder"
+    ],
+    "correct_index": 0,
+    "explanation": "Deep-tissue bleeding with a normal PT and bleeding time but isolated prolonged aPTT that corrects on mixing is consistent with a coagulation-factor deficiency. Factor VIII deficiency is haemophilia A. Factor IX deficiency produces the similar pattern of haemophilia B, but the question asks for the specific deficiency; von Willebrand disease commonly causes mucocutaneous bleeding and may prolong bleeding time.",
+    "nigeria_guideline_note": "In a boy with haemarthrosis or deep-tissue bleeding, an isolated prolonged aPTT that corrects on mixing supports haemophilia A or B, not a platelet disorder.",
+    "source_citation": "Haematology II: Coagulation (DIC/Haemophilia/TTP), Leukaemias & Blood Transfusion Medicine",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-0c74b04e41"
+  },
+  {
+    "id": "ai-mcq-mdcn-478b887cca",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Basic Medical Sciences",
+    "subtopic": "Posterior communicating artery aneurysm and oculomotor nerve compression",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 52-year-old woman presents to a Nigerian emergency department with a sudden, severe headache and a painful, drooping left eyelid. Her left pupil is dilated and poorly reactive, and the eye rests down and out. Which vascular lesion most likely accounts for this examination finding?",
+    "options": [
+      "Aneurysm of the posterior communicating artery compressing the oculomotor nerve",
+      "Aneurysm of the anterior communicating artery compressing the optic nerve",
+      "Occlusion of the middle cerebral artery affecting the facial motor cortex",
+      "Aneurysm of the basilar artery compressing the abducens nerve",
+      "Occlusion of the posterior cerebral artery affecting the visual cortex"
+    ],
+    "correct_index": 0,
+    "explanation": "A posterior communicating artery aneurysm can compress CN III, producing a painful third-nerve palsy with a dilated, poorly reactive pupil. The other listed vascular lesions do not match this characteristic combination of painful ophthalmoplegia and a blown pupil; an anterior communicating artery aneurysm is a common berry aneurysm site but is not the classic cause of this finding.",
+    "nigeria_guideline_note": "A painful third-nerve palsy with a blown pupil should prompt recognition of a posterior communicating artery aneurysm.",
+    "source_citation": "MDCN Applied Basic Medical Sciences: High-Yield Clinical Anatomy, Physiology, Pathology & Pharmacology",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-478b887cca"
+  },
+  {
+    "id": "ai-mcq-mdcn-f33b51e773",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Basic Medical Sciences",
+    "subtopic": "Right shift of the oxyhaemoglobin dissociation curve",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 27-year-old footballer completes a strenuous match in hot weather. During exercise, his tissues have increased carbon dioxide production, increased temperature, and increased hydrogen ion concentration. What is the expected effect of these changes on the oxyhaemoglobin dissociation curve?",
+    "options": [
+      "A right shift with increased oxygen unloading to tissues",
+      "A right shift with increased haemoglobin affinity for oxygen",
+      "A left shift with increased oxygen unloading to tissues",
+      "A left shift with reduced haemoglobin affinity for oxygen",
+      "No shift because only oxygen concentration changes the curve"
+    ],
+    "correct_index": 0,
+    "explanation": "Increased CO2, H+, and temperature shift the oxyhaemoglobin dissociation curve to the right, reducing haemoglobin’s oxygen affinity and promoting oxygen unloading to tissues. A left shift indicates increased affinity and would not explain enhanced tissue unloading in these conditions.",
+    "nigeria_guideline_note": "Increased CO2, H+, temperature, or 2,3-BPG shifts the oxyhaemoglobin curve right and favours oxygen unloading.",
+    "source_citation": "MDCN Applied Basic Medical Sciences: High-Yield Clinical Anatomy, Physiology, Pathology & Pharmacology",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-f33b51e773"
+  },
+  {
+    "id": "ai-mcq-mbbs-4bf251bc36",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Morbid Anatomy",
+    "subtopic": "Caseating tuberculosis granuloma",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A lymph-node biopsy from a patient with suspected tuberculosis shows a granuloma with central caseation, epithelioid histiocytes, multinucleated giant cells, and a peripheral lymphocytic rim. Which feature most specifically identifies the multinucleated giant cells described in a typical tuberculosis granuloma?",
+    "options": [
+      "Nuclei arranged at the periphery in a horseshoe-shaped pattern",
+      "Nuclei clustered centrally around ingested foreign material",
+      "A single large nucleus with prominent nucleoli",
+      "Foamy cytoplasm containing abundant lipid droplets",
+      "Numerous small nuclei evenly distributed throughout the cytoplasm"
+    ],
+    "correct_index": 0,
+    "explanation": "Langhans multinucleated giant cells have nuclei arranged peripherally in a horseshoe-shaped pattern and may be seen in caseating tuberculosis granulomas. The central caseation, epithelioid cells, giant cells, and lymphocyte rim support the diagnosis. The other options do not describe the characteristic Langhans nuclear arrangement.",
+    "nigeria_guideline_note": "The classic TB granuloma combination is caseation, epithelioid cells, Langhans giant cells, and a rim of lymphocytes.",
+    "source_citation": "Morbid Anatomy I: General Pathology, Cell Adaptation, Granulomas, Haemodynamics & Neoplasia",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-4bf251bc36"
+  },
+  {
+    "id": "ai-mcq-mbbs-030ef4d751",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Chemical Pathology",
+    "subtopic": "Tumour-marker associations",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "At a multidisciplinary review, a team is discussing tumour markers for monitoring patients with hepatocellular carcinoma, epithelial ovarian carcinoma and prostate carcinoma. Which set of marker–tumour associations is correct?",
+    "options": [
+      "AFP—hepatocellular carcinoma; CA-125—epithelial ovarian carcinoma; PSA—prostate carcinoma",
+      "CA-125—hepatocellular carcinoma; PSA—epithelial ovarian carcinoma; AFP—prostate carcinoma",
+      "PSA—hepatocellular carcinoma; AFP—epithelial ovarian carcinoma; CA-125—prostate carcinoma",
+      "AFP—hepatocellular carcinoma; PSA—epithelial ovarian carcinoma; CA-125—prostate carcinoma",
+      "PSA—hepatocellular carcinoma; CA-125—epithelial ovarian carcinoma; AFP—prostate carcinoma"
+    ],
+    "correct_index": 0,
+    "explanation": "The correct associations are AFP with hepatocellular carcinoma, CA-125 with epithelial ovarian carcinoma and PSA with prostate carcinoma. The alternatives incorrectly interchange these marker–tumour associations. These markers are used mainly to monitor response or recurrence, not as screening tests.",
+    "nigeria_guideline_note": "Know the core marker associations—AFP, CA-125 and PSA—and remember that tumour markers are mainly for monitoring, not screening.",
+    "source_citation": "Chemical Pathology II: Endocrine Function Tests, Lipids, Tumour Markers & Body Fluid Biochemistry",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-030ef4d751"
+  },
+  {
+    "id": "ai-mcq-mbbs-a232365e4f",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Haematology",
+    "subtopic": "Confirmation of sickle cell disease",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 7-year-old child in a Nigerian clinic has recurrent painful episodes and a positive sickling screen. The clinician explains that a sickling or solubility test alone cannot reliably distinguish HbAS from HbSS. Which investigation should be used to confirm the haemoglobin pattern?",
+    "options": [
+      "Repeat the sickling test after hydration",
+      "Alkaline cellulose acetate haemoglobin electrophoresis at pH 8.4",
+      "Direct antiglobulin test",
+      "G6PD assay during the current visit",
+      "Peripheral blood film alone"
+    ],
+    "correct_index": 1,
+    "explanation": "Alkaline cellulose acetate haemoglobin electrophoresis at pH 8.4, or HPLC, confirms the haemoglobin pattern and distinguishes trait from disease. At pH 8.4, HbS migrates more slowly than HbA. A sickling screen alone does not distinguish HbAS from HbSS; a film, DAT, or G6PD assay does not establish the haemoglobin genotype.",
+    "nigeria_guideline_note": "Because HbAS is common in Nigeria, confirm a positive sickling screen with haemoglobin electrophoresis or HPLC rather than relying on the screen alone.",
+    "source_citation": "Haematology I: Anaemias, Nigerian Haemoglobinopathies (SCD/Thalassaemia) & Haemolysis",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-a232365e4f"
+  },
+  {
+    "id": "ai-mcq-mdcn-9cb845926f",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Child Dental Health",
+    "subtopic": "Immediate management of an avulsed permanent tooth",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "An 11-year-old arrives at a Nigerian hospital shortly after avulsing a permanent maxillary central incisor during sport. The tooth is available and has not dried out. Which immediate action is most appropriate?",
+    "options": [
+      "Hold the tooth by the crown, store it in cold milk if needed, and replant it immediately",
+      "Hold the tooth by the root, store it dry, and replant it after the socket has healed",
+      "Hold the tooth by the crown, store it in tap water, and defer replantation until the next day",
+      "Do not replant it because avulsed teeth in children are always primary teeth",
+      "Discard the tooth and plan an immediate space maintainer"
+    ],
+    "correct_index": 0,
+    "explanation": "An avulsed permanent tooth should be handled by the crown to avoid damaging periodontal ligament cells on the root, kept in a suitable medium such as cold milk if it cannot be replanted immediately, and replanted as soon as possible. Dry storage and tap water are inappropriate, and delaying replantation worsens prognosis. The prohibition on replantation applies to an avulsed primary tooth, which must not be replanted because of risk to the permanent successor.",
+    "nigeria_guideline_note": "Replant an avulsed permanent tooth promptly after crown-only handling; never replant an avulsed primary tooth.",
+    "source_citation": "Child Dental Health (MDCN Dental): Paedodontics, Dental Trauma, Orthodontics & Preventive Dentistry",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-9cb845926f"
+  },
+  {
+    "id": "ai-mcq-mbbs-3ea915ccf7",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Chemical Pathology",
+    "subtopic": "Obstructive versus hepatocellular liver-test patterns",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 52-year-old woman presents to a Nigerian teaching hospital with progressive jaundice, dark urine and pale stools. Her conjugated bilirubin and ALP are markedly raised, GGT is also raised, and urinary urobilinogen is absent. Which interpretation best fits this pattern?",
+    "options": [
+      "Cholestatic or obstructive jaundice with a hepatic source of the raised ALP",
+      "Hepatocellular injury with ALT and AST as the predominant abnormalities",
+      "Pre-hepatic haemolysis causing unconjugated hyperbilirubinaemia",
+      "Bone disease causing an isolated rise in ALP",
+      "Gilbert syndrome causing conjugated hyperbilirubinaemia"
+    ],
+    "correct_index": 0,
+    "explanation": "Marked ALP elevation with raised GGT supports a hepatic cholestatic pattern; conjugated hyperbilirubinaemia, dark urine, pale stools and absent urinary urobilinogen further support obstruction. Hepatocellular injury is characterised by predominant marked ALT/AST rises, while haemolysis and Gilbert syndrome cause unconjugated hyperbilirubinaemia; raised GGT argues against bone as the source of ALP.",
+    "nigeria_guideline_note": "For Nigerian 3rd MB examinations, a markedly raised ALP with raised GGT and conjugated jaundice is the key biochemical pattern of cholestasis or obstruction.",
+    "source_citation": "Chemical Pathology I: LFT Patterns, Renal Diagnostics, Acid-Base (Anion/Osmolar Gap) & Bone Profile",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-3ea915ccf7"
+  },
+  {
+    "id": "ai-mcq-mdcn-96ab45f11f",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Child Dental Health",
+    "subtopic": "Early Childhood Caries distribution",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 3-year-old who frequently falls asleep with a bottle has carious lesions affecting the maxillary incisors and first molars. The mandibular incisors are relatively sound. Which explanation best accounts for this distribution?",
+    "options": [
+      "The mandibular incisors are protected by the tongue and submandibular saliva",
+      "Mandibular incisors erupt after the maxillary first molars and have had less exposure",
+      "Early childhood caries affects only teeth with deep pits and fissures",
+      "Mandibular incisors are protected because they have no enamel",
+      "The pattern is diagnostic of a developmental enamel defect rather than caries"
+    ],
+    "correct_index": 0,
+    "explanation": "Early Childhood Caries classically affects the maxillary anterior incisors and first molars while sparing the mandibular incisors, which are protected by the tongue and submandibular saliva. The mandibular incisors erupt early, so delayed eruption does not explain their relative sparing. ECC is not limited to pit-and-fissure surfaces, and the described pattern does not establish an enamel defect.",
+    "nigeria_guideline_note": "In the classic nursing-bottle caries pattern, remember that mandibular incisors are relatively spared by tongue and salivary protection.",
+    "source_citation": "Child Dental Health (MDCN Dental): Paedodontics, Dental Trauma, Orthodontics & Preventive Dentistry",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-96ab45f11f"
+  },
+  {
+    "id": "ai-mcq-mbbs-71ee65fafc",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Haematology",
+    "subtopic": "TTP: urgent management and platelet transfusion",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 36-year-old woman presents with fever, confusion, oliguria, and bruising. Her blood film shows schistocytes, and investigations demonstrate haemolytic anaemia and severe thrombocytopenia. TTP is suspected. What is the most appropriate immediate management?",
+    "options": [
+      "Transfuse platelets urgently and observe the response",
+      "Start urgent plasma exchange (plasmapheresis)",
+      "Give cryoprecipitate as sole treatment",
+      "Treat with oral iron and arrange outpatient review",
+      "Wait for spontaneous recovery before initiating treatment"
+    ],
+    "correct_index": 1,
+    "explanation": "The combination of fever, microangiopathic haemolytic anaemia, thrombocytopenia, renal impairment, and neurological signs is the TTP pentad. Urgent plasma exchange is the immediate treatment. Platelet transfusion is contraindicated in TTP because it may worsen the thrombotic process; cryoprecipitate alone does not treat the underlying disorder.",
+    "nigeria_guideline_note": "For suspected TTP, initiate urgent plasmapheresis and avoid platelet transfusion.",
+    "source_citation": "Haematology II: Coagulation (DIC/Haemophilia/TTP), Leukaemias & Blood Transfusion Medicine",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-71ee65fafc"
+  },
+  {
+    "id": "ai-mcq-mbbs-65228c809f",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Morbid Anatomy",
+    "subtopic": "Myocardial infarction and cardiac rupture",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A man is admitted with an acute myocardial infarction and initially stabilises. On the fifth day after the infarction, he suddenly collapses and is found to have a haemopericardium at post-mortem examination. Which timing statement best fits the classic risk period for myocardial rupture?",
+    "options": [
+      "The highest risk is during the first 6 hours after infarction",
+      "The highest risk is during days 1–2 after infarction",
+      "The highest risk is during days 4–7 after infarction",
+      "The highest risk is during days 10–14 after infarction",
+      "The highest risk is after 4 weeks of infarction"
+    ],
+    "correct_index": 2,
+    "explanation": "The fifth day falls within the days 4–7 period identified as the highest risk for rupture after myocardial infarction; free-wall rupture can produce haemopericardium. The other options place the peak risk outside the stated interval.",
+    "nigeria_guideline_note": "In MI pathology questions, keep the classic free-wall rupture risk window of days 4–7 in mind.",
+    "source_citation": "Morbid Anatomy II: Systemic Organ Pathology & Nigerian Forensic Pathology (Autopsy & Thanatology)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-65228c809f"
+  },
+  {
+    "id": "ai-mcq-mbbs-95a9401045",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Haematology",
+    "subtopic": "Acute haemolytic transfusion reaction with DIC-pattern results",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "During a red-cell transfusion on a Nigerian ward, a patient develops fever, flank pain, and dark urine. The transfusion is suspected to be ABO-incompatible. Tests show thrombocytopenia, prolonged PT and aPTT, low fibrinogen, and markedly raised D-dimer. What is the best immediate action?",
+    "options": [
+      "Continue the transfusion slowly while arranging repeat compatibility testing",
+      "Stop the transfusion, give 0.9% sodium chloride, and return the bag and blood/urine samples to the blood bank",
+      "Give platelets first and restart the same unit when the fever settles",
+      "Give frusemide and continue the transfusion",
+      "Treat the abnormal coagulation results with cryoprecipitate only and leave the transfusion running"
+    ],
+    "correct_index": 1,
+    "explanation": "The acute fever, flank pain, and dark urine during transfusion suggest an acute haemolytic transfusion reaction; the thrombocytopenia, prolonged PT/aPTT, low fibrinogen, and raised D-dimer show a DIC-pattern consumptive coagulopathy. The immediate response to suspected acute haemolytic transfusion reaction is to stop the transfusion, give 0.9% sodium chloride, and return the bag and blood/urine samples to the blood bank. DIC management also requires treatment of the underlying cause and appropriate blood-component support; cryoprecipitate is indicated for fibrinogen below 1.5 g/L, but it is not a reason to continue the suspected incompatible transfusion.",
+    "nigeria_guideline_note": "For suspected acute haemolytic transfusion reaction, stop the unit immediately and follow the blood-bank investigation process; assess and manage any accompanying DIC.",
+    "source_citation": "Haematology II: Coagulation (DIC/Haemophilia/TTP), Leukaemias & Blood Transfusion Medicine",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-95a9401045"
+  },
+  {
+    "id": "ai-mcq-mdcn-8e41d5330b",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Basic Medical Sciences",
+    "subtopic": "Radial nerve injury at the spiral groove",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 34-year-old man sustains a mid-shaft humeral fracture after falling from a motorcycle. On examination, he cannot extend his wrist or fingers, but elbow extension is preserved. Sensation is reduced over the dorsum of the hand. Which nerve injury best explains these findings?",
+    "options": [
+      "Radial nerve injury in the spiral groove",
+      "Axillary nerve injury at the surgical neck of the humerus",
+      "Ulnar nerve injury at the medial epicondyle",
+      "Median nerve injury in the carpal tunnel",
+      "Radial nerve injury in the axilla"
+    ],
+    "correct_index": 0,
+    "explanation": "A spiral-groove radial nerve lesion classically causes wrist drop, with triceps function spared because its major motor supply branches proximal to the groove. An axillary lesion impairs deltoid function, while ulnar and median nerve lesions produce different hand deficits. A more proximal radial lesion in the axilla would be expected to affect triceps function.",
+    "nigeria_guideline_note": "For MDCN applied anatomy, pair a spiral-groove injury with radial-nerve wrist drop and spared triceps.",
+    "source_citation": "MDCN Applied Basic Medical Sciences: High-Yield Clinical Anatomy, Physiology, Pathology & Pharmacology",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-8e41d5330b"
+  },
+  {
+    "id": "ai-mcq-mdcn-d9591b2923",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Child Dental Health",
+    "subtopic": "Permanent tooth eruption chronology",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A healthy 6-year-old presents for a routine dental review. The primary teeth are still present, and the parent is concerned about a newly erupted tooth appearing behind the lower second primary molar without any tooth having fallen out. Which tooth is most likely to have erupted?",
+    "options": [
+      "Mandibular first permanent molar",
+      "Mandibular permanent central incisor",
+      "Maxillary permanent canine",
+      "Mandibular primary central incisor",
+      "Maxillary third molar"
+    ],
+    "correct_index": 0,
+    "explanation": "The first permanent molar, commonly called the 6-year molar, erupts at about 6 years distal to the second primary molar and does not replace a primary tooth. The mandibular permanent central incisor also commonly erupts at this age, but it replaces a primary incisor rather than appearing behind the primary molars. Primary mandibular central incisors erupt much earlier, maxillary canines erupt around 11–12 years, and third molars around 17–21 years.",
+    "nigeria_guideline_note": "A newly erupted first permanent molar at about 6 years does not require a primary tooth to fall out first.",
+    "source_citation": "Child Dental Health (MDCN Dental): Paedodontics, Dental Trauma, Orthodontics & Preventive Dentistry",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-d9591b2923"
+  },
+  {
+    "id": "ai-mcq-mdcn-c0b1bc1339",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Restorative Dentistry",
+    "subtopic": "Chronic periodontitis and attachment loss",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A patient has periodontal pockets measuring 5 mm, clinical attachment loss, radiographic alveolar bone loss, and tooth mobility. Which diagnosis best accounts for these findings?",
+    "options": [
+      "Chronic gingivitis",
+      "Chronic periodontitis",
+      "Reversible pulpitis",
+      "Acute necrotizing ulcerative gingivitis",
+      "Atraumatic restorative treatment failure"
+    ],
+    "correct_index": 1,
+    "explanation": "Clinical attachment loss, pockets of at least 4 mm, radiographic bone loss, and mobility support chronic periodontitis. Chronic gingivitis may cause bleeding on probing but, by definition in the source, has no attachment or alveolar bone loss. The remaining options do not explain the periodontal destruction described.",
+    "nigeria_guideline_note": "Attachment loss with periodontal pocketing and radiographic bone loss distinguishes periodontitis from gingivitis.",
+    "source_citation": "Restorative Dentistry (MDCN Dental): Caries, Endodontics, Dental Materials, Periodontology & Prosthodontics",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-c0b1bc1339"
+  },
+  {
+    "id": "ai-mcq-mdcn-fc6d44af4b",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Child Dental Health",
+    "subtopic": "Angle's classification of malocclusion",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 12-year-old is referred for prominent upper incisors. Examination shows a distal molar relationship, proclined maxillary incisors, and increased overjet. Which Angle classification best describes this presentation?",
+    "options": [
+      "Class I",
+      "Class II Division 1",
+      "Class II Division 2",
+      "Class III",
+      "Class II without a division"
+    ],
+    "correct_index": 1,
+    "explanation": "Class II Division 1 is a distocclusion with proclined upper incisors and increased overjet. Class I has a normal molar relationship, while Class II Division 2 is characterized by retroclined upper central incisors and a deep overbite. Class III is a mesiocclusion and commonly presents with reverse overjet or an underbite.",
+    "nigeria_guideline_note": "Distocclusion with proclined upper incisors and increased overjet identifies Angle Class II Division 1.",
+    "source_citation": "Child Dental Health (MDCN Dental): Paedodontics, Dental Trauma, Orthodontics & Preventive Dentistry",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-fc6d44af4b"
+  },
+  {
+    "id": "ai-mcq-mbbs-afa53c3494",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Morbid Anatomy",
+    "subtopic": "Barrett's oesophagus",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 52-year-old man with longstanding gastro-oesophageal reflux undergoes endoscopy for persistent symptoms. Biopsy from the distal oesophagus shows intestinal-type columnar epithelium with goblet cells replacing the normal lining. Which pathological process best describes this finding?",
+    "options": [
+      "Squamous metaplasia of columnar epithelium",
+      "Columnar intestinal metaplasia of squamous epithelium",
+      "Dysplasia without metaplastic change",
+      "Hypertrophy of the oesophageal squamous epithelium",
+      "Atrophy of the oesophageal mucosa"
+    ],
+    "correct_index": 1,
+    "explanation": "Barrett's oesophagus is metaplasia in which normal oesophageal squamous epithelium is replaced by intestinal-type columnar epithelium containing goblet cells. It predisposes to oesophageal adenocarcinoma. Squamous metaplasia is the reverse direction; dysplasia is disordered growth rather than this defined replacement; hypertrophy is increased cell size; and atrophy is reduced cell size or number.",
+    "nigeria_guideline_note": "For Nigerian 3rd MB Morbid Anatomy, remember Barrett's as squamous-to-intestinal columnar metaplasia with goblet cells and increased risk of oesophageal adenocarcinoma.",
+    "source_citation": "Morbid Anatomy I: General Pathology, Cell Adaptation, Granulomas, Haemodynamics & Neoplasia",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-afa53c3494"
+  },
+  {
+    "id": "ai-mcq-mdcn-961c152fb0",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Basic Medical Sciences",
+    "subtopic": "Diaphragmatic openings",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "During a review of a computed tomography scan, a medical officer is asked to identify the vertebral levels of the diaphragm’s major openings and their contents. Which sequence is correct for the inferior vena cava, oesophagus with vagal trunks, and aorta with thoracic duct, respectively?",
+    "options": [
+      "T8, T10, T12",
+      "T10, T8, T12",
+      "T8, T12, T10",
+      "T12, T10, T8",
+      "T10, T12, T8"
+    ],
+    "correct_index": 0,
+    "explanation": "The inferior vena cava passes through the diaphragm at T8, the oesophagus and vagal trunks at T10, and the aorta with the thoracic duct at T12. The alternative sequences interchange these standard associations.",
+    "nigeria_guideline_note": "Remember the diaphragm levels as IVC at T8, oesophagus at T10, and aorta at T12.",
+    "source_citation": "MDCN Applied Basic Medical Sciences: High-Yield Clinical Anatomy, Physiology, Pathology & Pharmacology",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-961c152fb0"
+  },
+  {
+    "id": "ai-mcq-mdcn-7494918660",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Basic Medical Sciences",
+    "subtopic": "Rifampicin interaction with dolutegravir",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A patient with HIV receiving a dolutegravir-containing antiretroviral regimen is diagnosed with tuberculosis and started on a rifampicin-containing regimen. The team reviews the interaction before discharge. According to the provided Nigerian exam reference, what adjustment should be made to dolutegravir?",
+    "options": [
+      "Increase dolutegravir to 50 mg twice daily",
+      "Reduce dolutegravir to 50 mg once daily",
+      "Continue dolutegravir unchanged at 50 mg once daily",
+      "Stop dolutegravir for the duration of rifampicin treatment",
+      "Replace dolutegravir with rifampicin at 50 mg twice daily"
+    ],
+    "correct_index": 0,
+    "explanation": "Rifampicin induces CYP450 and UGT enzymes, increasing dolutegravir metabolism; the provided reference specifies doubling dolutegravir to 50 mg twice daily. Reducing or leaving the dose unchanged does not address enzyme induction, and the reference does not recommend stopping dolutegravir or replacing it with rifampicin.",
+    "nigeria_guideline_note": "The provided MDCN reference links rifampicin enzyme induction to doubling dolutegravir to 50 mg twice daily.",
+    "source_citation": "MDCN Applied Basic Medical Sciences: High-Yield Clinical Anatomy, Physiology, Pathology & Pharmacology",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-7494918660"
   }
 ]

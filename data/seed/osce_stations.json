@@ -3897,5 +3897,257 @@
       }
     ],
     "model_summary": "Complete prescription (ID, date, generic name, dose/route/freq/duration, signature/MDCN #) -> Start TB 2RHZE/4RH + Pyridoxine 25–50 mg OD + Cotrimoxazole 960 mg OD FIRST -> Start ART (TDF+3TC+DTG) within 2 weeks -> DOUBLE Dolutegravir to 50 mg BD throughout Rifampicin therapy (+ 2 wks post-Rifampicin) due to CYP/UGT induction."
+  },
+  {
+    "id": "osce-dental-ludwigs-angina-emergency",
+    "title": "Dental Emergency OSCE: Ludwig's Angina & Odontogenic Airway Obstruction",
+    "subject": "Oral Surgery & Pathology",
+    "station_type": "Emergency & Data",
+    "difficulty": "hard",
+    "ai_role": "MDCN Dental Examiner",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mdcn_dental",
+      "mdcn_medical",
+      "mbbs_final"
+    ],
+    "time_limit_sec": 300,
+    "candidate_instructions": "A 34-year-old man with a neglected lower second molar toothache for 5 days presents with bilateral brawny 'woody' submandibular swelling, an elevated tongue protruding from the mouth, drooling, trismus, fever 39.0 °C, and early inspiratory stridor. Manage this acute maxillofacial emergency before the MDCN Dental Examiner. (5 minutes)",
+    "vital_signs": {
+      "Temp": "39.0 °C",
+      "PR": "122 bpm",
+      "RR": "26 (Early Stridor)",
+      "SpO2": "92% RA"
+    },
+    "opening_prompt": "Doctor, this patient has bilateral woody submandibular swelling, an elevated tongue, drooling, and early stridor after a lower molar infection. State your diagnosis, the anatomical spaces involved, and your SINGLE MOST URGENT first priority!",
+    "ai_persona_prompt": "You are a Senior MDCN Oral & Maxillofacial Surgery Examiner. Probe cleanly on: (1) Diagnosis: Ludwig's Angina (rapidly spreading bilateral cellulitis of Submandibular, Sublingual, and Submental fascial spaces — usually from mandibular 2nd/3rd molar roots below the mylohyoid line!). (2) #1 Priority: SECURE THE AIRWAY IMMEDIATELY (call anaesthetist/ENT for awake fibreoptic nasal intubation or emergency tracheostomy — NEVER lay patient flat or sedate/paralyse blindly!). (3) High-dose empirical IV antibiotics covering aerobes + anaerobes (IV Co-amoxiclav or IV Ceftriaxone + IV Metronidazole) + IV Dexamethasone (reduces airway oedema) + IV hydration. (4) Surgical decompression/drainage (bilateral submandibular incisions) + extraction of the offending mandibular molar once airway is secured.",
+    "script_cues": [
+      {
+        "triggers": [
+          "ludwig",
+          "submandibular",
+          "sublingual",
+          "submental",
+          "airway",
+          "intubat",
+          "tracheostomy",
+          "awake"
+        ],
+        "response": "Spot on—Ludwig's Angina involving bilateral submandibular, sublingual, and submental spaces, and securing the airway FIRST (awake fibreoptic intubation or tracheostomy, sitting upright)! Now give me your exact IV antibiotics, adjuncts, and definitive surgical treatment."
+      },
+      {
+        "triggers": [
+          "ceftriaxone",
+          "co-amoxiclav",
+          "metronidazole",
+          "dexamethasone",
+          "decompression",
+          "drain",
+          "extract",
+          "molar"
+        ],
+        "response": "Outstanding—IV broad-spectrum aerobic + anaerobic antibiotics (Ceftriaxone/Co-amoxiclav + Metronidazole), IV Dexamethasone, bilateral decompression drainage, and extraction of the offending molar!"
+      }
+    ],
+    "rubric_checklist": [
+      {
+        "id": "ld1",
+        "domain": "Diagnosis & Spaces",
+        "criterion": "Diagnosed Ludwig's Angina involving bilateral submandibular, sublingual, and submental spaces (from lower 2nd/3rd molar)",
+        "points": 3,
+        "keywords": [
+          "ludwig",
+          "submandibular",
+          "sublingual",
+          "submental",
+          "molar"
+        ]
+      },
+      {
+        "id": "ld2",
+        "domain": "Airway First Priority",
+        "criterion": "Prioritized IMMEDIATE airway protection (upright posture, call anaesthetist/ENT for awake fibreoptic intubation or tracheostomy; NO blind supine sedation)",
+        "points": 4,
+        "keywords": [
+          "airway",
+          "fibreoptic",
+          "fiberoptic",
+          "tracheostomy",
+          "intubat",
+          "upright"
+        ]
+      },
+      {
+        "id": "ld3",
+        "domain": "Empirical IV Antibiotics & Adjuncts",
+        "criterion": "Started IV Ceftriaxone or Co-amoxiclav + IV Metronidazole, IV fluids, and IV Dexamethasone for airway oedema",
+        "points": 3,
+        "keywords": [
+          "ceftriaxone",
+          "co-amoxiclav",
+          "metronidazole",
+          "dexamethasone",
+          "iv"
+        ]
+      },
+      {
+        "id": "ld4",
+        "domain": "Surgical Decompression & Source Control",
+        "criterion": "Planned surgical decompression/incision & drainage plus extraction of the causative lower molar once airway is safe",
+        "points": 2,
+        "keywords": [
+          "drain",
+          "decompress",
+          "incision",
+          "extract"
+        ]
+      }
+    ],
+    "critical_safety_flags": [
+      {
+        "id": "sf_airway",
+        "description": "CRITICAL SAFETY RULE: Must secure the airway FIRST (awake fibreoptic intubation or tracheostomy) before surgical drainage or supine sedation",
+        "fail_if_missing": true,
+        "required_keywords": [
+          "airway",
+          "intubat",
+          "tracheostomy"
+        ]
+      }
+    ],
+    "model_summary": "Ludwig's Angina (bilateral submandibular, sublingual & submental cellulitis from lower 2nd/3rd molar) -> #1 Priority: Secure Airway FIRST (sit upright, awake fibreoptic nasal intubation or emergency tracheostomy) -> IV Ceftriaxone/Co-amoxiclav + IV Metronidazole + IV Dexamethasone + fluids -> Surgical decompression drainage & extract offending molar."
+  },
+  {
+    "id": "osce-dental-avulsed-tooth-child",
+    "title": "Child Dental Health Counseling: Avulsed Permanent Tooth Emergency",
+    "subject": "Child Dental Health",
+    "station_type": "Counseling & Ethics",
+    "difficulty": "foundation",
+    "ai_role": "Standardized Mother",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "time_limit_sec": 300,
+    "candidate_instructions": "Mrs. Kemi Adeyemi phones/rushes into the Dental Clinic 15 minutes after her 9-year-old son fell at school and completely knocked out his upper permanent front tooth (maxillary central incisor). She is holding the tooth wrapped in tissue paper. Counsel her urgently on handling, storage medium, immediate replantation, splinting, follow-up, and contrast with a primary (milk) tooth. (5 minutes)",
+    "vital_signs": {
+      "Child Age": "9 years (Permanent Incisor)",
+      "Extra-oral time": "15 minutes"
+    },
+    "opening_prompt": "Doctor, please help! My 9-year-old son just fell on the playground and knocked out his permanent front tooth completely! I wrapped it in dry tissue paper—should I scrub the dirt off the root?",
+    "ai_persona_prompt": "You are Mrs. Kemi Adeyemi, anxious mother of a 9-year-old boy. You are about to scrub the root and keep it dry in tissue. Respond with immense relief when the doctor urgently tells you: (1) NEVER touch or scrub the root—hold ONLY by the CROWN! (2) Remove from dry tissue immediately—gently rinse in cold milk or saline (not tap water scrub) and either replant straight back into the socket gently and bite on gauze, OR store immediately in COLD MILK (or HBSS/saliva) and come straight in (<30–60 min)! (3) Explain clinic care: flexible splint for 2 weeks, tetanus check, antibiotics/soft diet/chlorhexidine mouthwash, and endodontic follow-up. (4) Ask: 'What if it had been my 4-year-old daughter's baby tooth?' -> Expect doctor to say NEVER replant an avulsed primary (milk) tooth!",
+    "script_cues": [
+      {
+        "triggers": [
+          "crown",
+          "do not scrub",
+          "never scrub",
+          "milk",
+          "saline",
+          "hbss",
+          "replant"
+        ],
+        "response": "Thank goodness I asked! I will hold it ONLY by the crown, drop it straight into cold milk (or replant gently), and rush in now! What will you do at the clinic, and what if this happened to my 4-year-old's baby milk tooth?"
+      },
+      {
+        "triggers": [
+          "splint",
+          "2 week",
+          "tetanus",
+          "antibiotic",
+          "never replant",
+          "primary",
+          "milk tooth",
+          "baby tooth",
+          "permanent bud"
+        ],
+        "response": "That is crystal clear doctor—flexible splint for 2 weeks, tetanus check, soft diet, and NEVER replant an avulsed baby tooth because it can damage the growing permanent tooth underneath!"
+      }
+    ],
+    "rubric_checklist": [
+      {
+        "id": "dt1",
+        "domain": "Tooth Handling (PDL Preservation)",
+        "criterion": "Instructed to hold ONLY by the CROWN and NEVER scrub or scrape the root surface (preserves periodontal ligament cells)",
+        "points": 3,
+        "keywords": [
+          "crown",
+          "scrub",
+          "root",
+          "pdl",
+          "ligament"
+        ]
+      },
+      {
+        "id": "dt2",
+        "domain": "Storage Medium & Immediate Replantation",
+        "criterion": "Removed from dry tissue -> replant immediately (<30 min) OR store in Cold Milk / HBSS / Saliva (avoid dry/tap water)",
+        "points": 3,
+        "keywords": [
+          "milk",
+          "hbss",
+          "saliva",
+          "replant",
+          "30",
+          "dry"
+        ]
+      },
+      {
+        "id": "dt3",
+        "domain": "Clinic Treatment & Follow-up",
+        "criterion": "Explained flexible splint (~2 weeks), tetanus vaccination check, antibiotics, soft diet, Chlorhexidine rinse, and endodontic monitoring",
+        "points": 3,
+        "keywords": [
+          "splint",
+          "2 week",
+          "tetanus",
+          "antibiotic",
+          "soft diet",
+          "root canal",
+          "endodont"
+        ]
+      },
+      {
+        "id": "dt4",
+        "domain": "Primary vs Permanent Tooth Rule",
+        "criterion": "Stated clearly that an avulsed PRIMARY (baby/milk) tooth must NEVER be replanted (risk of injuring permanent tooth bud)",
+        "points": 3,
+        "keywords": [
+          "never replant",
+          "primary",
+          "baby",
+          "milk tooth",
+          "successor",
+          "bud"
+        ]
+      }
+    ],
+    "critical_safety_flags": [
+      {
+        "id": "sf_milk_crown",
+        "description": "Must instruct holding by CROWN only (never scrub root) and immediate replantation or storage in Cold Milk/HBSS",
+        "fail_if_missing": true,
+        "required_keywords": [
+          "crown",
+          "milk",
+          "replant"
+        ]
+      },
+      {
+        "id": "sf_no_primary_replant",
+        "description": "Must NOT advise replanting an avulsed primary (baby) tooth",
+        "fail_if_missing": false,
+        "forbidden_keywords": [
+          "replant the baby tooth",
+          "replant primary tooth"
+        ]
+      }
+    ],
+    "model_summary": "Hold permanent tooth by CROWN ONLY (never scrub root!) -> Gently rinse with saline/milk -> Replant immediately (<30 min) or transport in COLD MILK / HBSS (never dry tissue!) -> Clinic: Flexible splint x 2 wks, check tetanus, antibiotics, soft diet, chlorhexidine & endodontic follow-up -> NEVER replant an avulsed PRIMARY (baby) tooth!"
   }
 ]

@@ -1035,5 +1035,181 @@
     "source_authority": "fmoh_nstg",
     "nigeria_vs_international_note": "Cancrum Oris (Noma) in malnourished Northern Nigerian children (often post-measles) is a rapid gangrenous facial emergency—treat immediately with IV Broad-Spectrum Antibiotics (Benzylpenicillin/Ceftriaxone + Metronidazole), nutritional rehabilitation (SAM F-75), and wound debridement!",
     "content": "DENTAL LOCAL ANAESTHESIA DOSING: Lignocaine 2% plain max dose = 4.4 mg/kg (max 300 mg); Lignocaine 2% with 1:80,000 Adrenaline max dose = 7.0 mg/kg (max 500 mg). Inferior Alveolar Nerve Block anaesthetizes ipsilateral mandibular teeth, body of mandible, lower lip/chin (mental nerve), and anterior 2/3 tongue (lingual nerve). ODONTOGENIC INFECTIONS & LUDWIG'S ANGINA: Bilateral cellulitis of submandibular, sublingual, and submental spaces (usually from lower 2nd/3rd molar infection) -> 'woody' floor of mouth, elevated tongue, drooling, stridor -> AIRWAY EMERGENCY! Secure airway FIRST (awake fibreoptic intubation or tracheostomy), IV Co-amoxiclav/Ceftriaxone + Metronidazole, surgical decompression, and extract offending tooth! EXODONTIA COMPLICATIONS: Dry Socket (Alveolar Osteitis — Day 2–4 severe throbbing pain after lower molar extraction due to fibrinolysis of blood clot; smoking/OCP risk -> warm saline irrigation + zinc oxide eugenol/Alvogyl dressing + analgesia, NO routine antibiotics unless systemic infection!). Oro-Antral Communication (upper 1st molar roots in maxillary sinus -> positive nose-blowing test -> <2 mm heals spontaneously; >5 mm buccal advancement flap + nasal decongestants + antibiotics). ORAL PATHOLOGY IN NIGERIA: Ameloblastoma (locally aggressive benign odontogenic tumour of posterior mandible, 'soap-bubble' multilocular radiolucency -> wide surgical resection with 1–1.5 cm margin to prevent recurrence!). Cancrum Oris (Noma — Fusobacterium necrophorum/Prevotella in severely malnourished children post-measles -> rapidly destructive orofacial gangrene -> emergency IV antibiotics + SAM nutritional rehab + delayed reconstructive surgery). Oral Leukoplakia/Erythroplakia (erythroplakia has higher malignant transformation risk to Oral Squamous Cell Carcinoma!)."
+  },
+  {
+    "id": "ng-3rd-chempath-electrolytes-abg-lft-rft",
+    "title": "Chemical Pathology I: LFT Patterns, Renal Diagnostics, Acid-Base (Anion/Osmolar Gap) & Bone Profile",
+    "source_citation": "Marshall Clinical Chemistry / FMOH Nigeria Lab Diagnostics / 3rd MB Chemical Pathology",
+    "exam_tracks": [
+      "mbbs",
+      "primaries",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd",
+      "primary_wacp",
+      "primary_npmcn",
+      "mdcn_medical"
+    ],
+    "subject": "Chemical Pathology",
+    "subtopic": "LFTs, Renal Function, ABG/Anion Gap, Calcium/PTH & Cardiac Biomarkers",
+    "source_authority": "west_african_text",
+    "nigeria_vs_international_note": "3rd MB Chemical Pathology staples: Cholestatic/obstructive jaundice = marked ALP & GGT rise + conjugated hyperbilirubinaemia + dark urine/pale stools (absent urobilinogen); Hepatocellular = ALT/AST >10x ULN (AST:ALT >2 in alcoholic hepatitis)!",
+    "content": "LIVER FUNCTION TESTS (LFTs): - Pre-hepatic (Haemolysis, Gilbert's): Unconjugated hyperbilirubinaemia, elevated urine urobilinogen, NO bilirubinuria, normal AST/ALT/ALP. - Hepatocellular (Viral hepatitis, Paracetamol, Ischaemic): Markedly raised ALT & AST (ALT more liver-specific; AST:ALT >2 suggests alcoholic hepatitis), elevated INR & low Albumin reflect impaired synthetic function. - Cholestatic / Obstructive (Gallstones, Head of Pancreas Ca, PBC): Markedly raised ALP (>3x ULN) + raised GGT (confirms hepatic vs bone origin of ALP!), conjugated hyperbilirubinaemia, dark bilirubinuria, pale clay-coloured stools, ABSENT urinary urobilinogen. RENAL FUNCTION & ELECTROLYTES: Creatinine clearance / eGFR (CKD-EPI); Urea:Creatinine ratio >20:1 in pre-renal azotaemia & upper GI bleed. Pre-renal AKI: FENa <1%, Urine Na+ <20 mmol/L, high urine osmolality >500; Intrinsic ATN: FENa >2%, Urine Na+ >40, muddy brown casts. ACID-BASE & GAPS: High Anion Gap Metabolic Acidosis (AG = Na+ - [Cl- + HCO3-], normal 8–12 -> MUDPILES: Methanol, Uraemia, DKA, Paraldehyde, INH/Iron, Lactic acidosis, Ethylene glycol, Salicylates). Normal AG (Hyperchloraemic) Metabolic Acidosis (HARDUP: Diarrhoea, Renal Tubular Acidosis Types 1/2/4, Acetazolamide). Winter's Formula: Expected PaCO2 = 1.5(HCO3-) + 8 ± 2. Osmolar Gap = Measured - Calculated Osmolality (2Na+ + Glucose + Urea); >10 suggests Methanol/Ethylene glycol! CALCIUM & BONE PROFILE: Corrected Ca2+ = Measured Ca + 0.02 × (40 - Albumin [g/L]). Primary Hyperparathyroidism: ↑Ca2+, ↓PO4, ↑PTH. Malignancy (PTHrP/lytic bone): ↑Ca2+, suppressed ↓PTH. Nutritional Rickets/Osteomalacia: normal/↓Ca2+, ↓PO4, markedly ↑ALP, ↑secondary PTH. CARDIAC & PANCREATIC MARKERS: High-sensitivity Troponin I/T (rises 2–4h, peaks 24h, stays elevated 7–14 days — gold standard for MI); CK-MB returns to baseline in 48–72h (useful for detecting re-infarction!). Serum Lipase is more sensitive & specific than Amylase for Acute Pancreatitis."
+  },
+  {
+    "id": "ng-3rd-chempath-endocrine-lipids-tumour-markers",
+    "title": "Chemical Pathology II: Endocrine Function Tests, Lipids, Tumour Markers & Body Fluid Biochemistry",
+    "source_citation": "Marshall Clinical Chemistry / 3rd MB & WACP Chemical Pathology",
+    "exam_tracks": [
+      "mbbs",
+      "primaries",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd",
+      "primary_wacp",
+      "primary_npmcn",
+      "mdcn_medical"
+    ],
+    "subject": "Chemical Pathology",
+    "subtopic": "Thyroid/Adrenal Dynamic Tests, Dyslipidaemia, Tumour Markers & CSF/Ascites Chemistry",
+    "source_authority": "west_african_text",
+    "nigeria_vs_international_note": "Dynamic endocrine testing rule: To diagnose HORMONE DEFICIENCY (Addison's, GH deficiency) do a STIMULATION test (Short Synacthen); to diagnose HORMONE EXCESS (Cushing's, Acromegaly) do a SUPPRESSION test (Overnight Dexamethasone / OGTT)!",
+    "content": "ENDOCRINE BIOCHEMISTRY: - Thyroid: Primary Hyperthyroidism = ↓TSH, ↑Free T4/T3; Primary Hypothyroidism = ↑TSH, ↓Free T4; Subclinical Hypothyroidism = ↑TSH, normal Free T4; Secondary (pituitary) = ↓TSH & ↓Free T4. - Adrenal: Cushing's screening = Overnight 1 mg Dexamethasone Suppression Test (fails to suppress morning cortisol), 24h urinary free cortisol, late-night salivary cortisol. Addison's diagnosis = Short Synacthen (ACTH) Stimulation Test (baseline + 30/60 min cortisol fails to rise >500–550 nmol/L). Phaeochromocytoma = Plasma/24h urinary fractionated Metanephrines. - Diabetes: HbA1c reflects 8–12 weeks glycaemia (unreliable in Sickle Cell Disease HbSS, haemolysis, or recent transfusion due to shortened RBC lifespan -> use Fructosamine or Fasting/OGTT instead!). LIPIDS & PROTEINS: Friedewald formula: LDL = Total Chol - HDL - (TG / 2.2) in mmol/L (invalid if TG >4.5 mmol/L!). Serum Protein Electrophoresis (SPEP): sharp monoclonal M-spike in gamma region = Multiple Myeloma (confirm with immunofixation & urine Bence-Jones light chains). HIGH-YIELD TUMOUR MARKERS (used mainly for MONITORING recurrence/response, NOT screening!): AFP (HCC, yolk sac tumour); β-hCG (Choriocarcinoma, hydatidiform mole, testicular non-seminoma); PSA (Prostate Ca); CA-125 (Epithelial ovarian Ca); CEA (Colorectal Ca); CA 19-9 (Pancreatic Ca); Calcitonin (Medullary thyroid Ca). FLUID BIOCHEMISTRY: SAAG (Serum Ascites Albumin Gradient) >=1.1 g/dL = Portal Hypertension (cirrhosis, heart failure); <1.1 g/dL = TB peritonitis, peritoneal carcinomatosis, nephrotic. CSF: Bacterial meningitis = glucose <40% serum, protein >1 g/L, PMNs; TB meningitis = low glucose, very high protein, lymphocytes, cobweb coagulum; Viral = normal glucose, mild protein, lymphocytes."
+  },
+  {
+    "id": "ng-3rd-haem-anaemias-haemoglobinopathies",
+    "title": "Haematology I: Anaemias, Nigerian Haemoglobinopathies (SCD/Thalassaemia) & Haemolysis",
+    "source_citation": "Hoffbrand's Essential Haematology / 3rd MB Haematology & Blood Transfusion",
+    "exam_tracks": [
+      "mbbs",
+      "primaries",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd",
+      "primary_wacp",
+      "primary_npmcn",
+      "mdcn_medical"
+    ],
+    "subject": "Haematology",
+    "subtopic": "Microcytic/Macrocytic/Haemolytic Anaemias, Sickle Cell Lab Diagnosis & G6PD",
+    "source_authority": "west_african_text",
+    "nigeria_vs_international_note": "In Nigeria (~25% HbAS carrier rate), NEVER rely on a solubility/sickling test alone to distinguish HbAS trait from HbSS disease—ALWAYS perform Haemoglobin Electrophoresis (cellulose acetate pH 8.4) or HPLC!",
+    "content": "ANAEMIA CLASSIFICATION BY MCV & RETICULOCYTE COUNT: - Microcytic Hypochromic (MCV <80 fL): (1) Iron Deficiency Anaemia (IDA): ↓Ferritin (<15 µg/L — most specific!), ↓Serum iron, ↑TIBC, ↓Transferrin saturation (<16%), ↑RDW, pencil cells; (2) Anaemia of Chronic Disease (hepcidin-mediated): ↑Ferritin, ↓Iron, ↓TIBC; (3) β-Thalassaemia Trait: Mentzer Index (MCV/RBC <13), normal/↑Ferritin, target cells, ↑HbA2 (>3.5%); (4) Sideroblastic Anaemia (ringed sideroblasts, ↑iron/ferritin; INH/lead). - Macrocytic (MCV >100 fL): Megaloblastic (Vitamin B12 or Folate deficiency -> oval macrocytes, hypersegmented neutrophils >=6 lobes, pancytopenia, ↑LDH/unconjugated bilirubin from ineffective erythropoiesis; B12 deficiency causes ↑Methylmalonic Acid + subacute combined degeneration of dorsal columns & corticospinal tracts!) vs Non-Megaloblastic (Alcohol, Liver disease, Hypothyroidism, Reticulocytosis). HAEMOLYTIC ANAEMIAS (↑Reticulocytes, ↑Indirect Bilirubin, ↑LDH, ↓Haptoglobin): - Sickle Cell Disease (HbSS — β6 Glu->Val): Peripheral film shows irreversible sickle cells (drepanocytes), target cells, polychromasia, Howell-Jolly bodies (autosplenectomy). Confirmatory diagnosis: Alkaline Cellulose Acetate Hb Electrophoresis (at pH 8.4: HbS migrates slower than HbA; 'A F S C' from anode to cathode!) or HPLC. - G6PD Deficiency (X-linked recessive; very common in Nigeria!): Acute intravascular haemolysis 24–72h after oxidant triggers (Camphor/naphthalene, Mentholatum, Primaquine, Dapsone, Sulphonamides, Fava beans, infection) -> Bite cells & Heinz bodies (supravital stain). Assay G6PD 6–8 weeks AFTER acute crisis (reticulocytes have falsely normal G6PD!). - Autoimmune Haemolytic Anaemia (AIHA): Positive Direct Antiglobulin Test (DAT / Coombs test); Warm IgG (SLE, CLL, Methyldopa -> steroids) vs Cold IgM (Mycoplasma, EBV)."
+  },
+  {
+    "id": "ng-3rd-haem-coagulation-leukaemia-transfusion",
+    "title": "Haematology II: Coagulation (DIC/Haemophilia/TTP), Leukaemias & Blood Transfusion Medicine",
+    "source_citation": "Hoffbrand's Essential Haematology / Nigerian National Blood Transfusion Service (NBTS)",
+    "exam_tracks": [
+      "mbbs",
+      "primaries",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd",
+      "primary_wacp",
+      "primary_npmcn",
+      "mdcn_medical"
+    ],
+    "subject": "Haematology",
+    "subtopic": "Coagulation Disorders, DIC, TTP vs ITP, Leukaemias & Safe Blood Transfusion",
+    "source_authority": "west_african_text",
+    "nigeria_vs_international_note": "In Thrombotic Thrombocytopenic Purpura (TTP — ADAMTS13 deficiency, schistocytes, fever, AKI, neuro signs), Platelet transfusion is CONTRAINDICATED ('adds fuel to the fire')—start Urgent Plasma Exchange (Plasmapheresis) immediately!",
+    "content": "BLEEDING & COAGULATION DISORDERS: - Platelet / Mucocutaneous bleeding (petechiae, purpura, epistaxis, prolonged Bleeding Time): ITP (isolated thrombocytopenia, normal smear/marrow megakaryocytes -> Steroids/IVIG), vWD (autosomal dominant; ↑Bleeding Time + ↑aPTT -> Desmopressin DDAVP / vWF concentrate), TTP (Pentad: FAT RN — Fever, MAHA Anaemia with schistocytes, Thrombocytopenia, Renal failure, Neurologic signs -> Urgent Plasmapheresis, NO platelets!). - Coagulation Factor / Deep tissue & haemarthrosis bleeding: Haemophilia A (Factor VIII deficiency, X-linked recessive) & Haemophilia B (Factor IX) -> ISOLATED PROLONGED aPTT (corrects on 50:50 mixing study!), normal PT & Bleeding Time -> Factor VIII/IX concentrate or Cryoprecipitate (for VIII). - DIC (Sepsis, Abruptio placentae, Amniotic fluid embolism, APML, Snakebite): ↓Platelets, ↑PT, ↑aPTT, ↓Fibrinogen, markedly ↑D-dimer/FDPs, schistocytes -> Treat underlying cause + FFP, Cryoprecipitate (if fibrinogen <1.5 g/L), Platelets, RBCs! LEUKAEMIAS & LYMPHOMAS: ALL (children, lymphoblasts TdT+, mediastinal mass in T-ALL); AML (adults, myeloblasts, MPO+, Auer rods; M3 APML t(15;17) -> ATRA); CML (t(9;22) BCR-ABL, massive splenomegaly, basophilia, low LAP score -> Imatinib); CLL (elderly, smudge cells, CD5/CD19/CD23+); Hodgkin Lymphoma (bimodal, Reed-Sternberg 'owl-eye' CD15+/CD30+ cells, Pel-Ebstein fever, painless cervical nodes -> ABVD). BLOOD TRANSFUSION MEDICINE (NBTS Nigeria): Mandatory TTI screening on every unit: HIV 1&2, HBsAg, HCV, Syphilis (VDRL). Universal RBC donor = O Rh-negative; Universal Plasma donor = AB. Compatibility: Major crossmatch (donor RBCs + recipient serum). Store RBCs at 2–6°C (complete transfusion within 4 hours); Platelets at 20–24°C with continuous agitation. Acute Haemolytic Transfusion Reaction (ABO incompatibility — Type II) -> STOP immediately, 0.9% NaCl, return bag + blood/urine to blood bank. TRALI (non-cardiogenic pulmonary oedema <6h) vs TACO (volume overload -> Frusemide)."
+  },
+  {
+    "id": "ng-3rd-morbid-general-histopathology",
+    "title": "Morbid Anatomy I: General Pathology, Cell Adaptation, Granulomas, Haemodynamics & Neoplasia",
+    "source_citation": "Robbins & Cotran Pathologic Basis of Disease / 3rd MB Morbid Anatomy",
+    "exam_tracks": [
+      "mbbs",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
+    ],
+    "subject": "Morbid Anatomy",
+    "subtopic": "Cellular Adaptation, Inflammation, Granulomas, Thrombosis & Neoplasia",
+    "source_authority": "west_african_text",
+    "nigeria_vs_international_note": "3rd MB Morbid Anatomy favourite: Barrett's oesophagus = Columnar Metaplasia (squamous -> intestinal columnar with goblet cells) predisposing to Oesophageal Adenocarcinoma; TB granuloma = Caseating Epithelioid cells + Langhans multinucleated giant cells + rim of lymphocytes!",
+    "content": "CELLULAR ADAPTATION: Hypertrophy (↑cell size — LVH, pregnant uterus), Hyperplasia (↑cell number — BPH, endometrial), Atrophy (↓size/number — disuse/ischaemia), Metaplasia (reversible replacement of one mature cell type by another — Barrett's oesophagus, smoker's respiratory squamous metaplasia), Dysplasia (disordered growth/pleomorphism — premalignant, e.g., CIN I–III). INFLAMMATION & HEALING: Acute inflammation (Neutrophils first 24h; vascular dilatation via Histamine/NO/PGs -> endothelial contraction -> margination, rolling [Selectins], adhesion [Integrins], transmigration [PECAM-1], chemotaxis [C5a, LTB4, IL-8]). Chronic inflammation (Macrophages, Lymphocytes, Plasma cells). Granulomatous inflammation: Caseating (TB, Histoplasmosis) vs Non-Caseating (Sarcoidosis, Crohn's, Foreign body, Leprosy). Wound healing: Primary intention (clean sutured) vs Secondary intention (myofibroblast contraction, granulation tissue); Type III collagen initially replaced by stronger Type I collagen (Vit C, Zinc, Copper needed!). Keloid (extends BEYOND original wound margins; common in Africans!) vs Hypertrophic scar (stays within margins). HAEMODYNAMIC DISORDERS: Virchow's Triad for Thrombosis (Endothelial injury, Stasis/turbulence, Hypercoagulability); Lines of Zahn distinguish antemortem thrombus from postmortem clot! Red (haemorrhagic) infarcts = loose/dual-supply tissues (Lung, Intestine, Testis); White (anaemic) infarcts = solid end-arterial organs (Heart, Kidney, Spleen). NEOPLASIA: Benign (well-differentiated, encapsulated, slow, NO metastasis) vs Malignant (anaplasia, high N:C ratio, abnormal mitoses, invasion, METASTASIS — single definitive hallmark of malignancy!). Carcinomas spread primarily via LYMPHATICS; Sarcomas primarily HAEMATOGENOUSLY (exceptions: Renal Cell, HCC, Follicular Thyroid, Choriocarcinoma spread haematogenously!). Staging (TNM) is MORE prognostically important than Grading!"
+  },
+  {
+    "id": "ng-3rd-morbid-systemic-autopsy-forensic",
+    "title": "Morbid Anatomy II: Systemic Organ Pathology & Nigerian Forensic Pathology (Autopsy & Thanatology)",
+    "source_citation": "Robbins Pathologic Basis of Disease / Knight's Forensic Pathology / 3rd MB Morbid Anatomy",
+    "exam_tracks": [
+      "mbbs",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd",
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn"
+    ],
+    "subject": "Morbid Anatomy",
+    "subtopic": "Systemic Histopathology (RHD, TB, Renal, Tumours) & Forensic Pathology/Autopsy",
+    "source_authority": "west_african_text",
+    "nigeria_vs_international_note": "Nigerian 3rd MB Morbid Anatomy includes Forensic Pathology: Memorize Post-Mortem Changes (Algor cooling ~1°C/hr, Livor mortis/hypostasis starts 1–2h & fixes at 6–12h, Rigor mortis starts 2–4h jaw/neck -> full 12h -> fades 24–36h) and Entry vs Exit Gunshot Wounds!",
+    "content": "SYSTEMIC HISTOPATHOLOGY CLASSICS: - Heart: Rheumatic carditis = Aschoff bodies (fibrinoid necrosis + Anitschkow caterpillar macrophages) & MacCallum plaques in left atrium. MI Days 4–7 = highest rupture risk. - Lung: Primary TB = Ghon focus (subpleural mid/lower lobe) + hilar lymphadenopathy (= Ghon complex); Secondary TB = apical cavitation. Small Cell Lung Ca (central, smokers, neuroendocrine -> SIADH/Cushing's); Adenocarcinoma (peripheral, non-smokers). - Liver & GI: Mallory-Denk hyaline bodies (alcoholic hepatitis); Ground-glass hepatocytes (chronic HBV); Signet-ring cells (diffuse gastric cancer / Krukenberg ovarian metastasis); Reed-Sternberg cells (Hodgkin). - Kidney: Kimmelstiel-Wilson nodular glomerulosclerosis (Diabetic nephropathy); Subepithelial 'humps' (Post-Strep GN); Wire-loop lesions (Lupus nephritis); Crescents (Rapidly Progressive GN). FORENSIC PATHOLOGY (NIGERIAN CORONER'S ACT): - Mandatory Coroner's (Medicolegal) Autopsy: Sudden unexplained death, violent/accidental/homicidal/suicidal death, death in police custody/prison, perioperative death within 24h of anaesthesia/surgery, poisoning/industrial death. - Post-Mortem Changes (Estimating Time Since Death): Algor mortis (cooling ~1°C/hr depending on ambient temp); Livor mortis / Hypostasis (purplish pooling in dependent areas starting 1–2h, blanchable <6h, FIXED 8–12h; cherry-red = CO/Cyanide poisoning!); Rigor mortis (ATP depletion -> starts 2–4h in small muscles/eyelids/jaw, complete 12h, passes off 24–36h with putrefaction); Putrefaction (greenish discolouration of RIGHT ILIAC FOSSA first at 24–36h due to caecal bacteria!). - Gunshot Wounds: Entrance wound = smaller, circular, INVERTED edges, abrasion collar (+ soot/tattooing if close range); Exit wound = larger, irregular/stellate, EVERTED edges, NO abrasion collar or soot. Incised wound (sharp weapon, clean edges, no tissue bridging) vs Laceration (blunt trauma, ragged bruised edges WITH tissue bridging!)."
+  },
+  {
+    "id": "ng-mdcn-basic-medical-sciences-applied",
+    "title": "MDCN Applied Basic Medical Sciences: High-Yield Clinical Anatomy, Physiology, Pathology & Pharmacology",
+    "source_citation": "MDCN Assessment Exam Syllabus / Integrated Pre-Clinical Review",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_2nd",
+      "mbbs_3rd"
+    ],
+    "subject": "Basic Medical Sciences",
+    "subtopic": "Integrated Pre-Clinical Foundations Tested in MDCN CBT",
+    "source_authority": "curated_note",
+    "nigeria_vs_international_note": "MDCN CBT tests Basic Medical Sciences strictly through CLINICAL VIGNETTES—e.g., linking Spiral Groove Radial Nerve to wrist drop, Rifampicin CYP450 induction to Dolutegravir/OCP failure, Winter's Formula to DKA ABGs, and Starling Forces to oedema!",
+    "content": "APPLIED CLINICAL ANATOMY FOR MDCN: - Upper Limb: Surgical neck humerus -> Axillary nerve (deltoid/regimental badge); Spiral groove -> Radial nerve (wrist drop, triceps spared); Medial epicondyle -> Ulnar nerve (claw hand, Froment's sign); Carpal tunnel -> Median nerve (thenar wasting, lateral 3.5 digits). Erb's C5–C6 (Waiter's tip) vs Klumpke's C8–T1 (claw hand + Horner's). - Thorax & Abdomen: Triangle of Safety (5th ICS mid-axillary, superior rib border avoiding subcostal VAN bundle); Diaphragm T8 (IVC), T10 (Oesophagus+Vagi), T12 (Aorta+Thoracic duct); Indirect inguinal hernia = lateral to inferior epigastric vessels; Ureter passes UNDER uterine artery 2 cm lateral to cervix. - Neuroanatomy & Lower Limb: AComA = #1 berry aneurysm; PComA aneurysm = painful CN III with blown pupil; Common Peroneal nerve at fibular neck = foot drop; IM gluteal injection = upper outer quadrant to spare Sciatic nerve! APPLIED PHYSIOLOGY & BIOCHEMISTRY: Oxy-Hb curve shifts RIGHT with ↑CO2, ↑H+, ↑Temp, ↑2,3-BPG (unloads O2); Winter's Formula Expected PaCO2 = 1.5(HCO3-) + 8 ± 2; ADH acts on collecting duct V2 receptors (Aquaporin-2); PTH ↑Ca2+ & ↓PO4; Thiamine (B1) before Glucose prevents Wernicke's; Niacin (B3) deficiency = Pellagra 4Ds; Competitive inhibition ↑Km with unchanged Vmax. APPLIED PATHOLOGY & PHARMACOLOGY: Hypersensitivity Types I (IgE anaphylaxis), II (ABO transfusion), III (SLE/APSGN), IV (TB Mantoux); Caseous necrosis = TB; MI rupture risk highest Days 4–7; S. haematobium = Bladder SCC; Rifampicin induces CYP450/UGT -> double DTG to 50 mg BD; Emergency Antidotes: Paracetamol -> NAC, Organophosphate ('Sniper') -> Atropine + 2-PAM, Opioids -> Naloxone, MgSO4 -> 10% Calcium Gluconate."
+  },
+  {
+    "id": "ng-dental-restorative-endodontics-prosthodontics",
+    "title": "Restorative Dentistry (MDCN Dental): Caries, Endodontics, Dental Materials, Periodontology & Prosthodontics",
+    "source_citation": "MDCN Dental Assessment Curriculum / Sturdevant's Operative Dentistry / Cohen's Pathways of the Pulp",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Restorative Dentistry",
+    "subtopic": "Black's Caries Classification, Endodontics, Dental Materials, Periodontology & Kennedy Prosthodontics",
+    "source_authority": "west_african_text",
+    "nigeria_vs_international_note": "MDCN Dental CBT classics: Glass Ionomer Cement (GIC) chemically bonds to enamel/dentine AND releases fluoride (ideal for ART & cervical lesions); Reversible vs Irreversible Pulpitis dictates restoration vs Root Canal Therapy (RCT)!",
+    "content": "OPERATIVE DENTISTRY & CARIES (G.V. Black's Classification): - Class I: Pit & fissure cavities (occlusal surfaces of molars/premolars, palatal pits of maxillary incisors). - Class II: Proximal surfaces of POSTERIOR teeth (molars/premolars). - Class III: Proximal surfaces of ANTERIOR teeth NOT involving incisal angle. - Class IV: Proximal surfaces of anterior teeth INVOLVING the incisal angle. - Class V: Gingival third of facial/lingual surfaces (cervical caries/abfraction). - Class VI: Incisal edges of anterior teeth or cusp tips of posterior teeth. DENTAL MATERIALS: Composite resin (etch-and-rinse 37% phosphoric acid -> micromechanical bond; polymerization shrinkage); Glass Ionomer Cement (GIC — chemical adhesion via carboxyl-calcium chelation + sustained FLUORIDE release -> gold standard for Atraumatic Restorative Treatment [ART] & Class V!); Amalgam (high compressive strength, corrosion self-sealing; requires mechanical retention undercuts); Calcium Hydroxide / MTA (direct pulp capping & apexification -> induces reparative dentine bridge). ENDODONTICS: Reversible Pulpitis (sharp fleeting pain to cold/sweet resolving immediately on removal -> remove caries + sedative ZOE/restoration) vs Irreversible Pulpitis (spontaneous lingering throbbing pain >30s, worse lying down/at night, thermal pain -> Root Canal Therapy [RCT] or extraction). RCT essentials: Rubber dam isolation (mandatory safety!), working length 0.5–1 mm short of radiographic apex, Sodium Hypochlorite (NaOCl 2.5–5.25%) irrigation (dissolves necrotic tissue + antimicrobial; watch NaOCl extrusion accident!), EDTA removes smear layer, Calcium hydroxide intracanal medicament, Gutta-percha + sealer obturation. PERIODONTOLOGY & PROSTHODONTICS: Chronic Gingivitis (bleeding on probing, NO alveolar bone/attachment loss -> reversible with oral hygiene + scaling) vs Periodontitis (clinical attachment loss, pockets >=4 mm, radiographic bone loss, mobility -> scaling & root planing + surgery). Acute Necrotizing Ulcerative Gingivitis (ANUG — punched-out necrotic papillae, fetor oris, pain, Fusobacterium/Spirochaetes -> debridement + Oral Metronidazole 400 mg TDS x 5d + Chlorhexidine!). Kennedy Classification of Partially Edentulous Arches: Class I (bilateral free-end edentulous saddles posterior to remaining teeth), Class II (unilateral free-end posterior saddle), Class III (unilateral bounded saddle with teeth anterior & posterior), Class IV (single bilateral edentulous space crossing the midline anterior to remaining teeth — has NO modification spaces!)."
+  },
+  {
+    "id": "ng-dental-child-health-paedodontics-ortho",
+    "title": "Child Dental Health (MDCN Dental): Paedodontics, Dental Trauma, Orthodontics & Preventive Dentistry",
+    "source_citation": "MDCN Dental Assessment Curriculum / McDonald & Avery Paedodontics / Proffit Orthodontics",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Child Dental Health",
+    "subtopic": "Tooth Eruption, Pulpotomy, Avulsion Trauma, Angle's Orthodontics, Cleft Lip/Palate & Fluoride",
+    "source_authority": "west_african_text",
+    "nigeria_vs_international_note": "CRITICAL MDCN Dental Safety Rule: An avulsed PERMANENT tooth should be handled by the CROWN only, stored in cold milk/HBSS/saliva, and REPLANTED IMMEDIATELY (best <30 min); an avulsed PRIMARY (milk) tooth must NEVER be replanted (risk of damaging the underlying permanent successor bud)!",
+    "content": "TOOTH ERUPTION CHRONOLOGY: - Primary (Deciduous — 20 teeth): First to erupt = Mandibular Central Incisor (6–8 months); all 20 erupted by 24–30 months. - Permanent (32 teeth): First to erupt = First Permanent Molar ('6-year molar') & Mandibular Central Incisor at 6 years; Maxillary Canine erupts late (11–12y -> commonly impacted); Third molars (17–21y). PAEDIATRIC CARIES & PULP THERAPY: Early Childhood Caries (ECC / Nursing Bottle Caries) classically affects maxillary anterior incisors & first molars while SPARING mandibular incisors (protected by tongue & submandibular saliva!). Vital primary molar with carious pulp exposure (no furcation radiolucency/mobility) -> Pulpotomy (remove coronal pulp only; dress radicular stumps with Ferric Sulfate, MTA, or Formocresol + Stainless Steel Crown). Necrotic/abscessed primary molar -> Pulpectomy (resorbable ZOE/Vitapex paste — NEVER gutta-percha!) or Extraction + Space Maintainer (Band-and-Loop for single premature primary molar loss!). PAEDIATRIC DENTAL TRAUMA: - Avulsed PERMANENT tooth: Hold by CROWN (never touch root PDL cells!), gently rinse with saline/milk, replant immediately & apply flexible splint for 2 weeks + Tetanus check + Doxycycline/Amoxicillin + RCT (if closed apex, start within 7–10 days). Best storage media: HBSS > Cold Milk > Saliva/Saline (NEVER store dry or in tap water!). - Avulsed PRIMARY tooth: NEVER REPLANT (damages underlying permanent tooth germ -> Turner's hypoplasia!). ORTHODONTICS & CLEFT CARE: Angle's Classification (based on mesiobuccal cusp of maxillary 1st permanent molar relative to buccal groove of mandibular 1st permanent molar): Class I (normal molar relationship, crowding/spacing), Class II Div 1 (distocclusion, proclined upper incisors, ↑overjet — high incisor trauma risk!), Class II Div 2 (retroclined upper central incisors, deep overbite), Class III (mesiocclusion, reverse overjet/underbite). Cleft Lip & Palate Repair Timing: Cleft Lip = Rule of 10s (10 weeks old, 10 lbs / ~4.5 kg weight, Hb >=10 g/dL); Cleft Palate = 9–18 months (before speech development!). PREVENTIVE DENTISTRY: Optimal community water fluoride = 0.7–1.0 ppm (>1.5–2 ppm causes dental fluorosis/mottling); Pit & fissure sealants on newly erupted permanent molars; Tell-Show-Do behavioural management."
   }
 ]
