@@ -26,7 +26,12 @@ from app.services.qdrant_store import qdrant_store
 from app.services.storage import tigris_storage
 
 settings = get_settings()
-SEED_DIR = Path(__file__).resolve().parents[2].parent / "data" / "seed"
+_CANDIDATE_SEED_DIRS = [
+    Path(__file__).resolve().parents[2] / "data" / "seed",
+    Path(__file__).resolve().parents[2].parent / "data" / "seed",
+    Path("/app/data/seed"),
+]
+SEED_DIR = next((p for p in _CANDIDATE_SEED_DIRS if p.exists()), _CANDIDATE_SEED_DIRS[0])
 
 
 @asynccontextmanager
