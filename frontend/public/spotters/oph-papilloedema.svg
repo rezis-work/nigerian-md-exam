@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440">
+  <defs>
+    <radialGradient id="fov" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ea580c"/>
+      <stop offset="86%" stop-color="#ea580c"/>
+      <stop offset="100%" stop-color="#7c2d12"/>
+    </radialGradient>
+    <clipPath id="circleClip"><circle cx="320" cy="230" r="180"/></clipPath>
+  </defs>
+  <rect width="640" height="440" fill="#0f172a"/>
+  <text x="18" y="26" font-family="monospace" font-size="13" font-weight="bold" fill="#cbd5e1">DIRECT OPHTHALMOSCOPY (RIGHT FUNDUS)  |  SEVERE MORNING HEADACHE &amp; VOMITING</text>
+  <circle cx="320" cy="230" r="184" fill="#1e293b" stroke="#475569" stroke-width="4"/>
+  <circle cx="320" cy="230" r="180" fill="url(#fov)"/>
+  <g clip-path="url(#circleClip)">
+    
+  <!-- Retinal background warmth -->
+  <circle cx="320" cy="230" r="180" fill="#c2410c"/>
+  <!-- Macula (darker orange temporal) -->
+  <circle cx="425" cy="240" r="24" fill="#9a3412" opacity="0.85"/>
+  <circle cx="425" cy="240" r="6" fill="#7c2d12"/>
+  <!-- Markedly SWOLLEN, HYPERAEMIC OPTIC DISC with BLURRED elevated margins (halo) -->
+  <circle cx="245" cy="225" r="56" fill="#fb923c" opacity="0.72"/>
+  <circle cx="245" cy="225" r="40" fill="#fde047" opacity="0.82"/>
+  <circle cx="245" cy="225" r="26" fill="#fef08a" opacity="0.9"/>
+  <!-- Dilated, tortuous engorged retinal veins + arteries emerging & dipping over swollen disc rim -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 245 225 Q 270 150 365 110" stroke="#7f1d1d" stroke-width="7"/>
+    <path d="M 245 225 Q 280 295 385 345" stroke="#7f1d1d" stroke-width="7"/>
+    <path d="M 245 225 Q 190 165 145 135" stroke="#7f1d1d" stroke-width="6"/>
+    <path d="M 245 225 Q 185 280 140 325" stroke="#7f1d1d" stroke-width="6"/>
+    <!-- Arteries (narrower brighter red) -->
+    <path d="M 245 225 Q 290 168 380 140" stroke="#dc2626" stroke-width="3.2"/>
+    <path d="M 245 225 Q 300 285 405 322" stroke="#dc2626" stroke-width="3.2"/>
+  </g>
+  <!-- Peripapillary flame-shaped haemorrhages & cotton-wool exudates -->
+  <g fill="#991b1b">
+    <path d="M 218 178 L 228 164 L 235 182 Z"/><path d="M 274 268 L 292 276 L 278 286 Z"/>
+    <path d="M 205 256 L 192 272 L 214 270 Z"/><path d="M 272 178 L 288 168 L 285 186 Z"/>
+  </g>
+  <ellipse cx="294" cy="212" rx="9" ry="5" fill="#fef9c3" opacity="0.9"/>
+        
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440">
+  <defs>
+    <radialGradient id="fov" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fdf2f8"/>
+      <stop offset="86%" stop-color="#fdf2f8"/>
+      <stop offset="100%" stop-color="#fbcfe8"/>
+    </radialGradient>
+    <clipPath id="circleClip"><circle cx="320" cy="230" r="180"/></clipPath>
+  </defs>
+  <rect width="640" height="440" fill="#0f172a"/>
+  <text x="18" y="26" font-family="monospace" font-size="13" font-weight="bold" fill="#cbd5e1">LEISHMAN PERIPHERAL BLOOD SMEAR  |  ADOLESCENT WITH BONE PAIN &amp; JAUNDICE</text>
+  <circle cx="320" cy="230" r="184" fill="#1e293b" stroke="#475569" stroke-width="4"/>
+  <circle cx="320" cy="230" r="180" fill="url(#fov)"/>
+  <g clip-path="url(#circleClip)">
+    
+  <!-- Normal & hypochromic RBCs -->
+  <g fill="#f9a8d4" stroke="#db2777" stroke-width="1.8">
+    <circle cx="215" cy="155" r="25"/><circle cx="395" cy="145" r="25"/><circle cx="205" cy="295" r="25"/>
+    <circle cx="435" cy="285" r="25"/>
+  </g>
+  <!-- Target Cells (codocytes — bullseye) -->
+  <g>
+    <circle cx="310" cy="150" r="26" fill="#fbcfe8" stroke="#be185d" stroke-width="2"/>
+    <circle cx="310" cy="150" r="15" fill="#fdf2f8"/>
+    <circle cx="310" cy="150" r="8" fill="#db2777"/>
+
+    <circle cx="365" cy="325" r="26" fill="#fbcfe8" stroke="#be185d" stroke-width="2"/>
+    <circle cx="365" cy="325" r="15" fill="#fdf2f8"/>
+    <circle cx="365" cy="325" r="8" fill="#db2777"/>
+  </g>
+  <!-- RBC with Howell-Jolly Body (dark purple nuclear remnant = hyposplenism/autosplenectomy) -->
+  <circle cx="265" cy="335" r="25" fill="#f9a8d4" stroke="#db2777" stroke-width="1.8"/>
+  <circle cx="275" cy="328" r="5" fill="#4c1d95"/>
+  <!-- Classic Irreversible SICKLE CELLS (Drepanocytes — crescent/oat shapes) -->
+  <g fill="#be185d" stroke="#831843" stroke-width="1.8">
+    <path d="M 225 225 Q 275 185 325 225 Q 275 210 225 225 Z"/>
+    <path d="M 340 205 Q 395 235 425 185 Q 388 215 340 205 Z"/>
+    <path d="M 275 268 Q 332 295 382 252 Q 330 272 275 268 Z"/>
+    <path d="M 190 245 Q 230 265 262 232 Q 225 248 190 245 Z"/>
+  </g>
+        
+  </g>
+</svg>

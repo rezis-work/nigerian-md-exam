@@ -1,0 +1,18 @@
+app = "nigerian-md-qdrant"
+primary_region = "lhr"
+
+[build]
+  image = "qdrant/qdrant:v1.13.4"
+
+[env]
+  QDRANT__SERVICE__HTTP_PORT = "6333"
+  QDRANT__SERVICE__GRPC_PORT = "6334"
+
+[mounts]
+  source = "qdrant_data"
+  destination = "/qdrant/storage"
+
+[[vm]]
+  memory = "1gb"
+  cpu_kind = "shared"
+  cpus = 1

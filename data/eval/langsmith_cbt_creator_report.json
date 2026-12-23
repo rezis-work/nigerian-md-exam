@@ -1,0 +1,101 @@
+{
+  "dataset_name": "medprep-ng-luna-cbt-creator-eval-v1",
+  "experiment_name": "medprep-ng-luna-cbt-creator-8799f20a",
+  "overall_percentages": {
+    "schema_and_luna_model": 100.0,
+    "clinical_grounding_4o_mini": 100.0,
+    "level_and_weakness_fit_4o_mini": 100.0
+  },
+  "cases": [
+    {
+      "case_id": "cbt-gen-mdcn-foundation",
+      "difficulty": "foundation",
+      "model_used": "gpt-6-luna-healthcare",
+      "scores": {
+        "schema_and_luna_model": 1.0,
+        "clinical_grounding_4o_mini": 1.0,
+        "level_and_weakness_fit_4o_mini": 1.0
+      },
+      "comments": {
+        "schema_and_luna_model": "model=gpt-6-luna-healthcare, valid_sba=2/2",
+        "clinical_grounding_4o_mini": "Both generated questions are medically accurate, grounded in the provided source material, and have a single unambiguous best answer.",
+        "level_and_weakness_fit_4o_mini": "Both generated questions align perfectly with the MDCN exam track, are at the foundation difficulty level, and address relevant topics in Nigerian medical guidelines."
+      }
+    },
+    {
+      "case_id": "cbt-gen-mbbs2-foundation-anatomy",
+      "difficulty": "foundation",
+      "model_used": "gpt-6-luna-healthcare",
+      "scores": {
+        "schema_and_luna_model": 1.0,
+        "clinical_grounding_4o_mini": 1.0,
+        "level_and_weakness_fit_4o_mini": 1.0
+      },
+      "comments": {
+        "schema_and_luna_model": "model=gpt-6-luna-healthcare, valid_sba=2/2",
+        "clinical_grounding_4o_mini": "All generated questions are medically accurate, grounded in the source material, and have a single unambiguous best answer.",
+        "level_and_weakness_fit_4o_mini": "The generated questions accurately target the brachial plexus palsies and humeral fracture nerve injuries at the foundation level for the MBBS 2nd track, addressing the specified student weaknesses."
+      }
+    },
+    {
+      "case_id": "cbt-gen-mdcn-hard-weakness-eclampsia",
+      "difficulty": "hard",
+      "model_used": "gpt-6-luna-healthcare",
+      "scores": {
+        "schema_and_luna_model": 1.0,
+        "clinical_grounding_4o_mini": 1.0,
+        "level_and_weakness_fit_4o_mini": 1.0
+      },
+      "comments": {
+        "schema_and_luna_model": "model=gpt-6-luna-healthcare, valid_sba=2/2",
+        "clinical_grounding_4o_mini": "All generated questions are medically accurate, grounded in the source material, and have a single unambiguous best answer.",
+        "level_and_weakness_fit_4o_mini": "The generated questions effectively target the specified weaknesses in Obstetrics & Gynaecology, align with the hard difficulty level, and adhere to the MDCN exam track."
+      }
+    },
+    {
+      "case_id": "cbt-gen-primary-wacp-hard-acidbase",
+      "difficulty": "hard",
+      "model_used": "gpt-6-luna-healthcare",
+      "scores": {
+        "schema_and_luna_model": 1.0,
+        "clinical_grounding_4o_mini": 1.0,
+        "level_and_weakness_fit_4o_mini": 1.0
+      },
+      "comments": {
+        "schema_and_luna_model": "model=gpt-6-luna-healthcare, valid_sba=2/2",
+        "clinical_grounding_4o_mini": "Both generated questions are medically accurate, grounded in the source material, and have a single unambiguous best answer.",
+        "level_and_weakness_fit_4o_mini": "Both questions effectively target the specified weaknesses in physiology related to the anion gap and Winter's formula in DKA, align with the hard difficulty level, and match the primary WACP exam track."
+      }
+    },
+    {
+      "case_id": "cbt-gen-mbbsfinal-clinical-surgery-weakness",
+      "difficulty": "clinical",
+      "model_used": "gpt-6-luna-healthcare",
+      "scores": {
+        "schema_and_luna_model": 1.0,
+        "clinical_grounding_4o_mini": 1.0,
+        "level_and_weakness_fit_4o_mini": 1.0
+      },
+      "comments": {
+        "schema_and_luna_model": "model=gpt-6-luna-healthcare, valid_sba=2/2",
+        "clinical_grounding_4o_mini": "Both generated questions are medically accurate, grounded in the source material, and have a single unambiguous best answer.",
+        "level_and_weakness_fit_4o_mini": "The generated questions effectively target the clinical difficulty level and specifically address the pre-operative resuscitation principles for typhoid ileal perforation, aligning well with the identified student weaknesses."
+      }
+    },
+    {
+      "case_id": "cbt-gen-uploaded-pdf-snakebite-csm",
+      "difficulty": "clinical",
+      "model_used": "gpt-6-luna-healthcare",
+      "scores": {
+        "schema_and_luna_model": 1.0,
+        "clinical_grounding_4o_mini": 1.0,
+        "level_and_weakness_fit_4o_mini": 1.0
+      },
+      "comments": {
+        "schema_and_luna_model": "model=gpt-6-luna-healthcare, valid_sba=2/2",
+        "clinical_grounding_4o_mini": "All generated questions are medically accurate, grounded in the source material, and have a single unambiguous best answer.",
+        "level_and_weakness_fit_4o_mini": "The generated questions align perfectly with the exam track, clinical difficulty level, and specifically target the weaknesses outlined in the uploaded LUTH Emergency PDF."
+      }
+    }
+  ]
+}

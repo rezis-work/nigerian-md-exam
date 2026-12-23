@@ -1,0 +1,27 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: ng_medexam_qdrant
+    ports:
+      - "6343:6333"
+      - "6344:6334"
+    volumes:
+      - qdrant_storage:/qdrant/storage
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: ng_medexam_postgres
+    environment:
+      POSTGRES_USER: medexam
+      POSTGRES_PASSWORD: medexam_password
+      POSTGRES_DB: nigerian_medexam
+    ports:
+      - "5442:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  qdrant_storage:
+  postgres_data:

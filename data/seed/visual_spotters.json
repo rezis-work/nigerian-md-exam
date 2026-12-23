@@ -1,0 +1,795 @@
+[
+  {
+    "id": "spot-ecg-inferior-mi",
+    "title": "12-Lead ECG Strip — Acute Chest Pain (Leads II, III, aVF & aVL)",
+    "subject": "Internal Medicine",
+    "modality": "ecg",
+    "difficulty": "clinical",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/ecg-inferior-stemi.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 58-year-old hypertensive Nigerian banker presents with crushing central chest pain radiating to the jaw, diaphoresis, and BP 95/60 mmHg. Inspect leads II, III, aVF, and aVL.",
+    "prompts": [
+      "1. State the primary ECG diagnosis.",
+      "2. Which coronary artery is most likely occluded?",
+      "3. Name ONE drug to use with extreme caution or avoid if right ventricular involvement is present."
+    ],
+    "answer": "Acute Inferior ST-Elevation Myocardial Infarction (STEMI) — Right Coronary Artery (RCA) occlusion; avoid or use extreme caution with Nitrates (GTN) in RV infarction due to severe preload-dependent hypotension.",
+    "answer_keywords": ["inferior", "stemi", "st elevation", "right coronary", "rca", "nitrate", "gtn", "aspirin"],
+    "key_findings": [
+      "Convex ST-segment elevation (>1 mm) in inferior leads II, III, and aVF",
+      "Reciprocal ST depression in high lateral lead aVL",
+      "Right Coronary Artery (RCA) supplies the inferior wall in ~85% of patients (right-dominant)"
+    ],
+    "management_or_significance": "Give chewed Aspirin 300 mg + P2Y12 inhibitor (Clopidogrel), obtain right-sided lead V4R before nitrates, IV fluids if RV infarct hypotension, and urgent reperfusion (Primary PCI or Thrombolysis within window).",
+    "nigeria_exam_trap": "Always check right-sided lead V4R in inferior STEMI before giving sublingual GTN or IV morphine — RV infarction is preload-dependent and nitrates can precipitate cardiovascular collapse.",
+    "differentials": ["Acute Pericarditis (diffuse concave ST elevation, PR depression)", "Early Repolarization", "Left Ventricular Aneurysm"]
+  },
+  {
+    "id": "spot-ecg-hyperkalaemia",
+    "title": "Precordial ECG (V2–V4) — Oliguric Renal Failure Emergency",
+    "subject": "Internal Medicine",
+    "modality": "ecg",
+    "difficulty": "clinical",
+    "exam_tracks": ["mdcn", "mbbs", "primaries"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final", "primary_wacp"],
+    "image_url": "/spotters/ecg-hyperkalaemia.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 42-year-old man with chronic kidney disease misses two dialysis sessions and presents with generalized weakness, pulse 54/min, and serum K+ 7.4 mmol/L.",
+    "prompts": [
+      "1. Identify TWO classic ECG abnormalities visible in leads V2–V4.",
+      "2. State the underlying electrolyte emergency.",
+      "3. What is the IMMEDIATE FIRST IV medication to administer (with exact dose)?"
+    ],
+    "answer": "Severe Hyperkalaemia showing tall peaked ('tented') narrow-based T waves, flattened/absent P waves, and widened QRS complexes. Immediate first-line membrane stabilizer: 10 mL of 10% IV Calcium Gluconate slowly over 2–5 minutes under ECG monitoring.",
+    "answer_keywords": ["hyperkalaemia", "hyperkalemia", "peaked t", "tented", "wide qrs", "calcium gluconate", "insulin", "dextrose"],
+    "key_findings": [
+      "Tall, symmetric, narrow-based peaked ('tented') T waves in precordial leads V2–V4",
+      "Flattening/loss of P waves with prolonged PR interval",
+      "Progressive QRS widening (precursor to sine-wave pattern and ventricular fibrillation/asystole)"
+    ],
+    "management_or_significance": "Step 1: 10 mL 10% IV Calcium Gluconate (protects myocardium within 1–3 min, does NOT lower serum K+). Step 2: Shift K+ intracellularly (10 U soluble insulin in 50 mL 50% dextrose IV + nebulised Salbutamol). Step 3: Remove K+ (Calcium resonium, loop diuretics if passing urine, urgent haemodialysis).",
+    "nigeria_exam_trap": "Calcium Gluconate does NOT lower serum potassium—it only stabilizes the cardiac membrane immediately; insulin-dextrose and dialysis are still required to reduce total body K+.",
+    "differentials": ["Hyperacute T waves of early anterior STEMI (broader base, regional)", "Left Ventricular Hypertrophy"]
+  },
+  {
+    "id": "spot-ecg-atrial-fibrillation",
+    "title": "ECG Rhythm Strip (Lead II & V1) — Palpitations & Mid-Diastolic Murmur",
+    "subject": "Internal Medicine",
+    "modality": "ecg",
+    "difficulty": "foundation",
+    "exam_tracks": ["mdcn", "mbbs", "primaries"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final", "primary_wacp"],
+    "image_url": "/spotters/ecg-atrial-fibrillation.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 34-year-old Nigerian woman with childhood rheumatic fever presents with exertional dyspnoea, palpitations, and a tapping apex beat with a rumbling mid-diastolic murmur.",
+    "prompts": [
+      "1. State the rhythm diagnosis shown on this strip.",
+      "2. List TWO diagnostic ECG features visible.",
+      "3. What is the single most common valvular cause in Nigeria, and which oral anticoagulant is preferred for valvular AF?"
+    ],
+    "answer": "Atrial Fibrillation (AF) — irregularly irregular R–R intervals, absent discrete P waves replaced by fine fibrillatory (f) waves, narrow QRS. Most common valvular cause in Nigeria: Rheumatic Mitral Stenosis. Preferred oral anticoagulant for moderate-to-severe mitral stenosis (valvular AF): Warfarin (target INR 2.0–3.0; DOACs are contraindicated).",
+    "answer_keywords": ["atrial fibrillation", "irregularly irregular", "absent p", "fibrillatory", "mitral stenosis", "rheumatic", "warfarin", "beta blocker"],
+    "key_findings": [
+      "Irregularly irregular ventricular rhythm (varying R–R intervals across Lead II)",
+      "Complete absence of uniform P waves; undulating baseline fibrillatory (f) waves best seen in V1",
+      "Narrow QRS complexes (<120 ms)"
+    ],
+    "management_or_significance": "Rate control (Beta-blocker, Digoxin, or Verapamil/Diltiazem) + anticoagulation with Warfarin (INR 2–3) for rheumatic mitral stenosis. Assess haemodynamic stability: if unstable (BP <90, shock, pulmonary oedema), perform urgent synchronized DC cardioversion.",
+    "nigeria_exam_trap": "In Rheumatic Mitral Stenosis (Valvular AF), DOACs (Rivaroxaban/Apixaban) are CONTRAINDICATED — always prescribe Warfarin!",
+    "differentials": ["Atrial Flutter with variable AV block ('sawtooth' flutter waves at 300/min)", "Multifocal Atrial Tachycardia (3+ distinct P-wave morphologies)"]
+  },
+  {
+    "id": "spot-ecg-complete-heart-block",
+    "title": "Continuous Rhythm Strip — Syncope & Severe Bradycardia",
+    "subject": "Internal Medicine",
+    "modality": "ecg",
+    "difficulty": "hard",
+    "exam_tracks": ["mdcn", "mbbs", "primaries"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final", "primary_wacp"],
+    "image_url": "/spotters/ecg-complete-heart-block.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 71-year-old retired civil servant presents with recurrent syncopal episodes (Stokes-Adams attacks), pulse 36 bpm, and intermittent cannon 'a' waves in the JVP.",
+    "prompts": [
+      "1. State the exact ECG diagnosis.",
+      "2. Describe the relationship between the P waves and QRS complexes.",
+      "3. Outline immediate emergency stabilization and definitive treatment."
+    ],
+    "answer": "Complete (Third-Degree) Atrioventricular Heart Block — complete AV dissociation with regular P waves (~82/min) marching independently of a slow, regular ventricular escape rhythm (~36/min, wide QRS). Emergency stabilization: IV Atropine 0.5–1 mg (temporary trial), transcutaneous pacing / IV isoprenaline or adrenaline infusion if refractory. Definitive management: Permanent Pacemaker implantation.",
+    "answer_keywords": ["complete heart block", "third degree", "3rd degree", "av dissociation", "pacemaker", "atropine", "transcutaneous", "escape"],
+    "key_findings": [
+      "Complete AV dissociation: P waves and QRS complexes occur independently at their own regular rates",
+      "Atrial rate (~82/min) is faster than ventricular escape rate (~36/min)",
+      "Wide QRS escape rhythm (140 ms) indicates an unreliable infra-nodal/ventricular escape focus"
+    ],
+    "management_or_significance": "Wide-complex 3rd-degree AV block rarely responds reliably to Atropine; prepare immediate transcutaneous pacing and arrange urgent temporary transvenous followed by permanent dual-chamber pacemaker.",
+    "nigeria_exam_trap": "Cannon 'a' waves on JVP occur because the right atrium contracts against a closed tricuspid valve during AV dissociation — classic Final MB / MDCN clinical pearl.",
+    "differentials": ["Mobitz Type II 2nd-degree AV block (constant PR before dropped beats)", "Severe Sinus Bradycardia with junctional escape"]
+  },
+  {
+    "id": "spot-ecg-vtach",
+    "title": "Emergency Monitor Strip — Pulsatile Hypotensive Tachycardia",
+    "subject": "Internal Medicine",
+    "modality": "ecg",
+    "difficulty": "hard",
+    "exam_tracks": ["mdcn", "mbbs", "primaries"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final", "primary_wacp"],
+    "image_url": "/spotters/ecg-vtach.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 62-year-old man with previous myocardial infarction collapses on the medical ward. He has a weak carotid pulse, BP 78/48 mmHg, diaphoresis, and confusion. The monitor displays this trace.",
+    "prompts": [
+      "1. Identify the arrhythmia on the cardiac monitor.",
+      "2. State the IMMEDIATE life-saving intervention given his BP of 78/48 mmHg.",
+      "3. What antiarrhythmic drug is first-line if the patient were haemodynamically STABLE?"
+    ],
+    "answer": "Monomorphic Ventricular Tachycardia (VT) — regular broad-complex tachycardia at 188 bpm. Because he is haemodynamically UNSTABLE (BP 78/48 mmHg, altered mental status) WITH a pulse: Immediate Synchronized DC Cardioversion (100–150 J biphasic after brief sedation if conscious). If haemodynamically stable: IV Amiodarone 300 mg over 20–60 minutes.",
+    "answer_keywords": ["ventricular tachycardia", "vt", "broad complex", "synchronized", "cardioversion", "amiodarone", "unstable"],
+    "key_findings": [
+      "Rapid (~188 bpm), regular, wide-complex monomorphic QRS complexes (>160 ms)",
+      "Uniform QRS morphology across beats without identifiable preceding P waves",
+      "Clinical signs of adverse haemodynamics (hypotension BP 78/48, confusion)"
+    ],
+    "management_or_significance": "Pulse + unstable VT = Synchronized DC Cardioversion. Pulseless VT = Immediate UNSYNCHRONIZED defibrillation + CPR (shockable cardiac arrest algorithm). Stable VT = IV Amiodarone + correct K+ and Mg2+.",
+    "nigeria_exam_trap": "Never give IV Verapamil to a broad-complex tachycardia — if it is VT, Verapamil causes catastrophic hypotension and ventricular fibrillation!",
+    "differentials": ["SVT with aberrancy / bundle branch block (always treat wide-complex tachycardia in post-MI patients as VT until proven otherwise)", "Torsades de Pointes (polymorphic twisting axis)"]
+  },
+  {
+    "id": "spot-cxr-pneumoperitoneum",
+    "title": "Erect Chest Radiograph — Acute Abdomen & Fever",
+    "subject": "Surgery",
+    "modality": "xray",
+    "difficulty": "clinical",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/cxr-pneumoperitoneum.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 19-year-old university student with 2 weeks of persistent fever develops sudden severe abdominal pain and board-like rigidity. This erect chest X-ray is taken.",
+    "prompts": [
+      "1. Identify the key radiological sign shown.",
+      "2. Give the MOST likely underlying cause in Nigeria.",
+      "3. State the immediate pre-operative management steps before theatre."
+    ],
+    "answer": "Pneumoperitoneum (crescentic free air beneath the right hemidiaphragm) — most likely Typhoid Ileal Perforation (or Perforated Peptic Ulcer). Pre-op resuscitation: NPO, aggressive IV crystalloids, NG tube decompression, Foley catheter to monitor urine output (>=0.5 mL/kg/hr), IV Ceftriaxone + Metronidazole, then Emergency Exploratory Laparotomy.",
+    "answer_keywords": ["pneumoperitoneum", "free air", "diaphragm", "typhoid", "perforation", "peptic ulcer", "laparotomy", "resuscitation"],
+    "key_findings": [
+      "Crescentic radiolucent gas shadow beneath the right hemidiaphragm separating liver from diaphragm",
+      "Diagnostic of hollow viscus perforation into the peritoneal cavity"
+    ],
+    "management_or_significance": "In Nigeria, Typhoid Ileal Perforation and Perforated Peptic Ulcer Disease are the top two causes (Badoe's Principles & Practice of Surgery). Aggressive resuscitation BEFORE laparotomy dramatically reduces mortality.",
+    "nigeria_exam_trap": "Never rush an unresuscitated, hypotensive typhoid perforation patient straight to theatre — resuscitate first with IV fluids, NG decompression, Foley monitoring, and IV Ceftriaxone + Metronidazole.",
+    "differentials": ["Chilaiditi sign (colonic interposition — haustra visible)", "Subphrenic abscess with gas-fluid level"]
+  },
+  {
+    "id": "spot-cxr-tension-pneumothorax",
+    "title": "Chest Radiograph — Post-RTA Respiratory Distress & Hypotension",
+    "subject": "Surgery",
+    "modality": "xray",
+    "difficulty": "foundation",
+    "exam_tracks": ["mdcn", "mbbs", "primaries"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final", "primary_wacs"],
+    "image_url": "/spotters/cxr-tension-pneumothorax.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 27-year-old commercial motorcyclist involved in an RTA presents with severe dyspnoea, BP 82/50 mmHg, engorged neck veins, absent breath sounds and hyper-resonance on the right hemithorax.",
+    "prompts": [
+      "1. State the exact diagnosis and list THREE radiological signs visible.",
+      "2. What is the IMMEDIATE life-saving bedside procedure (and exact anatomical site)?",
+      "3. What is the definitive procedure afterwards?"
+    ],
+    "answer": "Right-Sided Tension Pneumothorax — complete hyperlucency of right hemithorax with absent lung markings, collapsed right lung stump at hilum, depressed right hemidiaphragm, and tracheal/mediastinal shift to the contralateral (left) side. Immediate bedside procedure: Needle Thoracostomy (wide-bore 14G cannula in 2nd ICS mid-clavicular line or 4th/5th ICS anterior axillary line — NOTE: in real life NEVER delay for a CXR!). Definitive treatment: Closed Thoracostomy Chest Tube with Underwater Seal Drainage.",
+    "answer_keywords": ["tension pneumothorax", "mediastinal shift", "tracheal", "absent lung markings", "needle decompression", "thoracostomy", "chest tube", "underwater seal"],
+    "key_findings": [
+      "Jet-black hyperlucent right hemithorax devoid of peripheral pulmonary vascular markings",
+      "Visible collapsed visceral pleural lung edge hugging the right hilum",
+      "Marked deviation of the trachea and cardiac silhouette to the contralateral (left) hemithorax with flattened right hemidiaphragm"
+    ],
+    "management_or_significance": "Tension pneumothorax is a CLINICAL diagnosis — obtaining a chest X-ray delays life-saving decompression and causes obstructive cardiac arrest. Immediate needle decompression converts tension into simple pneumothorax, followed by formal chest tube + UWSD.",
+    "nigeria_exam_trap": "Examiners love asking: 'Should you order this X-ray first in the ER?' Answer: NO! Tension pneumothorax is a clinical diagnosis treated immediately by needle decompression BEFORE any X-ray.",
+    "differentials": ["Massive pleural effusion / haemothorax (homogeneous white-out with contralateral shift)", "Giant pulmonary bulla"]
+  },
+  {
+    "id": "spot-cxr-cavitary-tb",
+    "title": "PA Chest Radiograph — Chronic Cough, Haemoptysis & Weight Loss",
+    "subject": "Internal Medicine",
+    "modality": "xray",
+    "difficulty": "foundation",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/cxr-cavitary-tb.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 36-year-old trader presents with an 8-week history of productive cough, blood-streaked sputum, drenching night sweats, and 9 kg weight loss.",
+    "prompts": [
+      "1. Describe the key radiographic abnormalities.",
+      "2. State the MOST likely diagnosis and the first-line Nigerian microbiological diagnostic test (NTBLCP).",
+      "3. Write out the standard first-line drug-susceptible treatment regimen (duration and drugs)."
+    ],
+    "answer": "Bilateral upper-zone thick-walled cavitary lesions (right larger with air-fluid level) and patchy apical fibro-nodular consolidation — Post-Primary (Reactivation) Pulmonary Tuberculosis. First-line diagnostic test in Nigeria (NTBLCP): Sputum GeneXpert MTB/RIF (detects M. tuberculosis + Rifampicin resistance). Standard 6-month regimen: 2RHZE / 4RH (2 months Rifampicin, Isoniazid, Pyrazinamide, Ethambutol + Pyridoxine; followed by 4 months Rifampicin + Isoniazid) plus HIV counselling & testing.",
+    "answer_keywords": ["tuberculosis", "tb", "cavity", "cavitary", "upper", "genexpert", "2rhze", "4rh", "rifampicin", "isoniazid"],
+    "key_findings": [
+      "Thick-walled cavities predominantly in bilateral upper lung zones (high V/Q oxygen tension favours M. tuberculosis)",
+      "Surrounding patchy acinar/nodular infiltrates",
+      "Right upper-lobe cavity with air-fluid level"
+    ],
+    "management_or_significance": "Under Nigerian NTBLCP guidelines, GeneXpert MTB/RIF is the preferred initial diagnostic test over smear microscopy alone; ALWAYS offer HIV testing to every TB patient and screen household contacts (especially under-5s for IPT).",
+    "nigeria_exam_trap": "Do not forget Pyridoxine (Vitamin B6) to prevent Isoniazid-induced peripheral neuropathy, and always test for HIV co-infection (if HIV+ on Dolutegravir, DOUBLE DTG to 50 mg BD with Rifampicin!).",
+    "differentials": ["Pyogenic lung abscess", "Squamous cell lung carcinoma (cavitating)", "Aspergilloma (fungus ball inside old TB cavity)"]
+  },
+  {
+    "id": "spot-axr-small-bowel-obstruction",
+    "title": "Erect Abdominal Radiograph — Bilious Vomiting & Obstipation",
+    "subject": "Surgery",
+    "modality": "xray",
+    "difficulty": "clinical",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/axr-small-bowel-obstruction.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 40-year-old woman who had an emergency appendicectomy 3 years ago presents with colicky central abdominal pain, bilious vomiting, distension, and failure to pass flatus.",
+    "prompts": [
+      "1. Identify THREE diagnostic radiological features on this erect AXR.",
+      "2. State the primary diagnosis and the TWO commonest causes in Nigeria.",
+      "3. Outline initial conservative resuscitation ('drip and suck') and TWO red-flag indications for immediate laparotomy."
+    ],
+    "answer": "Acute Mechanical Small Bowel Obstruction (SBO) — multiple centrally located dilated bowel loops (>3 cm) arranged in a 'step-ladder' pattern with multiple horizontal air-fluid levels and complete transverse mucosal folds (valvulae conniventes / plicae circulares) plus absent colonic/rectal gas. Top causes in Nigeria: Post-operative adhesions and obstructed/strangulated external hernias. Initial resuscitation: NPO, IV crystalloids + K+ replacement, NG decompression, Foley catheter ('drip and suck'). Red flags for immediate surgery: Peritonism/guarding, fever, persistent tachycardia, leukocytosis, or strangulated hernia.",
+    "answer_keywords": ["small bowel obstruction", "sbo", "air-fluid", "step-ladder", "valvulae conniventes", "adhesions", "hernia", "drip and suck", "strangulation"],
+    "key_findings": [
+      "Centrally situated dilated bowel loops (>3 cm diameter)",
+      "Multiple horizontal air-fluid levels arranged in a classic 'step-ladder' distribution",
+      "Valvulae conniventes crossing the FULL width of the bowel lumen (unlike incomplete colonic haustra)"
+    ],
+    "management_or_significance": "Always examine ALL hernial orifices (inguinal, femoral, umbilical, incisional) in every patient with bowel obstruction — in West Africa, obstructed external hernia remains a major cause alongside adhesions.",
+    "nigeria_exam_trap": "Students often forget to examine the groin/hernial orifices! Never label SBO as 'adhesive' until you have explicitly ruled out an incarcerated inguinal/femoral hernia.",
+    "differentials": ["Large bowel obstruction (peripheral loops >6 cm, incomplete haustral folds)", "Paralytic ileus (gas throughout both small and large bowel including rectum)"]
+  },
+  {
+    "id": "spot-axr-sigmoid-volvulus",
+    "title": "Supine Abdominal Radiograph — Massive Asymmetric Distension",
+    "subject": "Surgery",
+    "modality": "xray",
+    "difficulty": "clinical",
+    "exam_tracks": ["mdcn", "mbbs", "primaries"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final", "primary_wacs"],
+    "image_url": "/spotters/axr-sigmoid-volvulus.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 68-year-old farmer from Northern Nigeria with chronic constipation presents with 3 days of massive abdominal distension, obstipation, and tympanic abdomen without peritonitis.",
+    "prompts": [
+      "1. Name the pathognomonic radiological sign shown.",
+      "2. State the clinical diagnosis.",
+      "3. State the initial non-operative emergency decompression method (when viable) and the definitive surgical procedure."
+    ],
+    "answer": "'Coffee-bean' (or 'bent inner-tube' / inverted-U) sign — Sigmoid Volvulus (twisted redundant sigmoid colon arising from the left pelvis toward the right upper quadrant). Initial emergency decompression (if no signs of bowel gangrene/peritonitis): Rigid/flexible sigmoidoscopy and insertion of a flatus/rectal decompression tube. Definitive surgery (to prevent high recurrence): Elective Sigmoid Colectomy with primary anastomosis (or Hartmann's procedure if gangrenous/perforated).",
+    "answer_keywords": ["coffee bean", "coffee-bean", "bent inner", "sigmoid volvulus", "volvulus", "sigmoidoscopy", "flatus tube", "colectomy", "hartmann"],
+    "key_findings": [
+      "Massive ahaustral inverted-U dilated sigmoid loop arising from the left lower quadrant/pelvis and pointing toward the RUQ",
+      "Dense central vertical line formed by apposed medial bowel walls ('coffee-bean cleft')"
+    ],
+    "management_or_significance": "Common in West/East Africa due to high-residue diets causing a long redundant sigmoid mesocolon. If ischaemic/gangrenous mucosa is seen on sigmoidoscopy or patient has peritonitis, perform immediate laparotomy and Hartmann's procedure (do NOT untwist gangrenous bowel before clamping vessels).",
+    "nigeria_exam_trap": "Decompression with a sigmoidoscope/flatus tube is ONLY safe if there is NO peritonitis, shock, or mucosal gangrene; otherwise go straight to emergency laparotomy (Hartmann's procedure).",
+    "differentials": ["Caecal volvulus (comma-shaped loop pointing toward LUQ with preserved haustra)", "Toxic megacolon"]
+  },
+  {
+    "id": "spot-xray-colles-fracture",
+    "title": "Lateral Wrist Radiograph — Fall on Outstretched Hand (FOOSH)",
+    "subject": "Surgery",
+    "modality": "xray",
+    "difficulty": "foundation",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/xray-colles-fracture.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 64-year-old post-menopausal woman slips on a wet floor and lands on her outstretched right hand, presenting with wrist pain and a classic 'dinner-fork' deformity.",
+    "prompts": [
+      "1. State the exact eponymous diagnosis.",
+      "2. Describe the direction of displacement and angulation of the distal fragment.",
+      "3. Outline standard acute management and ONE common complication."
+    ],
+    "answer": "Colles' Fracture — extra-articular transverse fracture of the distal radius (~2 cm proximal to the wrist joint) with DORSAL displacement, DORSAL angulation (tilt), radial shortening/impaction, and radial deviation ('dinner-fork' deformity). Management: Closed reduction under haematoma block or Bier's block + below-elbow Colles' plaster cast (wrist in slight palmar flexion & ulnar deviation) for 4–6 weeks + check X-ray. Complications: Malunion, Median nerve compression (Carpal Tunnel Syndrome), Sudeck's atrophy (CRPS), EPL tendon rupture.",
+    "answer_keywords": ["colles", "distal radius", "dorsal", "dinner fork", "closed reduction", "cast", "median nerve", "malunion", "sudeck"],
+    "key_findings": [
+      "Transverse extra-articular fracture of the distal radius within 2.5 cm of the radiocarpal joint",
+      "Dorsal displacement and dorsal tilt of the distal fragment producing the classic 'dinner-fork' profile"
+    ],
+    "management_or_significance": "Contrast with Smith's fracture ('reverse Colles' / 'garden-spade' deformity = VOLAR displacement after fall onto flexed wrist).",
+    "nigeria_exam_trap": "Always check neurovascular status (median nerve sensation & capillary refill) BEFORE and AFTER reduction, and warn about tight Plaster of Paris casts causing compartment syndrome!",
+    "differentials": ["Smith's fracture (volar displacement — 'garden spade')", "Barton's fracture (intra-articular rim fracture-subluxation)", "Scaphoid fracture (anatomical snuffbox tenderness)"]
+  },
+  {
+    "id": "spot-xray-rickets-wrist",
+    "title": "Paediatric Wrist Radiograph — Bowed Legs & Widened Wrists",
+    "subject": "Paediatrics",
+    "modality": "xray",
+    "difficulty": "clinical",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/xray-rickets-wrist.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 20-month-old toddler from Northern Nigeria presents with delayed walking, frontal bossing, rachitic rosary, widened wrists, and genu varum. Serum ALP is markedly elevated.",
+    "prompts": [
+      "1. List THREE pathognomonic radiological signs visible at the distal radius and ulna.",
+      "2. State the diagnosis and the major biochemical abnormality in Nigeria (calcium vs vitamin D).",
+      "3. State the medical management."
+    ],
+    "answer": "Nutritional Rickets — distal radial and ulnar metaphyseal CUPPING (concave), FRAYING (brush-like irregular border), SPLAYING (widening), and a markedly WIDENED radiolucent epiphyseal growth plate (plus delayed carpal ossification). In Nigeria, dietary CALCIUM deficiency (in addition to Vitamin D deficiency) is a major driver! Management: Oral Calcium supplementation (500–1000 mg elemental Ca/day) + Vitamin D (Cholecalciferol 2000 IU/day for 12 weeks) + sunlight/dietary counselling; monitor healing via appearance of a dense provisional zone of calcification.",
+    "answer_keywords": ["rickets", "cupping", "fraying", "splaying", "widened", "calcium", "vitamin d", "alp", "alkaline phosphatase"],
+    "key_findings": [
+      "Metaphyseal cupping, fraying (brush-border irregularity), and splaying of distal radius and ulna",
+      "Increased radiolucent distance (widening) between metaphysis and epiphysis due to unmineralized osteoid",
+      "Generalized osteopenia and delayed carpal ossification centres"
+    ],
+    "management_or_significance": "Unlike Europe/North America where Vitamin D deficiency dominates, landmark Nigerian studies (Jos/Zaria/Ibadan) proved low dietary calcium intake is a primary cause of rickets in Nigerian children — ALWAYS treat with BOTH Calcium and Vitamin D!",
+    "nigeria_exam_trap": "In Nigerian Paediatrics exams, mentioning ONLY Vitamin D misses the Nigerian twist — always state BOTH Calcium deficiency AND Vitamin D deficiency!",
+    "differentials": ["Scurvy (Wimberger ring, Frankel white line, Pelkan spurs)", "Metaphyseal chondrodysplasia", "Hypophosphataemic (Vitamin D-resistant) rickets"]
+  },
+  {
+    "id": "spot-ct-epidural-haematoma",
+    "title": "Non-Contrast Axial Head CT — Head Trauma with Lucid Interval",
+    "subject": "Surgery",
+    "modality": "ct_usg",
+    "difficulty": "hard",
+    "exam_tracks": ["mdcn", "mbbs", "primaries"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final", "primary_wacs"],
+    "image_url": "/spotters/ct-epidural-haematoma.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 24-year-old man sustains a temporal blow in an RTA, briefly loses consciousness, talks coherently for 2 hours ('lucid interval'), then rapidly drops to GCS 7 with a fixed dilated ipsilateral pupil.",
+    "prompts": [
+      "1. State the exact CT diagnosis and describe the shape of the hyperdense lesion.",
+      "2. Which blood vessel is classically torn (beneath the pterion)?",
+      "3. State the definitive neurosurgical emergency treatment."
+    ],
+    "answer": "Acute Epidural (Extradural) Haematoma — bright white BICONVEX (lentiform / lens-shaped) extra-axial hyperdensity bounded by cranial suture lines, causing mass effect, ventricular effacement, and contralateral midline shift. Vessel torn: Middle Meningeal Artery (at the pterion). Definitive emergency treatment: Urgent Craniotomy (or emergency burr hole decompression) and clot evacuation + control of bleeding vessel, alongside ABC/intubation and IV Mannitol for raised ICP.",
+    "answer_keywords": ["epidural", "extradural", "biconvex", "lentiform", "middle meningeal", "pterion", "craniotomy", "evacuation", "lucid"],
+    "key_findings": [
+      "Biconvex (lens-shaped / lentiform) hyperdense acute haemorrhage between skull inner table and dura",
+      "Does NOT cross cranial suture lines (dura firmly attached at sutures)",
+      "Significant mass effect with effacement of ipsilateral ventricle and midline shift"
+    ],
+    "management_or_significance": "Ipsilateral fixed dilated pupil (CN III compression by uncal herniation) + contralateral hemiparesis (cerebral peduncle compression) = impending coning; neurosurgical evacuation is immediately life-saving.",
+    "nigeria_exam_trap": "Contrast shapes carefully: Epidural = BICONVEX (lens-shaped, arterial — Middle Meningeal Artery, stops at sutures); Subdural = CONCAVE/CRESCENTIC (banana-shaped, bridging veins, crosses sutures).",
+    "differentials": ["Acute Subdural Haematoma (crescentic/concave, crosses sutures, bridging veins)", "Intracerebral haemorrhage"]
+  },
+  {
+    "id": "spot-og-partograph",
+    "title": "WHO / Nigerian Modified Partograph — Active Labour Arrest",
+    "subject": "Obstetrics & Gynaecology",
+    "modality": "partograph",
+    "difficulty": "clinical",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/og-partograph-arrest.svg",
+    "time_limit_sec": 75,
+    "clinical_stem": "A 31-year-old Para 3+0 in active labour has the plotted cervical dilatation curve shown (arrested at 6 cm for 4 hours, crossing the Action Line) with strong contractions (4/10 min) and 3+ moulding.",
+    "prompts": [
+      "1. Interpret the partograph abnormality.",
+      "2. State the most likely clinical diagnosis.",
+      "3. What is the definitive management (and what drug must you STRICTLY AVOID)?"
+    ],
+    "answer": "Secondary arrest of cervical dilatation crossing both the Alert and Action Lines — Obstructed Labour (Cephalopelvic Disproportion / CPD). Definitive management: Resuscitate mother (IV fluids, catheterize bladder, IV antibiotics, cross-match blood) and perform Emergency Caesarean Section; STRICTLY AVOID Oxytocin augmentation in a multipara with obstructed labour (high risk of uterine rupture).",
+    "answer_keywords": ["action line", "arrest", "obstructed", "cpd", "caesarean", "c-section", "avoid oxytocin", "rupture"],
+    "key_findings": [
+      "Cervical dilatation plotted flat at 6 cm from 08:00 to 12:00, crossing both Alert and Action lines",
+      "Strong uterine contractions (4/10 min) + severe moulding (+++) rule out hypotonic inertia and confirm mechanical obstruction"
+    ],
+    "management_or_significance": "Partograph interpretation appears in nearly every MDCN & Final MB O&G diet. Resuscitate mother, catheterize bladder (relieve pressure/prevent VVF), give IV antibiotics, and perform Emergency Caesarean Section.",
+    "nigeria_exam_trap": "Giving Oxytocin to a multiparous woman whose partograph has crossed the Action Line with strong contractions & 3+ moulding is a FATAL exam error causing uterine rupture and maternal-fetal death!",
+    "differentials": ["Primary dysfunctional labour / hypotonic uterine inertia (weak contractions <3/10 min)", "Malpresentation (brow/transverse lie)"]
+  },
+  {
+    "id": "spot-og-cusco-speculum",
+    "title": "Gynaecology Tray Instrument — Bivalve Speculum",
+    "subject": "Obstetrics & Gynaecology",
+    "modality": "instrument",
+    "difficulty": "foundation",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/og-cusco-speculum.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "This stainless-steel instrument is handed to you at an MDCN O&G Picture/OSPE station during a cervical cancer screening clinic.",
+    "prompts": [
+      "1. Identify this instrument accurately (full name).",
+      "2. List THREE clinical indications for its use.",
+      "3. Name ONE advantage over Sims' speculum and ONE limitation."
+    ],
+    "answer": "Cusco's Bivalve Self-Retaining Vaginal Speculum. Indications: Visualizing the cervix and vaginal fornices, Pap smear / VIA (Visual Inspection with Acetic Acid) cervical cancer screening, IUCD insertion/removal, taking endocervical/high vaginal swabs, assessing PROM (pooling of liquor). Advantage: Self-retaining (frees both hands, no assistant needed). Limitation: Blades obscure anterior & posterior vaginal walls (cannot inspect VVF/cystocele/rectocele well — use Sims' speculum instead).",
+    "answer_keywords": ["cusco", "bivalve", "speculum", "self-retaining", "pap", "via", "cervix", "iucd", "swab", "sims"],
+    "key_findings": [
+      "Two hinged duckbill blades with a lateral self-retaining thumb-screw lock",
+      "Inserted closed obliquely/vertically, rotated 90° horizontally, opened, and locked to expose the cervix"
+    ],
+    "management_or_significance": "Always explain the procedure, obtain consent, ensure a female chaperone, warm/lubricate sparingly (use water only—avoid jelly during Pap smear/swabs!), and never close blades completely on the cervix while withdrawing.",
+    "nigeria_exam_trap": "For diagnosing Vesicovaginal Fistula (VVF) or uterovaginal prolapse, Sims' speculum (NOT Cusco's) is required because Cusco's anterior/posterior blades cover the vaginal walls!",
+    "differentials": ["Sims' double-bladed duckbill speculum (requires assistant, exposes anterior/posterior walls for VVF/prolapse)", "Auvard weighted speculum"]
+  },
+  {
+    "id": "spot-og-vacuum-extractor",
+    "title": "Labour Ward Instrument — Assisted Vaginal Delivery",
+    "subject": "Obstetrics & Gynaecology",
+    "modality": "instrument",
+    "difficulty": "clinical",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/og-vacuum-extractor.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A term primigravida at full cervical dilatation (10 cm), membranes ruptured, vertex presentation at +2 station (OA position), has maternal exhaustion in the second stage.",
+    "prompts": [
+      "1. Identify this obstetric instrument.",
+      "2. List THREE essential prerequisites before applying it.",
+      "3. State TWO absolute contraindications and TWO fetal complications."
+    ],
+    "answer": "Vacuum Extractor / Ventouse (hand-held Kiwi OmniCup style). Prerequisites: Full cervical dilatation (10 cm), ruptured membranes, engaged vertex presentation (0/5 palpable per abdomen, station >= +2), empty bladder, adequate pelvis (no CPD), analgesia, gestational age >= 34 weeks. Contraindications: Prematurity (<34 weeks — intraventricular haemorrhage risk), Face or Breech presentation, unengaged head / CPD, fetal bleeding diathesis. Fetal complications: Chignon (artificial caput), Cephalhaematoma, Subgaleal haemorrhage (life-threatening!), scalp laceration, retinal haemorrhage.",
+    "answer_keywords": ["vacuum", "ventouse", "kiwi", "full dilatation", "engaged", "34 weeks", "face", "breech", "cephalhaematoma", "subgaleal", "chignon"],
+    "key_findings": [
+      "Suction cup applied over the flexion point (3 cm anterior to posterior fontanelle along sagittal suture)",
+      "Hand pump with colour-coded safe vacuum pressure indicator (0.6–0.8 kg/cm² or 500–600 mmHg)"
+    ],
+    "management_or_significance": "Apply traction ONLY during uterine contractions (max 3 pulls / 15–20 min; abandon after 2–3 cup detachments and proceed to Caesarean section). Compared to forceps, Ventouse causes LESS maternal perineal trauma.",
+    "nigeria_exam_trap": "Subgaleal haemorrhage crosses cranial suture lines and can cause fatal neonatal hypovolaemic shock — always monitor neonates closely after Ventouse delivery!",
+    "differentials": ["Wrigley's / Simpson's Obstetric Forceps (can be used in face presentation or <34 weeks when needed)"]
+  },
+  {
+    "id": "spot-og-molar-snowstorm-usg",
+    "title": "Pelvic Ultrasound — First-Trimester Bleeding & Large-for-Dates Uterus",
+    "subject": "Obstetrics & Gynaecology",
+    "modality": "ct_usg",
+    "difficulty": "hard",
+    "exam_tracks": ["mdcn", "mbbs", "primaries"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final", "primary_wacs"],
+    "image_url": "/spotters/og-molar-snowstorm-usg.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 26-year-old woman with 12 weeks amenorrhoea presents with dark vaginal bleeding, severe hyperemesis gravidarum, BP 150/95 mmHg, and symphysio-fundal height of 20 weeks. Serum β-hCG is >250,000 mIU/mL.",
+    "prompts": [
+      "1. Describe the classic ultrasound appearance and state the diagnosis.",
+      "2. What are the bilateral ovarian findings often associated with this condition?",
+      "3. State the definitive evacuation method and essential post-evacuation follow-up."
+    ],
+    "answer": "'Snowstorm' / 'bunch of grapes' intrauterine echogenic mass with multiple anechoic hydropic vesicles and NO fetus/gestational sac — Complete Hydatidiform Mole (46,XX paternal origin). Associated ovarian finding: Bilateral Theca-Lutein Cysts (due to hyperstimulation by massive β-hCG — regress spontaneously, do NOT surgically excise!). Definitive treatment: Suction Evacuation and Curettage (with blood grouped/cross-matched, IV Oxytocin AFTER evacuation starts, Anti-D if Rh-negative). Follow-up: Serial weekly serum β-hCG until normal, then monthly for 6–12 months + strict reliable contraception (avoid pregnancy during surveillance to detect Gestational Trophoblastic Neoplasia / Choriocarcinoma early).",
+    "answer_keywords": ["snowstorm", "hydatidiform mole", "molar", "grapes", "theca lutein", "suction", "evacuation", "hcg", "contraception", "choriocarcinoma"],
+    "key_findings": [
+      "Heterogeneous echogenic uterine cavity filled with numerous cystic anechoic spaces ('snowstorm' / vesicular pattern)",
+      "Complete absence of fetal parts or amniotic fluid",
+      "Bilateral enlarged multilocular theca-lutein ovarian cysts"
+    ],
+    "management_or_significance": "Pre-eclampsia BEFORE 20 weeks gestation + hyperemesis + uterus larger than dates + very high β-hCG is classic for Complete Hydatidiform Mole. Always perform a baseline Chest X-ray to exclude pulmonary metastases.",
+    "nigeria_exam_trap": "NEVER perform sharp curettage alone or give medical misoprostol/oxytocin BEFORE suction evacuation (risk of uterine perforation and trophoblastic embolization); also NEVER remove theca-lutein cysts unless twisted/ruptured.",
+    "differentials": ["Partial Hydatidiform Mole (triploid 69,XXY with abnormal fetus)", "Missed miscarriage with hydropic degeneration", "Choriocarcinoma"]
+  },
+  {
+    "id": "spot-surg-instrument-chest-tube",
+    "title": "Thoracic Drainage Apparatus — Post-Trauma Pneumothorax",
+    "subject": "Surgery",
+    "modality": "instrument",
+    "difficulty": "clinical",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/underwater-seal-drain.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 28-year-old RTA victim with right-sided pneumothorax (post-needle decompression) requires insertion of the drainage system illustrated.",
+    "prompts": [
+      "1. Identify this apparatus.",
+      "2. Name the exact anatomical site of insertion ('Triangle of Safety') and rib border.",
+      "3. State TWO essential nursing/safety checks to confirm proper functioning."
+    ],
+    "answer": "Closed Thoracostomy Tube connected to an Underwater Seal Drainage (UWSD) bottle. Inserted in the 5th intercostal space, mid-axillary line (Triangle of Safety, immediately ABOVE the superior border of the lower rib to avoid the neurovascular bundle). Safety checks: oscillating fluid column with respiration (tidaling/swinging), air bubbling, glass rod submerged 2–3 cm below sterile saline, bottle always kept below chest level, never clamp a bubbling chest tube.",
+    "answer_keywords": ["underwater seal", "chest tube", "thoracostomy", "5th intercostal", "triangle of safety", "mid-axillary", "swing", "below chest", "upper border"],
+    "key_findings": [
+      "One-way underwater seal tube submerged 2–3 cm beneath sterile saline prevents air re-entry during inspiration",
+      "Triangle of Safety: lateral border of pectoralis major, anterior border of latissimus dorsi, horizontal line at level of nipple (5th ICS)"
+    ],
+    "management_or_significance": "Insert over the SUPERIOR border of the rib to avoid the intercostal neurovascular bundle (VAN) running in the subcostal groove beneath each rib.",
+    "nigeria_exam_trap": "Never raise the UWSD bottle above the patient's chest (causes retrograde fluid siphon into pleural cavity) and never clamp a bubbling chest tube (converts simple pneumothorax into fatal tension pneumothorax).",
+    "differentials": ["Needle thoracostomy (emergency temporary decompression only)", "Pigtail pleural catheter"]
+  },
+  {
+    "id": "spot-inst-foley-catheter",
+    "title": "Ward Clinical Apparatus — Urinary Drainage",
+    "subject": "Surgery",
+    "modality": "instrument",
+    "difficulty": "foundation",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/inst-foley-catheter.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 69-year-old man presents to the A&E with painful inability to pass urine for 14 hours and a tender suprapubic mass dull to percussion.",
+    "prompts": [
+      "1. Identify this instrument (including number of ways and size shown).",
+      "2. What fluid is used to inflate the retention balloon (and why NOT normal saline)?",
+      "3. State ONE absolute contraindication to urethral catheterization in a trauma patient."
+    ],
+    "answer": "Two-Way Foley Self-Retaining Urethral Catheter (Size 16 Fr, orange colour-coded port). Inflate retention balloon with STERILE WATER (10 mL) — NOT normal saline because saline crystals can block the inflation channel and prevent deflation! Absolute trauma contraindication: Suspected urethral injury (blood at external urethral meatus, perineal/butterfly haematoma, high-riding boggy prostate on DRE -> perform Suprapubic Cystostomy instead).",
+    "answer_keywords": ["foley", "catheter", "two-way", "16", "sterile water", "saline", "urethral injury", "blood at meatus", "suprapubic"],
+    "key_findings": [
+      "Self-retaining distal balloon near drainage eyelet + two proximal ports (main urine drainage funnel + colour-coded inflation valve)",
+      "16 Fr (orange valve): 1 French = 0.33 mm outer diameter"
+    ],
+    "management_or_significance": "Also critical in MDCN O&G/Medicine stations for monitoring strict hourly urine output (>=30 mL/hr) during Magnesium Sulfate therapy in eclampsia and during fluid resuscitation of burns/shock.",
+    "nigeria_exam_trap": "Blood at the external urethral meatus in pelvic fracture = NEVER pass a urethral Foley catheter blindly (risk of converting partial urethral tear into complete transection); perform Suprapubic Catheterization!",
+    "differentials": ["Three-way Foley catheter (extra irrigation channel for continuous bladder irrigation in gross haematuria/post-TURP)", "Nelaton plain catheter (no balloon)"]
+  },
+  {
+    "id": "spot-inst-guedel-airway",
+    "title": "Resuscitation Tray Apparatus — Basic Airway Adjunct",
+    "subject": "Surgery",
+    "modality": "instrument",
+    "difficulty": "foundation",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/inst-guedel-airway.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "An unconscious post-ictal patient (GCS 6, absent gag reflex) has noisy snoring respirations caused by the tongue falling back against the posterior pharyngeal wall.",
+    "prompts": [
+      "1. Identify this airway adjunct.",
+      "2. How do you measure the correct size and insert it in an ADULT vs a CHILD?",
+      "3. State ONE major contraindication to its insertion."
+    ],
+    "answer": "Oropharyngeal (Guedel) Airway. Sizing: Measure from central incisors (or corner of mouth) to the angle of the mandible. Insertion: In ADULTS, insert 180° inverted (concave side facing palate) until reaching the soft palate, then rotate 180° into position; in CHILDREN, insert right-way-up (using a tongue depressor) to avoid soft-palate trauma. Contraindication: Conscious or semi-conscious patient with an INTACT GAG REFLEX (provokes vomiting, laryngospasm, and aspiration -> use Nasopharyngeal Airway instead).",
+    "answer_keywords": ["guedel", "oropharyngeal", "angle of mandible", "incisor", "180", "rotate", "gag reflex", "vomiting", "nasopharyngeal"],
+    "key_findings": [
+      "Colour-coded flange + reinforced bite block preventing occlusion by teeth",
+      "Curved pharyngeal body lifting the base of the tongue off the posterior pharyngeal wall"
+    ],
+    "management_or_significance": "Does NOT protect the trachea against aspiration (only a cuffed endotracheal tube provides a definitive airway), but immediately relieves upper-airway tongue obstruction during bag-valve-mask ventilation.",
+    "nigeria_exam_trap": "In children, NEVER do the 180° rotation technique — insert a Guedel airway upright over a tongue depressor to avoid injuring the soft palate and adenoids!",
+    "differentials": ["Nasopharyngeal airway (tolerated with intact gag reflex; contraindicated in basal skull fracture)", "Laryngeal Mask Airway (LMA)"]
+  },
+  {
+    "id": "spot-inst-lp-needle",
+    "title": "Procedure Instrument — CSF Sampling",
+    "subject": "Internal Medicine",
+    "modality": "instrument",
+    "difficulty": "clinical",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/inst-lp-needle.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "This 22G needle with a removable inner stylet is set up on a sterile trolley in a Nigerian medical ward.",
+    "prompts": [
+      "1. Identify this instrument and state the purpose of the inner stylet.",
+      "2. Name the exact vertebral interspace used in adults and the surface landmark used to locate it.",
+      "3. List THREE absolute contraindications to performing this procedure."
+    ],
+    "answer": "Lumbar Puncture / Spinal Needle (Quincke bevel, 22G) with removable stylet (prevents skin/epidermal core plugging the lumen and causing an intraspinal epidermoid tumour, and adds rigidity). Site: L3–L4 or L4–L5 interspace (below termination of spinal cord at L1/L2 conus medullaris), located using Tuffier's / intercristal line joining the highest points of the iliac crests (crosses L4). Contraindications: Raised ICP / papilloedema / focal neurological deficit (risk of tonsillar herniation/coning), local skin infection over puncture site, severe coagulopathy / thrombocytopenia (<50,000), cardiorespiratory instability.",
+    "answer_keywords": ["lumbar puncture", "spinal needle", "stylet", "l3", "l4", "l5", "tuffier", "iliac crest", "raised icp", "papilloedema", "coning", "coagulopathy"],
+    "key_findings": [
+      "Long hollow spinal needle (22G black hub) with sharp Quincke bevel and matched removable inner stylet",
+      "Layers traversed: Skin -> Subcutaneous tissue -> Supraspinous ligament -> Interspinous ligament -> Ligamentum flavum -> Epidural space -> Dura mater -> Arachnoid mater -> Subarachnoid space"
+    ],
+    "management_or_significance": "Always perform fundoscopy (to rule out papilloedema) before LP, and in suspected bacterial meningitis with focal deficits or coma, give IV Ceftriaxone FIRST and obtain head CT before LP.",
+    "nigeria_exam_trap": "Always re-insert the stylet BEFORE withdrawing the LP needle (reduces risk of nerve-root traction and post-LP headache).",
+    "differentials": ["Tuohy epidural needle (curved Huber tip for catheter insertion into epidural space)", "Jamshidi bone marrow trephine needle"]
+  },
+  {
+    "id": "spot-path-burkitt",
+    "title": "Histopathology Slide — Paediatric Jaw Tumour Biopsy",
+    "subject": "Pathology",
+    "modality": "pathology",
+    "difficulty": "clinical",
+    "exam_tracks": ["mbbs", "mdcn", "primaries"],
+    "sub_tracks": ["mbbs_3rd", "mdcn_medical", "primary_wacp", "primary_wacs"],
+    "image_url": "/spotters/burkitt-starry-sky.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 7-year-old boy from Ibadan presents with a rapidly progressive painless maxillary jaw swelling loosening his teeth. H&E histology of the biopsy is shown.",
+    "prompts": [
+      "1. Describe the classic histological pattern shown.",
+      "2. State the diagnosis, viral co-factor, and defining chromosomal translocation.",
+      "3. Name the life-threatening metabolic complication to prevent when starting chemotherapy."
+    ],
+    "answer": "'Starry-sky' appearance (sheets of dark-blue monotonous B-lymphoblasts interspersed with pale tingible-body macrophages) — Endemic (African) Burkitt Lymphoma, linked to Epstein-Barr Virus (EBV) + holoendemic P. falciparum malaria, driven by t(8;14) c-MYC translocation. Metabolic emergency on starting chemotherapy: Tumour Lysis Syndrome (hyperuricaemia, hyperkalaemia, hyperphosphataemia, hypocalcaemia -> prevent with vigorous IV hydration + Allopurinol/Rasburicase).",
+    "answer_keywords": ["starry sky", "starry-sky", "burkitt", "lymphoma", "t(8;14)", "c-myc", "ebv", "macrophage", "tumour lysis", "allopurinol"],
+    "key_findings": [
+      "Monomorphic medium-sized B-lymphoblasts with high mitotic index (dark 'night sky')",
+      "Scattered benign pale tingible-body macrophages ingesting apoptotic debris (bright 'stars')"
+    ],
+    "management_or_significance": "Extremely rapid doubling time (~24h) and dramatic chemosensitivity (Cyclophosphamide-based regimens); hydrate aggressively + Allopurinol before first dose to prevent acute uric acid nephropathy and hyperkalaemic arrest.",
+    "nigeria_exam_trap": "Remember the exact electrolyte quartet of Tumour Lysis Syndrome: HIGH K+, HIGH PO4, HIGH Uric Acid, and LOW Ca2+ (secondary to calcium-phosphate precipitation).",
+    "differentials": ["Diffuse Large B-Cell Lymphoma (DLBCL)", "Acute Lymphoblastic Leukaemia (ALL)"]
+  },
+  {
+    "id": "spot-heme-malaria-ring",
+    "title": "Giemsa Peripheral Blood Film — Febrile Convulsing Child",
+    "subject": "Paediatrics",
+    "modality": "pathology",
+    "difficulty": "foundation",
+    "exam_tracks": ["mdcn", "mbbs", "primaries"],
+    "sub_tracks": ["mdcn_medical", "mbbs_3rd", "mbbs_final", "primary_wacp"],
+    "image_url": "/spotters/heme-malaria-ring.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 4-year-old child (weight 15 kg) presents to a Lagos emergency room with high fever, 2 generalized seizures, and prostration. Inspect this Giemsa-stained thin blood film.",
+    "prompts": [
+      "1. Identify the causative parasite species and list TWO diagnostic morphological features shown.",
+      "2. State the EXACT first-line drug and weight-based dose for this 15 kg child under Nigerian FMOH guidelines.",
+      "3. What immediate bedside test must you check before/during resuscitation?"
+    ],
+    "answer": "Plasmodium falciparum (Severe / Cerebral Malaria) — showing multiple delicate ring-form trophozoites per normocytic RBC (with double 'headphone' chromatin dots), marginal accolé/appliqué forms, and the pathognomonic banana/crescent-shaped gametocyte. Exact FMOH first-line dose for a child <20 kg (15 kg): IV Artesunate 3.0 mg/kg (= 45 mg) at 0, 12, and 24 hours, then once daily until tolerating oral ACT (full 3-day Artemether-Lumefantrine). Immediate bedside test: Random Blood Glucose (rule out severe hypoglycaemia <2.2 mmol/L) + PCV/haematocrit.",
+    "answer_keywords": ["plasmodium falciparum", "falciparum", "malaria", "ring", "gametocyte", "banana", "crescent", "artesunate", "3 mg/kg", "3.0", "glucose", "hypoglycaemia"],
+    "key_findings": [
+      "Multiple delicate ring trophozoites inside single normal-sized erythrocytes (high parasitaemia)",
+      "Double chromatin dots ('headphone' rings) and peripheral accolé (appliqué) forms",
+      "Pathognomonic banana / crescent-shaped P. falciparum gametocyte"
+    ],
+    "management_or_significance": "Children weighing <20 kg MUST receive the HIGHER dose of IV Artesunate (**3.0 mg/kg**, NOT 2.4 mg/kg!) because of lower drug exposure in young children (WHO & FMOH Nigeria guidelines).",
+    "nigeria_exam_trap": "The #1 MDCN Paediatrics dosing trap: Child <20 kg gets **3.0 mg/kg** IV Artesunate (NOT 2.4 mg/kg, which is for >=20 kg & adults!).",
+    "differentials": ["Plasmodium vivax / ovale (enlarged RBCs, Schüffner's dots, amoeboid trophozoites, round gametocytes)", "Babesia microti (Maltese cross tetrads)"]
+  },
+  {
+    "id": "spot-heme-sickle-cell",
+    "title": "Peripheral Blood Film — Recurrent Bone Pain & Anaemia",
+    "subject": "Paediatrics",
+    "modality": "pathology",
+    "difficulty": "foundation",
+    "exam_tracks": ["mdcn", "mbbs", "primaries"],
+    "sub_tracks": ["mdcn_medical", "mbbs_3rd", "mbbs_final", "primary_wacp"],
+    "image_url": "/spotters/heme-sickle-cell.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 14-year-old Nigerian boy with recurrent vaso-occlusive bone pain crises, jaundice, and chronic leg ulcers has Hb 7.2 g/dL and reticulocytosis. Inspect his peripheral blood film.",
+    "prompts": [
+      "1. List THREE morphological erythrocyte abnormalities visible on this smear.",
+      "2. State the diagnosis and the exact amino-acid substitution on the β-globin chain.",
+      "3. What does the purple nuclear inclusion inside the lower-left RBC signify (and which encapsulated organisms must you vaccinate/prophylax against)?"
+    ],
+    "answer": "Sickle Cell Anaemia (HbSS) — showing irreversible sickled cells (drepanocytes), Target cells (codocytes), and a Howell-Jolly body. Genetic mutation: Point mutation replacing Glutamic acid with Valine at position 6 of the β-globin chain (Glu6Val). Howell-Jolly body signifies functional asplenia / autosplenectomy -> high risk of overwhelming sepsis from encapsulated organisms (Streptococcus pneumoniae, Haemophilus influenzae type b, Neisseria meningitidis, Salmonella osteomyelitis) -> require oral Penicillin V prophylaxis & pneumococcal/meningococcal vaccination.",
+    "answer_keywords": ["sickle", "drepanocyte", "target cell", "howell-jolly", "valine", "glutamic", "asplenia", "autosplenectomy", "penicillin", "pneumococcus", "salmonella"],
+    "key_findings": [
+      "Crescent / boat-shaped irreversible sickled RBCs (drepanocytes)",
+      "Bullseye Target cells (codocytes)",
+      "Dark-purple basophilic nuclear remnant (Howell-Jolly body) proving functional hyposplenism/autosplenectomy"
+    ],
+    "management_or_significance": "Routine Nigerian SCD clinic care: Daily Folic acid, Malaria prophylaxis (Proguanil), Penicillin V (in under-5s), Pneumococcal vaccination, Hydroxyurea (raises HbF), and urgent hydration/analgesia/oxygen in crises.",
+    "nigeria_exam_trap": "In Nigerian SCD children, Salmonella spp. (NOT Staph. aureus alone!) is the classic causative organism of acute osteomyelitis!",
+    "differentials": ["HbSC disease (abundant target cells + boat-shaped SC crystals)", "β-Thalassaemia major (microcytic hypochromic, target cells, nucleated RBCs)"]
+  },
+  {
+    "id": "spot-micro-afb-zn",
+    "title": "Ziehl-Neelsen Sputum Smear — Acid-Fast Microscopy",
+    "subject": "Pathology",
+    "modality": "microbiology",
+    "difficulty": "foundation",
+    "exam_tracks": ["mdcn", "mbbs", "primaries"],
+    "sub_tracks": ["mdcn_medical", "mbbs_3rd", "primary_wacp"],
+    "image_url": "/spotters/micro-afb-zn.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "Sputum from a 45-year-old patient with chronic cough and fever is stained with hot carbol fuchsin, decolorized with acid-alcohol, and counterstained with methylene blue.",
+    "prompts": [
+      "1. Identify the stain, the organisms visible, and why they retain the red/pink dye.",
+      "2. State the primary diagnosis and the Nigerian molecular test used to screen for Rifampicin resistance.",
+      "3. Name the FOUR drugs in the intensive phase of treatment."
+    ],
+    "answer": "Ziehl-Neelsen (ZN) Acid-Fast Stain showing bright red/pink slender beaded Acid-Fast Bacilli (Mycobacterium tuberculosis) against a blue background. They resist acid-alcohol decolorization due to abundant MYCOLIC ACIDS in their waxy cell wall. Nigerian molecular test for Rifampicin resistance (rpoB gene): GeneXpert MTB/RIF. Intensive phase (2 months): Rifampicin, Isoniazid, Pyrazinamide, and Ethambutol (RHZE).",
+    "answer_keywords": ["ziehl", "acid-fast", "afb", "mycobacterium", "tuberculosis", "mycolic", "genexpert", "rifampicin", "isoniazid", "pyrazinamide", "ethambutol"],
+    "key_findings": [
+      "Slender, slightly curved bright red/magenta beaded rods (Acid-Fast Bacilli) against methylene-blue counterstained background",
+      "Characteristic cording / V-shaped pairs"
+    ],
+    "management_or_significance": "Under Nigerian NTBLCP guidelines, sputum smear microscopy requires ~5,000–10,000 bacilli/mL and can miss paucibacillary HIV-TB; therefore GeneXpert MTB/RIF is first-line wherever available.",
+    "nigeria_exam_trap": "Remember the side effects of RHZE for MDCN: Rifampicin (orange-red secretions, potent CYP450 inducer), Isoniazid (peripheral neuropathy — give B6), Pyrazinamide (hyperuricaemia/gout, hepatotoxicity), Ethambutol (optic neuritis/red-green colour blindness — remember 'E for Eye').",
+    "differentials": ["Mycobacterium leprae (slit-skin smear, globi in lepromatous leprosy)", "Nocardia spp. (weakly/partially acid-fast branching filaments)"]
+  },
+  {
+    "id": "spot-micro-gram-diplococci",
+    "title": "CSF Gram Stain — Northern Nigeria Meningitis Belt Outbreak",
+    "subject": "Internal Medicine",
+    "modality": "microbiology",
+    "difficulty": "clinical",
+    "exam_tracks": ["mdcn", "mbbs", "primaries"],
+    "sub_tracks": ["mdcn_medical", "mbbs_3rd", "mbbs_final", "primary_wacp"],
+    "image_url": "/spotters/micro-gram-diplococci.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "During the March Harmattan dry season in Sokoto, a 16-year-old boarding school student presents with sudden high fever, severe headache, neck stiffness, positive Kernig's sign, and purpuric rash. Turbid CSF Gram stain is shown.",
+    "prompts": [
+      "1. Describe the microscopic findings and identify the exact organism.",
+      "2. State the first-line NCDC empirical IV antibiotic treatment.",
+      "3. What chemoprophylaxis is given to close household/dormitory contacts AND what public health action is mandatory?"
+    ],
+    "answer": "Gram-negative (pink/red) kidney-bean-shaped intracellular diplococci inside polymorphonuclear neutrophils (PMNs) — Neisseria meningitidis (Epidemic Cerebrospinal Meningitis / CSM). First-line NCDC empirical treatment: IV Ceftriaxone 2 g 12-hourly (children: 100 mg/kg/day) for 5–7 days (+ isolation/resuscitation). Close contact chemoprophylaxis: Single oral dose of Ciprofloxacin 500 mg (or Rifampicin / IM Ceftriaxone in pregnancy/children). Mandatory public health action: Immediate notification to the LGA Disease Surveillance & Notification Officer (DSNO / NCDC IDSR) as an epidemic-prone disease!",
+    "answer_keywords": ["neisseria meningitidis", "meningococcus", "gram-negative", "diplococci", "intracellular", "ceftriaxone", "ciprofloxacin", "prophylaxis", "ncdc", "notify", "dsno"],
+    "key_findings": [
+      "Abundant polymorphonuclear neutrophils (purulent bacterial meningitis)",
+      "Paired pink/red kidney-bean-shaped Gram-negative diplococci both inside PMNs and extracellularly"
+    ],
+    "management_or_significance": "Northern Nigeria lies within the African Meningitis Belt (epidemic waves peak Jan–May during hot, dusty Harmattan winds). Serogroup C and A/W/X outbreaks require rapid NCDC notification and reactive Men5CV/conjugate vaccination.",
+    "nigeria_exam_trap": "Never forget TWO NCDC public-health marks: (1) Single-dose oral Ciprofloxacin 500 mg prophylaxis for close contacts (use IM Ceftriaxone in pregnant contacts), and (2) Immediate IDSR notification to the LGA DSNO/NCDC!",
+    "differentials": ["Streptococcus pneumoniae (Gram-POSITIVE lancet-shaped diplococci)", "Haemophilus influenzae (small Gram-negative coccobacilli)"]
+  },
+  {
+    "id": "spot-paeds-muac-sam",
+    "title": "Paediatric Anthropometry — Mid-Upper Arm Circumference (MUAC)",
+    "subject": "Paediatrics",
+    "modality": "paeds_clinical",
+    "difficulty": "foundation",
+    "exam_tracks": ["mdcn", "mbbs"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final"],
+    "image_url": "/spotters/paeds-muac-sam.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 16-month-old child presents to a primary health centre with poor appetite, bilateral pitting pedal oedema, sparse hair, and this MUAC tape reading of 10.6 cm.",
+    "prompts": [
+      "1. Interpret this MUAC reading (give exact cutoff thresholds for Red, Yellow, and Green zones).",
+      "2. State the clinical diagnosis and whether inpatient stabilization or outpatient RUTF is indicated here.",
+      "3. Name TWO routine interventions that are CONTRAINDICATED during the initial stabilization phase (first 48 hours)."
+    ],
+    "answer": "MUAC 10.6 cm is in the RED zone (<11.5 cm = Severe Acute Malnutrition [SAM]; Yellow 11.5–12.5 cm = Moderate Acute Malnutrition [MAM]; Green >=12.5 cm = Normal). Diagnosis: Complicated Severe Acute Malnutrition (Oedematous SAM / Marasmic-Kwashiorkor) — requires INPATIENT stabilization (because of poor appetite + bilateral oedema). Contraindicated in Phase 1 (first 48h): (1) Oral Iron supplementation (promotes free-radical oxidative damage & bacterial sepsis — delay until Phase 2 rehabilitation!), (2) Routine IV fluid boluses (causes fatal fluid overload/heart failure unless in true shock -> use oral ReSoMal), and (3) Frusemide/loop diuretics for nutritional oedema.",
+    "answer_keywords": ["sam", "severe acute malnutrition", "11.5", "12.5", "kwashiorkor", "inpatient", "f-75", "iron", "resomal", "iv bolus", "diuretic", "frusemide"],
+    "key_findings": [
+      "MUAC reading 10.6 cm clearly inside RED zone (<11.5 cm threshold for ages 6–59 months)",
+      "Combined with bilateral pitting pedal oedema and poor appetite (failed appetite test) -> Complicated SAM"
+    ],
+    "management_or_significance": "WHO/FMOH 10 Steps of SAM Management: Treat/prevent hypoglycaemia (10% dextrose), hypothermia, dehydration (ReSoMal), electrolytes (K+/Mg2+), infection (broad-spectrum antibiotics even without fever!), cautious 2-hourly F-75 starter feeds (75 kcal/100 mL), then transition to F-100 / RUTF + Iron ONLY in Rehabilitation phase.",
+    "nigeria_exam_trap": "Giving oral Iron, IV Normal Saline boluses (without shock), or IV Frusemide in the first 48 hours of SAM is one of the MOST tested lethal pitfalls in MDCN & Final MB Paediatrics!",
+    "differentials": ["Uncomplicated SAM (good appetite, no medical complications/oedema -> Outpatient Therapeutic Programme with RUTF)", "Nephrotic syndrome (heavy proteinuria, facial puffiness)"]
+  },
+  {
+    "id": "spot-oph-papilloedema",
+    "title": "Direct Ophthalmoscopy — Morning Headache & Projectile Vomiting",
+    "subject": "Internal Medicine",
+    "modality": "paeds_clinical",
+    "difficulty": "hard",
+    "exam_tracks": ["mdcn", "mbbs", "primaries"],
+    "sub_tracks": ["mdcn_medical", "mbbs_final", "primary_wacp"],
+    "image_url": "/spotters/oph-papilloedema.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "A 38-year-old woman presents with 4 weeks of worsening early-morning headaches aggravated by coughing, projectile vomiting, and transient visual obscurations. Both fundi show identical findings.",
+    "prompts": [
+      "1. State the fundoscopic diagnosis and list THREE visible retinal/optic disc features.",
+      "2. What is the underlying pathophysiological cause?",
+      "3. Which diagnostic investigation MUST be done FIRST, and which bedside procedure is STRICTLY CONTRAINDICATED beforehand?"
+    ],
+    "answer": "Bilateral Papilloedema (Grade 4 optic disc swelling) — blurred elevated hyperaemic optic disc margins with obliteration of the physiological cup, engorged tortuous retinal veins (absent spontaneous venous pulsations), and peripapillary flame-shaped haemorrhages/cotton-wool spots. Underlying cause: Raised Intracranial Pressure (space-occupying lesion/brain tumour, hydrocephalus, cerebral venous sinus thrombosis, malignant hypertension, idiopathic intracranial hypertension). Mandatory FIRST test: Urgent Brain CT/MRI. Strictly CONTRAINDICATED beforehand: Lumbar Puncture (risk of fatal transtentorial/tonsillar herniation = coning!).",
+    "answer_keywords": ["papilloedema", "papilledema", "blurred", "optic disc", "raised icp", "intracranial pressure", "ct", "mri", "lumbar puncture", "contraindicated", "herniation", "coning"],
+    "key_findings": [
+      "Swollen, hyperaemic optic disc with blurred/elevated margins and loss of physiological cup",
+      "Engorged, tortuous retinal veins dipping over the swollen disc edge",
+      "Peripapillary flame-shaped haemorrhages and exudates"
+    ],
+    "management_or_significance": "Check blood pressure immediately (exclude Grade IV Hypertensive Retinopathy / Malignant Hypertension) and obtain urgent neuroimaging before any CSF tap.",
+    "nigeria_exam_trap": "Performing a Lumbar Puncture without first inspecting the fundi (or doing Brain CT when papilloedema is present) is a classic critical-safety failure causing fatal coning!",
+    "differentials": ["Optic Neuritis / Papillitis (usually UNILATERAL with acute severe visual loss, pain on eye movement, and RAPD)", "Malignant Hypertensive Retinopathy (Keith-Wagener Grade IV — check BP!)"]
+  },
+  {
+    "id": "spot-anat-brachial-plexus",
+    "title": "2nd MB Anatomy Steeplechase — Brachial Plexus & Pinned Site 'X'",
+    "subject": "Anatomy",
+    "modality": "anatomy_spotter",
+    "difficulty": "foundation",
+    "exam_tracks": ["mbbs", "primaries", "mdcn"],
+    "sub_tracks": ["mbbs_2nd", "primary_wacs", "primary_npmcn", "mdcn_medical"],
+    "image_url": "/spotters/brachial-plexus-diagram.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "Inspect the pinned site labeled 'X' on the upper trunk (C5–C6 junction) of the brachial plexus.",
+    "prompts": [
+      "1. Identify structure 'X' and list the nerves meeting at this point.",
+      "2. Name the clinical palsy resulting from traction injury at 'X' and describe the classic limb posture."
+    ],
+    "answer": "Erb's Point (Upper Trunk C5–C6 junction where 6 nerves meet: C5 root, C6 root, suprascapular nerve, nerve to subclavius, anterior & posterior divisions of upper trunk). Injury causes Erb-Duchenne Palsy — 'Waiter's Tip' (Policeman's Tip) deformity: arm adducted and medially rotated, elbow extended, forearm pronated, wrist flexed.",
+    "answer_keywords": ["erb", "upper trunk", "c5", "c6", "waiter", "policeman", "adducted", "medially rotated", "pronated"],
+    "key_findings": [
+      "Six nerves converge at Erb's point on the upper trunk (C5, C6, suprascapular, nerve to subclavius, anterior & posterior divisions)",
+      "Loss of deltoid/supraspinatus (abduction), infraspinatus/teres minor (lateral rotation), and biceps/brachialis (flexion/supination)"
+    ],
+    "management_or_significance": "Occurs after shoulder dystocia during difficult vaginal delivery or motorcycle fall separating head from shoulder. Contrast with Klumpke's palsy (C8–T1 lower trunk -> total claw hand + Horner's syndrome).",
+    "nigeria_exam_trap": "In 2nd MB Anatomy Steeplechase, examiners expect ALL 6 nerves meeting at Erb's point AND the exact anatomical posture of 'Waiter's tip'!",
+    "differentials": ["Klumpke's Palsy (C8–T1 lower trunk -> claw hand + Horner's)", "Radial Nerve Palsy (spiral groove -> wrist drop)"]
+  },
+  {
+    "id": "spot-anat-circle-of-willis",
+    "title": "Anatomy / Primaries Steeplechase — Base of Brain Arterial Circle",
+    "subject": "Anatomy",
+    "modality": "anatomy_spotter",
+    "difficulty": "hard",
+    "exam_tracks": ["mbbs", "primaries", "mdcn"],
+    "sub_tracks": ["mbbs_2nd", "primary_wacs", "primary_wacp", "primary_npmcn", "mdcn_medical"],
+    "image_url": "/spotters/anat-circle-of-willis.svg",
+    "time_limit_sec": 60,
+    "clinical_stem": "Inspect the arterial anastomotic polygon at the base of the brain showing yellow pin 'X' and blue pin 'Y'.",
+    "prompts": [
+      "1. Identify structure 'X' and state its major clinical neurosurgical significance.",
+      "2. Identify structure 'Y' and state the classic neurological deficit when its left branch is occluded.",
+      "3. Name the artery whose aneurysm classically causes an isolated painful CN III (oculomotor) palsy."
+    ],
+    "answer": "Pin 'X': Anterior Communicating Artery (AComA) — the SINGLE MOST COMMON site of saccular ('berry') aneurysms causing spontaneous Subarachnoid Haemorrhage (SAH; thunderclap headache, xanthochromia). Pin 'Y': Middle Cerebral Artery (MCA) — left (dominant) occlusion causes contralateral face & upper-limb > lower-limb hemiparesis/sensory loss, Broca's/Wernicke's aphasia, and homonymous hemianopia. Artery causing isolated painful CN III palsy ('down-and-out' eye, ptosis, blown pupil): Posterior Communicating Artery (PComA) aneurysm.",
+    "answer_keywords": ["anterior communicating", "acoma", "berry aneurysm", "subarachnoid", "middle cerebral", "mca", "aphasia", "posterior communicating", "pcoma", "oculomotor", "cn iii"],
+    "key_findings": [
+      "Circle of Willis connects internal carotid and vertebrobasilar systems around the optic chiasm and pituitary stalk",
+      "Pin X = Anterior Communicating Artery connecting left & right ACAs; Pin Y = Middle Cerebral Artery (largest terminal ICA branch)"
+    ],
+    "management_or_significance": "Classic WACS/WACP Primaries & 2nd MB Neuroanatomy staple: Berry aneurysms are associated with Adult Polycystic Kidney Disease (ADPKD), Ehlers-Danlos, and Coarctation of the Aorta; give oral Nimodipine in SAH to prevent delayed cerebral vasospasm.",
+    "nigeria_exam_trap": "Surgical CN III palsy (PComA aneurysm) INVOLVES the pupil (blown dilated pupil because outer parasympathetic fibres are compressed first), whereas Medical CN III palsy (diabetes/hypertension) SPARES the pupil!",
+    "differentials": ["Anterior Cerebral Artery stroke (contralateral LEG > arm weakness + urinary incontinence)", "Posterior Cerebral Artery stroke (contralateral homonymous hemianopia with macular sparing)"]
+  }
+]

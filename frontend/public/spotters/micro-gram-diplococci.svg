@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440">
+  <defs>
+    <radialGradient id="fov" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="86%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#fed7aa"/>
+    </radialGradient>
+    <clipPath id="circleClip"><circle cx="320" cy="230" r="180"/></clipPath>
+  </defs>
+  <rect width="640" height="440" fill="#0f172a"/>
+  <text x="18" y="26" font-family="monospace" font-size="13" font-weight="bold" fill="#cbd5e1">CSF GRAM STAIN (100x)  |  NORTHERN NIGERIA DRY-SEASON FEVER &amp; NECK STIFFNESS</text>
+  <circle cx="320" cy="230" r="184" fill="#1e293b" stroke="#475569" stroke-width="4"/>
+  <circle cx="320" cy="230" r="180" fill="url(#fov)"/>
+  <g clip-path="url(#circleClip)">
+    
+  <!-- Large Polymorphonuclear Neutrophils (PMNs) with pink cytoplasm & dark purple multi-lobed nuclei -->
+  <g>
+    <!-- PMN 1 (center) -->
+    <circle cx="315" cy="225" r="64" fill="#fecdd3" stroke="#fb7185" stroke-width="2" opacity="0.8"/>
+    <path d="M 278 205 Q 295 178 320 198 Q 342 182 355 208 Q 345 235 322 225 Q 305 248 282 228 Z" fill="#6b21a8" opacity="0.82"/>
+    <!-- Intracellular pink-red kidney-bean DIPLOCOCCI inside PMN 1 -->
+    <g fill="#e11d48">
+      <ellipse cx="322" cy="252" rx="5.5" ry="3.5"/><ellipse cx="332" cy="254" rx="5.5" ry="3.5"/>
+      <ellipse cx="292" cy="254" rx="5.5" ry="3.5"/><ellipse cx="302" cy="256" rx="5.5" ry="3.5"/>
+      <ellipse cx="348" cy="236" rx="5.5" ry="3.5"/><ellipse cx="358" cy="238" rx="5.5" ry="3.5"/>
+    </g>
+
+    <!-- PMN 2 (upper left) -->
+    <circle cx="215" cy="160" r="46" fill="#fecdd3" stroke="#fb7185" stroke-width="2" opacity="0.78"/>
+    <path d="M 190 150 Q 208 130 228 148 Q 240 165 222 175 Q 198 175 190 150 Z" fill="#6b21a8" opacity="0.8"/>
+    <g fill="#e11d48">
+      <ellipse cx="222" cy="186" rx="5" ry="3.2"/><ellipse cx="231" cy="188" rx="5" ry="3.2"/>
+    </g>
+
+    <!-- PMN 3 (lower right) -->
+    <circle cx="415" cy="295" r="52" fill="#fecdd3" stroke="#fb7185" stroke-width="2" opacity="0.78"/>
+    <path d="M 386 284 Q 408 265 432 280 Q 445 302 422 315 Q 395 312 386 284 Z" fill="#6b21a8" opacity="0.8"/>
+    <g fill="#e11d48">
+      <ellipse cx="408" cy="326" rx="5" ry="3.2"/><ellipse cx="418" cy="328" rx="5" ry="3.2"/>
+      <ellipse cx="436" cy="272" rx="5" ry="3.2"/><ellipse cx="445" cy="274" rx="5" ry="3.2"/>
+    </g>
+    <!-- Few extracellular diplococci -->
+    <g fill="#e11d48">
+      <ellipse cx="402" cy="175" rx="5" ry="3.2"/><ellipse cx="411" cy="177" rx="5" ry="3.2"/>
+      <ellipse cx="242" cy="312" rx="5" ry="3.2"/><ellipse cx="251" cy="314" rx="5" ry="3.2"/>
+    </g>
+  </g>
+        
+  </g>
+</svg>

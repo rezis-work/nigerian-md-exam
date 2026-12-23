@@ -1,0 +1,23 @@
+# Secrets & local env
+backend/.env
+frontend/.env.local
+.env
+.env.*
+!.env.example
+!backend/.env.example
+
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+qdrant_local_data/
+*.db
+
+# Node / Next.js / Vercel
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+.vercel/
+frontend/.vercel/
+.DS_Store

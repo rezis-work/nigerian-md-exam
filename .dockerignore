@@ -1,0 +1,13 @@
+.git
+.gitignore
+frontend
+backend/.venv
+backend/.env
+backend/.pytest_cache
+backend/**/__pycache__
+**/*.pyc
+*.env
+qdrant_local_data
+data/eval
+*.db
+.DS_Store

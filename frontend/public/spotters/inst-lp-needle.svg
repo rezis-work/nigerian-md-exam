@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="40%" stop-color="#cbd5e1"/>
+      <stop offset="75%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="latex" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="400" fill="#f1f5f9"/>
+  <rect x="16" y="42" width="728" height="340" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="20" y="28" font-family="monospace" font-size="13" font-weight="bold" fill="#334155">DIAGNOSTIC PROCEDURE INSTRUMENT  |  22G (BLACK HUB) WITH REMOVABLE STYLET</text>
+  
+  <!-- Translucent hub -->
+  <path d="M 105 160 L 185 172 L 185 212 L 105 224 Z" fill="#1e293b" stroke="#0f172a" stroke-width="2.5"/>
+  <rect x="85" y="172" width="22" height="40" rx="4" fill="#334155" stroke="#0f172a" stroke-width="2"/>
+  <!-- Long hollow metallic shaft (90 mm) -->
+  <rect x="185" y="187" width="435" height="10" fill="url(#metal)" stroke="#475569" stroke-width="1.6"/>
+  <!-- Sharp bevel tip -->
+  <polygon points="620,187 652,197 620,197" fill="#cbd5e1" stroke="#334155" stroke-width="1.6"/>
+  <!-- Partially withdrawn inner stylet shown below for clarity -->
+  <rect x="135" y="274" width="32" height="24" rx="4" fill="#0f172a"/>
+  <line x1="167" y1="286" x2="625" y2="286" stroke="#64748b" stroke-width="4" stroke-linecap="round"/>
+  <text x="110" y="142" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Needle Hub (22G)</text>
+  <text x="565" y="172" font-family="sans-serif" font-size="12" font-weight="bold" fill="#1e293b">Quincke Bevel</text>
+  <text x="235" y="324" font-family="sans-serif" font-size="12" font-weight="bold" fill="#475569">Removable Inner Stylet (prevents epidermal plug / epidermoid tumour)</text>
+        
+</svg>

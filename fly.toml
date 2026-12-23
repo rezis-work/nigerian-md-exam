@@ -1,0 +1,40 @@
+app = "nigerian-md-api"
+primary_region = "lhr"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  APP_ENV = "production"
+  QDRANT_MODE = "remote"
+  QDRANT_URL = "http://nigerian-md-qdrant.internal:6333"
+  CORS_ORIGINS = "https://nigerian-md.vercel.app,http://localhost:3005"
+  AI_PROVIDER = "openai"
+  OPENAI_SOL_MODEL = "gpt-6.2-sol-healthcare"
+  OPENAI_LUNA_MODEL = "gpt-6-luna-healthcare"
+  OPENAI_CHAT_MODEL = "gpt-6-luna-healthcare"
+  OPENAI_EMBED_MODEL = "text-embedding-3-small"
+  LANGCHAIN_TRACING_V2 = "true"
+  LANGCHAIN_ENDPOINT = "https://eu.api.smith.langchain.com"
+  LANGSMITH_ENDPOINT = "https://eu.api.smith.langchain.com"
+  LANGCHAIN_PROJECT = "medprep-ng-prod"
+
+[http_service]
+  internal_port = 8000
+  force_https = true
+  auto_stop_machines = "off"
+  auto_start_machines = true
+  min_machines_running = 1
+  processes = ["app"]
+
+  [[http_service.checks]]
+    grace_period = "45s"
+    interval = "30s"
+    method = "GET"
+    timeout = "10s"
+    path = "/health"
+
+[[vm]]
+  memory = "1gb"
+  cpu_kind = "shared"
+  cpus = 1

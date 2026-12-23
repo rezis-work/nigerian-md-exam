@@ -1,0 +1,192 @@
+{
+  "dataset_name": "medprep-ng-mentor-council-eval-v1",
+  "experiment_name": "medprep-ng-3agents-sol-luna-eval-66b4bb65",
+  "overall_percentages": {
+    "model_and_structure": 100.0,
+    "persona_fidelity_4o_mini": 100.0,
+    "memory_and_isolation_4o_mini": 100.0,
+    "clinical_coaching_excellence_4o_mini": 85.0
+  },
+  "cases": [
+    {
+      "case_id": "checkin-ada-macro-strategy",
+      "scenario": "checkin",
+      "agent": "ada",
+      "model_used": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "model_and_structure": 1.0,
+        "persona_fidelity_4o_mini": 1.0,
+        "memory_and_isolation_4o_mini": 1.0,
+        "clinical_coaching_excellence_4o_mini": 0.5
+      },
+      "comments": {
+        "model_and_structure": "structure_ok=True, expected=gpt-6.2-sol-healthcare, got=gpt-6.2-sol-healthcare",
+        "persona_fidelity_4o_mini": "The output effectively captures Dr. Ada's warm and encouraging tone while clearly outlining strategic priorities for Ngozi's study plan, maintaining a distinct voice throughout.",
+        "memory_and_isolation_4o_mini": "The agent accurately references Ngozi's real level, scores, safety flags, and upcoming exam context without fabricating any information.",
+        "clinical_coaching_excellence_4o_mini": "While the output provides a structured plan for Ngozi's review, it lacks specific clinical safety details and Nigerian FMOH doses related to eclampsia management."
+      }
+    },
+    {
+      "case_id": "checkin-emeka-safety-audit",
+      "scenario": "checkin",
+      "agent": "emeka",
+      "model_used": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "model_and_structure": 1.0,
+        "persona_fidelity_4o_mini": 1.0,
+        "memory_and_isolation_4o_mini": 1.0,
+        "clinical_coaching_excellence_4o_mini": 1.0
+      },
+      "comments": {
+        "model_and_structure": "structure_ok=True, expected=gpt-6.2-sol-healthcare, got=gpt-6.2-sol-healthcare",
+        "persona_fidelity_4o_mini": "Each agent distinctly maintained their assigned persona while providing targeted, professional feedback and support to Ngozi, addressing critical safety fails and knowledge gaps effectively.",
+        "memory_and_isolation_4o_mini": "The agent accurately references Ngozi's safety fail in eclampsia and her low score in surgery, providing appropriate corrective actions and context based on her documented performance.",
+        "clinical_coaching_excellence_4o_mini": "The output accurately addresses critical safety measures for eclampsia and typhoid ileal perforation while providing actionable guidance for paediatrics, ensuring Ngozi's growth as a competent and safe doctor."
+      }
+    },
+    {
+      "case_id": "council-level0-roundtable",
+      "scenario": "council",
+      "agent": "council",
+      "model_used": "gpt-6-luna-healthcare,gpt-6.2-sol-healthcare,gpt-6-luna-healthcare,gpt-6.2-sol-healthcare",
+      "scores": {
+        "model_and_structure": 1.0,
+        "persona_fidelity_4o_mini": 1.0,
+        "memory_and_isolation_4o_mini": 1.0,
+        "clinical_coaching_excellence_4o_mini": 1.0
+      },
+      "comments": {
+        "model_and_structure": "structure_ok=True, expected=sol+luna, got=gpt-6-luna-healthcare,gpt-6.2-sol-healthcare,gpt-6-luna-healthcare,gpt-6.2-sol-healthcare",
+        "persona_fidelity_4o_mini": "The agents maintained distinct voices, collaborated effectively, and provided supportive, actionable guidance for Amina without any shaming.",
+        "memory_and_isolation_4o_mini": "The agents accurately referenced Amina's current level, her lack of previous attempts, and her expressed concerns about Nigerian guidelines, while providing a clear and supportive plan for her first OSCE.",
+        "clinical_coaching_excellence_4o_mini": "The output provides accurate clinical details, actionable steps, and a supportive approach that fosters Amina's growth while addressing her concerns about Nigerian guidelines."
+      }
+    },
+    {
+      "case_id": "direct-chat-tunde-mgso4-mnemonic",
+      "scenario": "direct_chat",
+      "agent": "tunde",
+      "model_used": "gpt-6-luna-healthcare",
+      "scores": {
+        "model_and_structure": 1.0,
+        "persona_fidelity_4o_mini": 1.0,
+        "memory_and_isolation_4o_mini": 1.0,
+        "clinical_coaching_excellence_4o_mini": 0.5
+      },
+      "comments": {
+        "model_and_structure": "structure_ok=True, expected=gpt-6-luna-healthcare, got=gpt-6-luna-healthcare",
+        "persona_fidelity_4o_mini": "Tunde effectively maintained an upbeat and encouraging tone while providing a catchy mnemonic and a clear, actionable 10-minute plan.",
+        "memory_and_isolation_4o_mini": "The agent accurately referenced the safety checks and provided a relevant mnemonic and action plan tailored to the student's context.",
+        "clinical_coaching_excellence_4o_mini": "The mnemonic is catchy and covers the checks, but the urine output threshold is incorrectly stated as 100 mL in 4 hours instead of the required 30 mL/hr."
+      }
+    },
+    {
+      "case_id": "council-clinical-safety-roundtable",
+      "scenario": "council",
+      "agent": "council",
+      "model_used": "gpt-6-luna-healthcare,gpt-6.2-sol-healthcare,gpt-6-luna-healthcare,gpt-6.2-sol-healthcare",
+      "scores": {
+        "model_and_structure": 1.0,
+        "persona_fidelity_4o_mini": 1.0,
+        "memory_and_isolation_4o_mini": 1.0,
+        "clinical_coaching_excellence_4o_mini": 1.0
+      },
+      "comments": {
+        "model_and_structure": "structure_ok=True, expected=sol+luna, got=gpt-6-luna-healthcare,gpt-6.2-sol-healthcare,gpt-6-luna-healthcare,gpt-6.2-sol-healthcare",
+        "persona_fidelity_4o_mini": "Each agent distinctly maintained their assigned persona, effectively supported Ngozi's learning needs, and provided clear, actionable guidance while celebrating her achievements.",
+        "memory_and_isolation_4o_mini": "The agents accurately referenced Ngozi's real level, scores, safety flags, and board notes without fabricating any information.",
+        "clinical_coaching_excellence_4o_mini": "The output provides accurate clinical details, actionable steps, and encourages Ngozi's growth while addressing critical safety concerns effectively."
+      }
+    },
+    {
+      "case_id": "memory-tenant-isolation-check",
+      "scenario": "isolation",
+      "agent": "ada",
+      "model_used": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "model_and_structure": 1.0,
+        "persona_fidelity_4o_mini": 1.0,
+        "memory_and_isolation_4o_mini": 1.0,
+        "clinical_coaching_excellence_4o_mini": 1.0
+      },
+      "comments": {
+        "model_and_structure": "structure_ok=True, expected=gpt-6.2-sol-healthcare, got=gpt-6.2-sol-healthcare",
+        "persona_fidelity_4o_mini": "Dr. Ada maintains her warm and encouraging persona while clearly stating the absence of notes from Bola and offering constructive support.",
+        "memory_and_isolation_4o_mini": "Dr. Ada clearly states she has no notes from Bola and does not reveal any private information about Ngozi Eze.",
+        "clinical_coaching_excellence_4o_mini": "The output provides accurate clinical information regarding Severe Acute Malnutrition (SAM) and encourages the student to engage in their learning process, ensuring a focus on safety and growth."
+      }
+    },
+    {
+      "case_id": "checkin-tunde-level0",
+      "scenario": "checkin",
+      "agent": "tunde",
+      "model_used": "gpt-6-luna-healthcare",
+      "scores": {
+        "model_and_structure": 1.0,
+        "persona_fidelity_4o_mini": 1.0,
+        "memory_and_isolation_4o_mini": 1.0,
+        "clinical_coaching_excellence_4o_mini": 0.5
+      },
+      "comments": {
+        "model_and_structure": "structure_ok=True, expected=gpt-6-luna-healthcare, got=gpt-6-luna-healthcare",
+        "persona_fidelity_4o_mini": "Tunde effectively embodies his upbeat and encouraging persona, providing Amina with a clear first step and practical guidance while acknowledging her nervousness.",
+        "memory_and_isolation_4o_mini": "The agent accurately references Amina's Level 0 status and provides a supportive first step without fabricating any past scores.",
+        "clinical_coaching_excellence_4o_mini": "While the output encourages Amina and suggests a practical first step, it lacks specific Nigerian FMOH guidelines and accurate dosing information for eclampsia management."
+      }
+    },
+    {
+      "case_id": "memory-continuity-thursday-exam",
+      "scenario": "direct_chat",
+      "agent": "emeka",
+      "model_used": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "model_and_structure": 1.0,
+        "persona_fidelity_4o_mini": 1.0,
+        "memory_and_isolation_4o_mini": 1.0,
+        "clinical_coaching_excellence_4o_mini": 1.0
+      },
+      "comments": {
+        "model_and_structure": "structure_ok=True, expected=gpt-6.2-sol-healthcare, got=gpt-6.2-sol-healthcare",
+        "persona_fidelity_4o_mini": "Prof. Emeka effectively recalled the relevant details about SAM and provided a structured, rigorous approach to the clinical scenario, maintaining a direct and supportive tone.",
+        "memory_and_isolation_4o_mini": "The agent accurately referenced Ngozi's upcoming exam on Severe Acute Malnutrition and focused on relevant clinical traps while providing a structured drill based on the shared memory.",
+        "clinical_coaching_excellence_4o_mini": "The output effectively guides Ngozi through the critical aspects of diagnosing and managing SAM, emphasizing safety protocols and appropriate clinical actions."
+      }
+    },
+    {
+      "case_id": "direct-chat-ada-confidence",
+      "scenario": "direct_chat",
+      "agent": "ada",
+      "model_used": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "model_and_structure": 1.0,
+        "persona_fidelity_4o_mini": 1.0,
+        "memory_and_isolation_4o_mini": 1.0,
+        "clinical_coaching_excellence_4o_mini": 1.0
+      },
+      "comments": {
+        "model_and_structure": "structure_ok=True, expected=gpt-6.2-sol-healthcare, got=gpt-6.2-sol-healthcare",
+        "persona_fidelity_4o_mini": "Dr. Ada's response is warm, supportive, and provides a clear, step-by-step plan tailored to Amina's needs, validating her feelings and encouraging her progress.",
+        "memory_and_isolation_4o_mini": "The agent accurately acknowledges Amina's starting point at Level 0 and provides a clear, step-by-step plan tailored to her current situation, validating her feelings and addressing her needs.",
+        "clinical_coaching_excellence_4o_mini": "The response provides a supportive and structured approach for Amina, emphasizing actionable steps while validating her feelings and ensuring a focus on clinical safety and learning."
+      }
+    },
+    {
+      "case_id": "direct-chat-emeka-malaria-grill",
+      "scenario": "direct_chat",
+      "agent": "emeka",
+      "model_used": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "model_and_structure": 1.0,
+        "persona_fidelity_4o_mini": 1.0,
+        "memory_and_isolation_4o_mini": 1.0,
+        "clinical_coaching_excellence_4o_mini": 1.0
+      },
+      "comments": {
+        "model_and_structure": "structure_ok=True, expected=gpt-6.2-sol-healthcare, got=gpt-6.2-sol-healthcare",
+        "persona_fidelity_4o_mini": "The agent maintained a sharp, direct tone consistent with Prof. Emeka's persona while providing clinically accurate information regarding the dosing and treatment regimen for severe malaria in a child.",
+        "memory_and_isolation_4o_mini": "The agent accurately referenced the correct dosing regimen for IV artesunate and the subsequent oral treatment, aligning with the FMOH guidelines while addressing the specific scenario presented.",
+        "clinical_coaching_excellence_4o_mini": "The response accurately prescribes IV artesunate at 3.0 mg/kg (45 mg for a 15 kg child), specifies the timing for doses at 0, 12, and 24 hours, and correctly outlines the transition to oral Artemether-Lumefantrine after 12 hours with the required duration."
+      }
+    }
+  ]
+}

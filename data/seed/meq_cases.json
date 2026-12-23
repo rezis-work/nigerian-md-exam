@@ -1,0 +1,134 @@
+[
+  {
+    "id": "meq-final-og-eclampsia",
+    "title": "Final MB O&G MEQ: Antepartum Eclampsia in an Unbooked Primigravida",
+    "subject": "Obstetrics & Gynaecology",
+    "exam_tracks": ["mbbs", "mdcn"],
+    "sub_tracks": ["mbbs_final", "mdcn_medical"],
+    "vignette": "Mrs. A.B., a 21-year-old unbooked primigravida at 36 weeks gestation, is rushed to the obstetric emergency unit in Kano following two witnessed generalized tonic-clonic seizures at home. On arrival she is post-ictal, BP 180/115 mmHg, PR 112 bpm, pitting pedal oedema ++, urine dipstick 3+ protein, and fetal heart rate is 144 bpm.",
+    "parts": [
+      {
+        "id": "p1",
+        "prompt": "(a) State your immediate diagnosis and outline FOUR initial resuscitation measures.",
+        "marking_points": [
+          {"id": "p1m1", "point": "Diagnosis: Antepartum Eclampsia", "marks": 2, "keywords": ["eclampsia", "antepartum"]},
+          {"id": "p1m2", "point": "Airway protection / Left lateral position / Suction secretions", "marks": 2, "keywords": ["airway", "left lateral", "suction", "position"]},
+          {"id": "p1m3", "point": "Supplemental Oxygen therapy", "marks": 1, "keywords": ["oxygen", "o2"]},
+          {"id": "p1m4", "point": "Large-bore IV access (bloods for FBC, E/U/Cr, LFT, clotting, G&XM) & Foley catheter", "marks": 2, "keywords": ["iv", "cannula", "catheter", "foley", "blood"]}
+        ],
+        "model_answer": "Diagnosis: Antepartum Eclampsia. Immediate resuscitation: (1) Shout for help and place in left lateral position; (2) Secure airway and clear secretions, give supplemental O2; (3) Establish two large-bore IV lines and draw blood for FBC, E/U/Cr, LFTs, clotting profile, and G&XM; (4) Insert indwelling urethral catheter to monitor hourly urine output."
+      },
+      {
+        "id": "p2",
+        "prompt": "(b) Write the exact Pritchard Magnesium Sulfate regimen, list the THREE toxicity checks required before each maintenance dose, and name the antidote.",
+        "marking_points": [
+          {"id": "p2m1", "point": "Loading: 4g IV slowly (5–10 min) + 10g IM (5g each buttock)", "marks": 3, "keywords": ["4g", "10g", "5g", "pritchard", "magnesium", "mgso4"]},
+          {"id": "p2m2", "point": "Maintenance: 5g IM every 4 hours until 24h post-delivery/last fit", "marks": 2, "keywords": ["5g", "4 hour", "4-hour", "24"]},
+          {"id": "p2m3", "point": "Checks: Patellar reflex present, RR ≥16/min, Urine output ≥30 mL/hr", "marks": 3, "keywords": ["reflex", "patellar", "knee", "respiratory", "16", "urine", "30"]},
+          {"id": "p2m4", "point": "Antidote: 10 mL of 10% Calcium Gluconate IV slowly", "marks": 2, "keywords": ["calcium gluconate"]}
+        ],
+        "model_answer": "Pritchard regimen: Loading 4g (20%) IV slowly over 5–10 min + 10g (50%) IM (5g into each buttock with 1 mL 2% lignocaine). Maintenance: 5g IM q4h into alternate buttocks until 24h after delivery or last fit. Checks before every dose: Present patellar reflex, RR ≥16/min, Urine output ≥30 mL/hr (≥100 mL/4h). Antidote: 10 mL of 10% Calcium Gluconate IV slowly."
+      },
+      {
+        "id": "p3",
+        "prompt": "(c) How will you control her severe hypertension and what is the definitive treatment?",
+        "marking_points": [
+          {"id": "p3m1", "point": "Antihypertensive: IV Labetalol, IV Hydralazine, or Oral Nifedipine (avoid sublingual nifedipine/ACEi)", "marks": 2, "keywords": ["labetalol", "hydralazine", "nifedipine"]},
+          {"id": "p3m2", "point": "Definitive treatment: Expedite delivery (induction or Caesarean section) once mother stabilized", "marks": 2, "keywords": ["deliver", "delivery", "caesarean", "induction"]}
+        ],
+        "model_answer": "Control severe hypertension (≥160/110 mmHg) with IV Labetalol, IV Hydralazine (5–10 mg slow bolus), or Oral Nifedipine 10–20 mg (target ~140–150/90–100 mmHg to preserve placental perfusion). Definitive cure is delivery of the baby and placenta once maternal stabilization is achieved."
+      }
+    ]
+  },
+  {
+    "id": "meq-final-paeds-sam",
+    "title": "Final MB Paediatrics MEQ: Severe Acute Malnutrition (Kwashiorkor)",
+    "subject": "Paediatrics",
+    "exam_tracks": ["mbbs"],
+    "sub_tracks": ["mbbs_final"],
+    "vignette": "A 20-month-old girl from a displaced community presents with generalized irritability, bilateral pitting pedal oedema, moon face, sparse reddish hair, flaky-paint skin lesions, and MUAC of 10.6 cm. Axillary temperature is 35.2 °C and random blood glucose is 2.4 mmol/L.",
+    "parts": [
+      {
+        "id": "p1",
+        "prompt": "(a) State your clinical diagnosis and list the THREE immediate life-threatening emergencies present right now.",
+        "marking_points": [
+          {"id": "p1m1", "point": "Diagnosis: Severe Acute Malnutrition (SAM / Kwashiorkor)", "marks": 2, "keywords": ["sam", "malnutrition", "kwashiorkor"]},
+          {"id": "p1m2", "point": "Hypoglycaemia (<3.0 mmol/L in SAM)", "marks": 2, "keywords": ["hypoglycaemia", "hypoglycemia", "glucose", "sugar"]},
+          {"id": "p1m3", "point": "Hypothermia (<35.5 °C axillary)", "marks": 2, "keywords": ["hypothermia", "temperature", "cold"]},
+          {"id": "p1m4", "point": "Presumed occult infection / sepsis (fever often absent in SAM)", "marks": 2, "keywords": ["infection", "sepsis", "antibiotic"]}
+        ],
+        "model_answer": "Diagnosis: Severe Acute Malnutrition (Oedematous SAM / Kwashiorkor). Immediate emergencies: (1) Hypoglycaemia (RBS 2.4 < 3.0 mmol/L threshold in SAM); (2) Hypothermia (35.2 < 35.5 °C); (3) Presumed occult bacterial sepsis (malnourished children often do not mount a fever)."
+      },
+      {
+        "id": "p2",
+        "prompt": "(b) Outline key stabilization-phase feeding and micronutrient principles—explicitly naming TWO treatments you must AVOID in Phase 1.",
+        "marking_points": [
+          {"id": "p2m1", "point": "Start cautious 2-hourly F-75 starter formula (75 kcal/100 mL)", "marks": 2, "keywords": ["f-75", "f75", "starter"]},
+          {"id": "p2m2", "point": "Use ReSoMal (not standard ORS/routine IV fluids) for dehydration without shock", "marks": 2, "keywords": ["resomal", "iv fluid", "shock"]},
+          {"id": "p2m3", "point": "AVOID Iron in Phase 1 (defer to F-100/rehabilitation) and AVOID Frusemide/diuretics for oedema", "marks": 3, "keywords": ["iron", "frusemide", "furosemide", "diuretic"]}
+        ],
+        "model_answer": "Feed cautiously with F-75 every 2 hours; treat dehydration orally/NG with ReSoMal; give empirical broad-spectrum antibiotics, Vitamin A, folic acid, potassium, and magnesium. AVOID: (1) Iron during stabilization (worsens sepsis/free radical injury — start only in F-100 rehabilitation phase), (2) Routine IV fluids unless in shock, and (3) Frusemide/diuretics for kwashiorkor oedema."
+      }
+    ]
+  },
+  {
+    "id": "meq-3rd-tb-pharmacology",
+    "title": "3rd MB Pathology & Pharmacology MEQ: Pulmonary Tuberculosis & DOTS",
+    "subject": "Pharmacology",
+    "exam_tracks": ["mbbs"],
+    "sub_tracks": ["mbbs_3rd"],
+    "vignette": "A 35-year-old man presents with 6 weeks of productive cough, night sweats, weight loss, and apical cavitation on chest X-ray. Sputum GeneXpert detects Mycobacterium tuberculosis sensitive to Rifampicin.",
+    "parts": [
+      {
+        "id": "p1",
+        "prompt": "(a) Describe the characteristic histopathological lesion of Tuberculosis and name the key immune cells involved.",
+        "marking_points": [
+          {"id": "p1m1", "point": "Caseating granuloma (central caseous necrosis)", "marks": 2, "keywords": ["caseating", "granuloma", "caseous"]},
+          {"id": "p1m2", "point": "Epithelioid macrophages & Langhans multinucleated giant cells", "marks": 2, "keywords": ["epithelioid", "langhans", "giant cell", "macrophage"]},
+          {"id": "p1m3", "point": "Surrounding rim of CD4+ T-lymphocytes (Type IV hypersensitivity / IFN-gamma)", "marks": 2, "keywords": ["lymphocyte", "cd4", "type iv", "type 4", "interferon"]}
+        ],
+        "model_answer": "Characteristic lesion is a caseating granuloma (Type IV delayed hypersensitivity): central eosinophilic caseous necrosis surrounded by activated epithelioid macrophages, horseshoe-nucleated Langhans giant cells, and a peripheral collar of CD4+ T-lymphocytes (driven by IL-12/IFN-gamma) and fibroblasts."
+      },
+      {
+        "id": "p2",
+        "prompt": "(b) State the standard 6-month Nigerian DOTS regimen and ONE hallmark adverse effect of EACH of the four first-line drugs.",
+        "marking_points": [
+          {"id": "p2m1", "point": "Regimen: 2RHZE / 4RH (+ Pyridoxine/Vit B6)", "marks": 2, "keywords": ["2rhze", "4rh", "6 month", "rifampicin", "isoniazid", "pyrazinamide", "ethambutol"]},
+          {"id": "p2m2", "point": "Isoniazid: Peripheral neuropathy (prevent with Vitamin B6) / hepatotoxicity", "marks": 2, "keywords": ["neuropathy", "pyridoxine", "b6", "hepatotox"]},
+          {"id": "p2m3", "point": "Rifampicin: Orange-red secretions / CYP450 enzyme induction", "marks": 2, "keywords": ["orange", "red", "cyp", "inducer"]},
+          {"id": "p2m4", "point": "Pyrazinamide: Hyperuricaemia/gout; Ethambutol: Retrobulbar optic neuritis (red-green colour blindness)", "marks": 2, "keywords": ["uric", "gout", "optic", "neuritis", "colour", "color", "vision"]}
+        ],
+        "model_answer": "Regimen: 2RHZE (2 months intensive phase: Rifampicin, Isoniazid, Pyrazinamide, Ethambutol) followed by 4RH (4 months continuation: Rifampicin + Isoniazid) plus Pyridoxine. Adverse effects: Isoniazid -> peripheral neuropathy/hepatotoxicity; Rifampicin -> orange-red body fluids & potent CYP450 induction; Pyrazinamide -> hyperuricaemia/gout & hepatotoxicity; Ethambutol -> retrobulbar optic neuritis (red-green colour blindness)."
+      }
+    ]
+  },
+  {
+    "id": "meq-2nd-dka-acidbase",
+    "title": "2nd MB Physiology & Biochemistry MEQ: Diabetic Ketoacidosis",
+    "subject": "Physiology",
+    "exam_tracks": ["mbbs"],
+    "sub_tracks": ["mbbs_2nd"],
+    "vignette": "A 19-year-old student with uncontrolled Type 1 Diabetes arrives with deep rapid breathing (Kussmaul respiration), fruity breath odour, blood glucose 28 mmol/L, arterial pH 7.15, HCO3- 9 mEq/L, and PaCO2 22 mmHg.",
+    "parts": [
+      {
+        "id": "p1",
+        "prompt": "(a) Explain the biochemical mechanism of ketogenesis in absolute insulin deficiency and name the three ketone bodies.",
+        "marking_points": [
+          {"id": "p1m1", "point": "Low insulin / high glucagon activates hormone-sensitive lipase -> lipolysis -> excess free fatty acids to liver", "marks": 2, "keywords": ["lipolysis", "fatty acid", "hormone-sensitive", "glucagon", "beta-oxidation"]},
+          {"id": "p1m2", "point": "Excess Acetyl-CoA overwhelms TCA cycle (oxaloacetate diverted to gluconeogenesis) -> HMG-CoA synthase produces ketones", "marks": 2, "keywords": ["acetyl-coa", "acetyl coa", "oxaloacetate", "hmg-coa"]},
+          {"id": "p1m3", "point": "Three ketone bodies: Acetoacetate, Beta-hydroxybutyrate, and Acetone", "marks": 2, "keywords": ["acetoacetate", "hydroxybutyrate", "acetone"]}
+        ],
+        "model_answer": "Absolute insulin deficiency and elevated glucagon activate hormone-sensitive lipase, flooding the liver with free fatty acids for beta-oxidation into Acetyl-CoA. Because oxaloacetate is depleted for gluconeogenesis, excess Acetyl-CoA is diverted via mitochondrial HMG-CoA synthase into ketogenesis, forming Acetoacetate, Beta-hydroxybutyrate (dominant acid), and Acetone (fruity breath)."
+      },
+      {
+        "id": "p2",
+        "prompt": "(b) Explain the physiological mechanism behind Kussmaul respiration and verify whether respiratory compensation is appropriate using Winter's formula.",
+        "marking_points": [
+          {"id": "p2m1", "point": "H+ ions stimulate peripheral (carotid/aortic bodies) and central chemoreceptors -> hyperventilation blows off CO2 to raise pH", "marks": 2, "keywords": ["chemoreceptor", "carotid", "hyperventilat", "co2", "blow off"]},
+          {"id": "p2m2", "point": "Winter's Formula: Expected PaCO2 = (1.5 × 9) + 8 ± 2 = 21.5 ± 2 mmHg (19.5–23.5); measured 22 mmHg confirms appropriate compensation", "marks": 3, "keywords": ["winter", "1.5", "21.5", "appropriate", "compensat"]}
+        ],
+        "model_answer": "Acidaemia stimulates peripheral chemoreceptors (carotid and aortic bodies) and central medullary centres, driving deep rapid Kussmaul hyperventilation to blow off volatile acid (CO2). By Winter's Formula: Expected PaCO2 = (1.5 × 9) + 8 ± 2 = 21.5 ± 2 mmHg (19.5–23.5 mmHg). Measured PaCO2 of 22 mmHg matches expected respiratory compensation."
+      }
+    ]
+  }
+]

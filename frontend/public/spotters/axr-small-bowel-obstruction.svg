@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+  <defs>
+    <radialGradient id="filmBg" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <filter id="softBlur"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="medBlur"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="720" height="520" fill="url(#filmBg)"/>
+  <text x="18" y="28" font-family="monospace" font-size="13" font-weight="bold" fill="#94a3b8">ERECT ABDOMINAL RADIOGRAPH  |  POST-LAPAROTOMY VOMITING &amp; OBSTIPATION</text>
+  
+  <!-- Abdominal silhouette -->
+  <rect x="140" y="65" width="440" height="415" rx="75" fill="#1e293b" opacity="0.65" stroke="#475569" stroke-width="3"/>
+  <!-- Lumbar spine -->
+  <g fill="#94a3b8" opacity="0.32">
+    <rect x="338" y="85" width="44" height="36" rx="5"/><rect x="338" y="130" width="44" height="36" rx="5"/>
+    <rect x="338" y="175" width="44" height="36" rx="5"/><rect x="338" y="220" width="44" height="36" rx="5"/>
+    <rect x="338" y="265" width="44" height="36" rx="5"/><rect x="338" y="310" width="44" height="36" rx="5"/>
+  </g>
+  <!-- Step-ladder dilated central small bowel loops with flat horizontal air-fluid levels & valvulae conniventes -->
+  <g>
+    <!-- Loop 1 (upper left-central) -->
+    <path d="M 215 165 A 45 45 0 0 1 305 165 Z" fill="#020617" stroke="#cbd5e1" stroke-width="3"/>
+    <line x1="215" y1="165" x2="305" y2="165" stroke="#f8fafc" stroke-width="3"/>
+    <path d="M 235 126 L 235 164 M 255 121 L 255 164 M 275 123 L 275 164" stroke="#94a3b8" stroke-width="1.6" opacity="0.8"/>
+
+    <!-- Loop 2 (mid-central) -->
+    <path d="M 280 225 A 55 48 0 0 1 390 225 Z" fill="#020617" stroke="#cbd5e1" stroke-width="3"/>
+    <line x1="280" y1="225" x2="390" y2="225" stroke="#f8fafc" stroke-width="3"/>
+    <path d="M 300 184 L 300 224 M 320 179 L 320 224 M 340 178 L 340 224 M 360 181 L 360 224" stroke="#94a3b8" stroke-width="1.6" opacity="0.8"/>
+
+    <!-- Loop 3 (mid-right) -->
+    <path d="M 370 282 A 56 48 0 0 1 482 282 Z" fill="#020617" stroke="#cbd5e1" stroke-width="3"/>
+    <line x1="370" y1="282" x2="482" y2="282" stroke="#f8fafc" stroke-width="3"/>
+    <path d="M 392 242 L 392 281 M 414 236 L 414 281 M 436 236 L 436 281 M 458 242 L 458 281" stroke="#94a3b8" stroke-width="1.6" opacity="0.8"/>
+
+    <!-- Loop 4 (lower central) -->
+    <path d="M 235 335 A 58 46 0 0 1 351 335 Z" fill="#020617" stroke="#cbd5e1" stroke-width="3"/>
+    <line x1="235" y1="335" x2="351" y2="335" stroke="#f8fafc" stroke-width="3"/>
+    <path d="M 258 296 L 258 334 M 280 291 L 280 334 M 302 291 L 302 334 M 324 295 L 324 334" stroke="#94a3b8" stroke-width="1.6" opacity="0.8"/>
+
+    <!-- Loop 5 (lower right) -->
+    <path d="M 360 392 A 52 44 0 0 1 464 392 Z" fill="#020617" stroke="#cbd5e1" stroke-width="3"/>
+    <line x1="360" y1="392" x2="464" y2="392" stroke="#f8fafc" stroke-width="3"/>
+    <path d="M 382 355 L 382 391 M 404 350 L 404 391 M 426 350 L 426 391 M 446 356 L 446 391" stroke="#94a3b8" stroke-width="1.6" opacity="0.8"/>
+  </g>
+  <text x="170" y="498" font-family="monospace" font-size="12" fill="#94a3b8">Central dilated loops (&gt;3.5 cm)  |  Absent rectal gas</text>
+        
+</svg>

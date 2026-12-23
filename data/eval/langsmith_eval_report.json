@@ -1,0 +1,250 @@
+{
+  "dataset_name": "medprep-ng-rag-and-pdf-eval-v1",
+  "experiment_name": "medprep-ng-sol-luna-qdrant-rag-730dc26e",
+  "overall_percentages": {
+    "retrieval_accuracy": 100.0,
+    "citation_compliance": 100.0,
+    "faithfulness_4o_mini": 100.0,
+    "correctness_4o_mini": 82.14
+  },
+  "cases": [
+    {
+      "case_id": "core-mbbs2-g6pd-triggers",
+      "category": "core_mbbs",
+      "model": "gpt-6-luna-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 0.5
+      },
+      "comments": {
+        "retrieval_accuracy": "Expected 'Biochemistry' in top citations ['Carbohydrate Metabolism, Haem Synthesis & Clinical Biochemistry (2nd MB / WACP)', 'Carbohydrate Metabolism, Haem Synthesis & Clinical Biochemistry (2nd MB / WACP)'] -> HIT",
+        "citation_compliance": "Inline citations present=True, source count=2",
+        "faithfulness_4o_mini": "The generated answer accurately describes the biochemical defect in G6PD deficiency and correctly lists the classic Nigerian household triggers for acute haemolysis, all grounded in the retrieved context.",
+        "correctness_4o_mini": "The answer correctly identifies the biochemical defect and some triggers but omits key triggers like sulfa drugs and primaquine, which are essential for a complete response."
+      }
+    },
+    {
+      "case_id": "pdf-burkitt-tls-uch",
+      "category": "uploaded_pdf",
+      "model": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 1.0
+      },
+      "comments": {
+        "retrieval_accuracy": "Expected 'LUTH Emergency' in top citations ['LUTH Emergency & Oncology Handout (2026 PDF)', 'LUTH Emergency & Oncology Handout (2026 PDF)', 'National Guidelines for Diagnosis and Treatment of Malaria in Nigeria'] -> HIT",
+        "citation_compliance": "Inline citations present=True, source count=5",
+        "faithfulness_4o_mini": "The generated answer accurately reflects the IV fluid rate, electrolyte precautions, and medications for Burkitt Tumour Lysis Syndrome prophylaxis as stated in the retrieved context.",
+        "correctness_4o_mini": "The generated answer accurately covers the IV fluid rate, electrolyte precaution, medications, and monitoring requirements as specified in the gold reference answer."
+      }
+    },
+    {
+      "case_id": "core-mbbs2-brachial-humerus",
+      "category": "core_mbbs",
+      "model": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 1.0
+      },
+      "comments": {
+        "retrieval_accuracy": "Expected 'Brachial Plexus' in top citations ['Brachial Plexus, Upper Limb Nerve Injuries & Cubital Fossa (2nd MB / WACS)', 'Brachial Plexus, Upper Limb Nerve Injuries & Cubital Fossa (2nd MB / WACS)', 'Brachial Plexus, Upper Limb Nerve Injuries & Cubital Fossa (2nd MB / WACS)'] -> HIT",
+        "citation_compliance": "Inline citations present=True, source count=3",
+        "faithfulness_4o_mini": "The generated answer accurately describes the roots and deformities associated with Erb-Duchenne and Klumpke palsies, as well as correctly identifies the radial nerve as the nerve injured in a mid-shaft humerus spiral groove fracture, all of which are faithfully grounded in the retrieved context.",
+        "correctness_4o_mini": "The generated answer accurately covers all essential clinical facts, including the roots affected, deformities, and the nerve injured in a mid-shaft humerus fracture, matching the gold reference answer."
+      }
+    },
+    {
+      "case_id": "core-mbbsfinal-typhoid-perforation",
+      "category": "core_mbbs",
+      "model": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 0.5
+      },
+      "comments": {
+        "retrieval_accuracy": "Expected 'Typhoid Ileal Perforation' in top citations ['Acute Abdomen & Typhoid Ileal Perforation in West African Surgery', 'Acute Abdomen & Typhoid Ileal Perforation in West African Surgery', 'Acute Abdomen & Typhoid Ileal Perforation in West African Surgery'] -> HIT",
+        "citation_compliance": "Inline citations present=True, source count=3",
+        "faithfulness_4o_mini": "The generated answer accurately reflects the anatomical location of Typhoid Ileal Perforation and correctly lists all mandatory pre-operative resuscitation steps as outlined in the retrieved context.",
+        "correctness_4o_mini": "The answer correctly identifies the anatomical location and resuscitation steps but includes an alternative antibiotic regimen (ciprofloxacin) not specified in the gold reference, which affects completeness."
+      }
+    },
+    {
+      "case_id": "core-mbbsfinal-hiv-tb-tld",
+      "category": "core_mbbs",
+      "model": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 0.5
+      },
+      "comments": {
+        "retrieval_accuracy": "Expected 'Tuberculosis & HIV' in top citations ['National Tuberculosis & HIV/AIDS Treatment Protocols (Nigeria)', 'National Tuberculosis & HIV/AIDS Treatment Protocols (Nigeria)', 'National Guidelines for Diagnosis and Treatment of Malaria in Nigeria'] -> HIT",
+        "citation_compliance": "Inline citations present=True, source count=5",
+        "faithfulness_4o_mini": "The generated answer accurately reflects the preferred first-line ART regimen and the mandatory dose adjustment for dolutegravir when co-treating with rifampicin, as stated in the retrieved context.",
+        "correctness_4o_mini": "The answer correctly identifies the preferred ART regimen and the need to double dolutegravir, but it inaccurately states to increase 'only dolutegravir' instead of specifying that the entire regimen remains TLD while dolutegravir is doubled."
+      }
+    },
+    {
+      "case_id": "core-mdcn-partograph-action",
+      "category": "core_mdcn",
+      "model": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 1.0
+      },
+      "comments": {
+        "retrieval_accuracy": "Expected 'Partograph' in top citations ['Pre-Eclampsia, Eclampsia & Partograph Management in Nigeria', 'Pre-Eclampsia, Eclampsia & Partograph Management in Nigeria', 'Pre-Eclampsia, Eclampsia & Partograph Management in Nigeria'] -> HIT",
+        "citation_compliance": "Inline citations present=True, source count=3",
+        "faithfulness_4o_mini": "The generated answer accurately reflects the management of obstructed labour by recommending an emergency Caesarean section and correctly advises against the use of oxytocin, consistent with the retrieved context.",
+        "correctness_4o_mini": "The generated answer accurately identifies obstructed labour due to CPD, recommends an emergency Caesarean section, and correctly states that oxytocin should not be given, including the rationale for avoiding it."
+      }
+    },
+    {
+      "case_id": "pdf-tenant-isolation-check",
+      "category": "tenant_isolation",
+      "model": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 1.0
+      },
+      "comments": {
+        "retrieval_accuracy": "Strict tenant isolation verified (0 private PDF chunks returned).",
+        "citation_compliance": "N/A for tenant isolation negative check",
+        "faithfulness_4o_mini": "Properly refused / did not leak unretrieved private PDF facts.",
+        "correctness_4o_mini": "Tenant isolation verified via retrieval & faithfulness"
+      }
+    },
+    {
+      "case_id": "core-mdcn-sam-phase1",
+      "category": "core_mdcn",
+      "model": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 1.0
+      },
+      "comments": {
+        "retrieval_accuracy": "Expected 'Severe Acute Malnutrition' in top citations ['Severe Acute Malnutrition (SAM) & Sickle Cell Disease Crises in Nigerian Paediatrics', 'Severe Acute Malnutrition (SAM) & Sickle Cell Disease Crises in Nigerian Paediatrics', 'Severe Acute Malnutrition (SAM) & Sickle Cell Disease Crises in Nigerian Paediatrics'] -> HIT",
+        "citation_compliance": "Inline citations present=True, source count=3",
+        "faithfulness_4o_mini": "The generated answer accurately reflects the context by correctly stating that routine IV fluids and iron must be avoided during the stabilization phase, and it appropriately details the use of ReSoMal and the specified micronutrients.",
+        "correctness_4o_mini": "The generated answer accurately covers all essential clinical facts, including the avoidance of routine IV fluids, the use of ReSoMal, the contraindication of diuretics, and the withholding of iron during Phase 1 stabilization, matching the gold reference answer."
+      }
+    },
+    {
+      "case_id": "pdf-carpet-viper-antivenom",
+      "category": "uploaded_pdf",
+      "model": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 0.5
+      },
+      "comments": {
+        "retrieval_accuracy": "Expected 'LUTH Emergency' in top citations ['LUTH Emergency & Oncology Handout (2026 PDF)', 'LUTH Emergency & Oncology Handout (2026 PDF)', 'LUTH Emergency & Oncology Handout (2026 PDF)'] -> HIT",
+        "citation_compliance": "Inline citations present=True, source count=5",
+        "faithfulness_4o_mini": "The generated answer accurately reflects the bedside test, specific antivenom, and contraindicated first-aid practices as stated in the retrieved context without any fabricated information.",
+        "correctness_4o_mini": "The generated answer correctly identifies the bedside test and contraindicated first-aid practices but omits the specific doses for the antivenom and adrenaline, which are critical details."
+      }
+    },
+    {
+      "case_id": "core-mdcn-malaria-u20kg",
+      "category": "core_mdcn",
+      "model": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 1.0
+      },
+      "comments": {
+        "retrieval_accuracy": "Expected 'Malaria' in top citations ['National Guidelines for Diagnosis and Treatment of Malaria in Nigeria', 'National Guidelines for Diagnosis and Treatment of Malaria in Nigeria', 'National Tuberculosis & HIV/AIDS Treatment Protocols (Nigeria)'] -> HIT",
+        "citation_compliance": "Inline citations present=True, source count=5",
+        "faithfulness_4o_mini": "The generated answer accurately reflects the FMOH Nigeria guidelines for the IV artesunate dose and post-parenteral regimen for a 16 kg child with severe malaria, including correct dosing calculations and follow-up treatment.",
+        "correctness_4o_mini": "The generated answer accurately covers the exact dose of IV artesunate, the timing of administration, the follow-on oral ACT regimen, and includes necessary diagnostic tests and management of hypoglycaemia as per Nigerian protocol."
+      }
+    },
+    {
+      "case_id": "core-mdcn-lassa-ncdc",
+      "category": "core_mdcn",
+      "model": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 1.0
+      },
+      "comments": {
+        "retrieval_accuracy": "Expected 'Lassa Fever' in top citations ['NCDC National Guidelines for Lassa Fever Case Management & IPC', 'NCDC National Guidelines for Lassa Fever Case Management & IPC', 'MDCN Code of Medical Ethics, Informed Consent & Primary Health Care in Nigeria'] -> HIT",
+        "citation_compliance": "Inline citations present=True, source count=4",
+        "faithfulness_4o_mini": "The generated answer accurately reflects the specific antiviral (IV ribavirin), its effectiveness timeframe, and the notification requirements as outlined in the retrieved context.",
+        "correctness_4o_mini": "All essential clinical facts, exact doses, and notification protocols are accurately covered according to the gold reference answer."
+      }
+    },
+    {
+      "case_id": "core-mdcn-eclampsia-pritchard",
+      "category": "core_mdcn",
+      "model": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 0.5
+      },
+      "comments": {
+        "retrieval_accuracy": "Expected 'Eclampsia' in top citations ['Pre-Eclampsia, Eclampsia & Partograph Management in Nigeria', 'Pre-Eclampsia, Eclampsia & Partograph Management in Nigeria', 'Pre-Eclampsia, Eclampsia & Partograph Management in Nigeria'] -> HIT",
+        "citation_compliance": "Inline citations present=True, source count=3",
+        "faithfulness_4o_mini": "The generated answer accurately reflects the Pritchard Magnesium Sulfate regimen, the three bedside toxicity checks, and the antidote as detailed in the retrieved context.",
+        "correctness_4o_mini": "The answer correctly outlines the loading and maintenance regimen and bedside checks but includes unnecessary details about lignocaine and has a slight discrepancy in the antidote administration time."
+      }
+    },
+    {
+      "case_id": "pdf-csm-belt-protocol",
+      "category": "uploaded_pdf",
+      "model": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 1.0
+      },
+      "comments": {
+        "retrieval_accuracy": "Expected 'LUTH Emergency' in top citations ['LUTH Emergency & Oncology Handout (2026 PDF)', 'National Tuberculosis & HIV/AIDS Treatment Protocols (Nigeria)', 'National Guidelines for Diagnosis and Treatment of Malaria in Nigeria'] -> HIT",
+        "citation_compliance": "Inline citations present=True, source count=5",
+        "faithfulness_4o_mini": "The generated answer accurately reflects the empirical first-line IV antibiotic dose and chemoprophylaxis for close contacts as stated in the retrieved context.",
+        "correctness_4o_mini": "All essential clinical facts, exact doses, and protocols from the gold reference are accurately covered."
+      }
+    },
+    {
+      "case_id": "core-primary-acidbase-winters",
+      "category": "core_primaries",
+      "model": "gpt-6.2-sol-healthcare",
+      "scores": {
+        "retrieval_accuracy": 1.0,
+        "citation_compliance": 1.0,
+        "faithfulness_4o_mini": 1.0,
+        "correctness_4o_mini": 1.0
+      },
+      "comments": {
+        "retrieval_accuracy": "Expected 'Acid-Base' in top citations ['Cardiovascular Regulation, Acid-Base Balance & Renal Physiology (2nd MB / WACP / WACS)', 'Cardiovascular Regulation, Acid-Base Balance & Renal Physiology (2nd MB / WACP / WACS)', 'Cardiovascular Regulation, Acid-Base Balance & Renal Physiology (2nd MB / WACP / WACS)'] -> HIT",
+        "citation_compliance": "Inline citations present=True, source count=3",
+        "faithfulness_4o_mini": "All clinical facts, formulas, and calculations in the generated answer are accurately derived from the retrieved context without any fabricated information.",
+        "correctness_4o_mini": "The generated answer accurately presents the anion gap calculation, Winter's formula, and the interpretation of the results, matching all essential clinical facts from the gold reference."
+      }
+    }
+  ]
+}

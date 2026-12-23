@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+  <defs>
+    <radialGradient id="filmBg" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <filter id="softBlur"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="medBlur"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="720" height="520" fill="url(#filmBg)"/>
+  <text x="18" y="28" font-family="monospace" font-size="13" font-weight="bold" fill="#94a3b8">PA WRIST RADIOGRAPH  |  20-MONTH-OLD WITH BOWED LEGS &amp; WIDENED WRISTS</text>
+  
+  <!-- Soft tissue hand/forearm -->
+  <path d="M 245 480 L 245 275 Q 230 220 275 180 L 445 180 Q 490 220 475 275 L 475 480 Z" fill="#334155" opacity="0.4"/>
+  <!-- Radius shaft flaring widely into cupped & frayed metaphysis -->
+  <path d="M 280 475 L 285 320 L 258 268 Q 305 292 352 268 L 330 320 L 332 475 Z" fill="#cbd5e1" opacity="0.85"/>
+  <!-- Frayed brush-like metaphyseal border (Radius) -->
+  <path d="M 260 268 L 268 256 L 278 273 L 290 260 L 304 278 L 318 262 L 332 275 L 344 258 L 352 268"
+        fill="none" stroke="#f8fafc" stroke-width="2.5"/>
+  <!-- Ulna shaft flaring into cupped & frayed metaphysis -->
+  <path d="M 392 475 L 395 325 L 372 274 Q 414 298 456 274 L 435 325 L 438 475 Z" fill="#cbd5e1" opacity="0.82"/>
+  <path d="M 374 274 L 384 262 L 396 280 L 410 266 L 424 282 L 438 264 L 454 274"
+        fill="none" stroke="#f8fafc" stroke-width="2.5"/>
+  <!-- Markedly WIDENED radiolucent physeal gap between metaphyses & carpal/epiphyseal centers -->
+  <line x1="242" y1="265" x2="242" y2="215" stroke="#38bdf8" stroke-width="2" stroke-dasharray="3,3"/>
+  <!-- Faint delayed carpal ossification centers -->
+  <circle cx="322" cy="196" r="14" fill="#94a3b8" opacity="0.7"/>
+  <circle cx="378" cy="192" r="12" fill="#94a3b8" opacity="0.65"/>
+  <!-- Metacarpal bases -->
+  <g fill="#cbd5e1" opacity="0.78">
+    <rect x="275" y="95" width="22" height="75" rx="7"/><rect x="315" y="80" width="22" height="86" rx="7"/>
+    <rect x="355" y="75" width="22" height="88" rx="7"/><rect x="395" y="84" width="22" height="82" rx="7"/>
+    <rect x="432" y="98" width="20" height="72" rx="7"/>
+  </g>
+        
+</svg>

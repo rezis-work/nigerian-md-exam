@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 420" width="740" height="420">
+  <rect width="740" height="420" fill="#ffffff"/>
+  <text x="24" y="32" font-family="sans-serif" font-size="16" font-weight="bold" fill="#0f172a">WHO / Nigerian Modified Partograph — Cervical Dilatation (cm) vs Time (hours)</text>
+
+  <!-- Grid -->
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="80" y1="60" x2="680" y2="60"/>
+    <line x1="80" y1="100" x2="680" y2="100"/>
+    <line x1="80" y1="140" x2="680" y2="140"/>
+    <line x1="80" y1="180" x2="680" y2="180"/>
+    <line x1="80" y1="220" x2="680" y2="220"/>
+    <line x1="80" y1="260" x2="680" y2="260"/>
+    <line x1="80" y1="300" x2="680" y2="300"/>
+    <line x1="80" y1="340" x2="680" y2="340"/>
+  </g>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="80" y1="60" x2="80" y2="340"/>
+    <line x1="140" y1="60" x2="140" y2="340"/>
+    <line x1="200" y1="60" x2="200" y2="340"/>
+    <line x1="260" y1="60" x2="260" y2="340"/>
+    <line x1="320" y1="60" x2="320" y2="340"/>
+    <line x1="380" y1="60" x2="380" y2="340"/>
+    <line x1="440" y1="60" x2="440" y2="340"/>
+    <line x1="500" y1="60" x2="500" y2="340"/>
+    <line x1="560" y1="60" x2="560" y2="340"/>
+    <line x1="620" y1="60" x2="620" y2="340"/>
+    <line x1="680" y1="60" x2="680" y2="340"/>
+  </g>
+
+  <!-- Y Axis Labels (10cm down to 4cm) -->
+  <g font-family="monospace" font-size="13" fill="#475569" text-anchor="end">
+    <text x="68" y="65">10 cm</text>
+    <text x="68" y="105">9 cm</text>
+    <text x="68" y="145">8 cm</text>
+    <text x="68" y="185">7 cm</text>
+    <text x="68" y="225">6 cm</text>
+    <text x="68" y="265">5 cm</text>
+    <text x="68" y="305">4 cm</text>
+  </g>
+  <!-- X Axis Hours -->
+  <g font-family="monospace" font-size="12" fill="#475569" text-anchor="middle">
+    <text x="80" y="362">06:00</text>
+    <text x="140" y="362">07:00</text>
+    <text x="200" y="362">08:00</text>
+    <text x="260" y="362">09:00</text>
+    <text x="320" y="362">10:00</text>
+    <text x="380" y="362">11:00</text>
+    <text x="440" y="362">12:00</text>
+    <text x="500" y="362">13:00</text>
+    <text x="560" y="362">14:00</text>
+    <text x="620" y="362">15:00</text>
+    <text x="680" y="362">16:00</text>
+  </g>
+
+  <!-- ALERT LINE: (06:00, 4cm)=(80,300) -> (12:00, 10cm)=(440,60) -->
+  <line x1="80" y1="300" x2="440" y2="60" stroke="#f59e0b" stroke-width="3" stroke-dasharray="8 4"/>
+  <text x="300" y="132" font-family="sans-serif" font-size="13" font-weight="bold" fill="#d97706" transform="rotate(-33 300 132)">ALERT LINE (1 cm/hr)</text>
+
+  <!-- ACTION LINE: 4 hours right -> (10:00, 4cm)=(320,300) -> (16:00, 10cm)=(680,60) -->
+  <line x1="320" y1="300" x2="680" y2="60" stroke="#dc2626" stroke-width="3.5"/>
+  <text x="545" y="132" font-family="sans-serif" font-size="13" font-weight="bold" fill="#dc2626" transform="rotate(-33 545 132)">ACTION LINE (+4 hrs)</text>
+
+  <!-- Plotted Patient Curve: 06:00=4cm -> 08:00=6cm -> ARREST at 6cm through 12:00 & 13:00 crossing Action line! -->
+  <polyline points="80,300 200,220 320,220 440,220 500,220" fill="none" stroke="#1d4ed8" stroke-width="4"/>
+  <g fill="#1d4ed8" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle">
+    <text x="80" y="305">X</text>
+    <text x="200" y="225">X</text>
+    <text x="320" y="225">X</text>
+    <text x="440" y="225">X</text>
+    <text x="500" y="225" fill="#dc2626">X</text>
+  </g>
+  <circle cx="500" cy="220" r="14" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+
+  <!-- Footer clinical cues -->
+  <rect x="80" y="378" width="600" height="30" rx="6" fill="#fef2f2" stroke="#fca5a5"/>
+  <text x="94" y="398" font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#991b1b">Contractions: 4 in 10 min (50s, strong)  |  Head: 4/5 palpable  |  Moulding: +++  |  Haematuria (+)</text>
+</svg>

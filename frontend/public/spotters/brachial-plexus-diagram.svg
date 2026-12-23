@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 380" width="740" height="380">
+  <rect width="740" height="380" fill="#fffbeb"/>
+  <text x="24" y="32" font-family="sans-serif" font-size="16" font-weight="bold" fill="#78350f">2nd MB Anatomy Steeplechase — Brachial Plexus Schematic</text>
+
+  <!-- Column headers -->
+  <g font-family="sans-serif" font-size="12" font-weight="bold" fill="#92400e" text-anchor="middle">
+    <text x="75" y="62">ROOTS</text>
+    <text x="220" y="62">TRUNKS</text>
+    <text x="370" y="62">DIVISIONS</text>
+    <text x="515" y="62">CORDS</text>
+    <text x="650" y="62">BRANCHES</text>
+  </g>
+
+  <!-- Roots C5-T1 -->
+  <g font-family="monospace" font-size="14" font-weight="bold" fill="#1e293b">
+    <text x="45" y="105">C5</text>
+    <text x="45" y="160">C6</text>
+    <text x="45" y="215">C7</text>
+    <text x="45" y="270">C8</text>
+    <text x="45" y="325">T1</text>
+  </g>
+
+  <!-- Nerve paths -->
+  <g stroke="#b45309" stroke-width="4" fill="none" stroke-linecap="round">
+    <!-- Upper trunk C5+C6 -->
+    <path d="M 80 100 L 185 128"/>
+    <path d="M 80 155 L 185 128"/>
+    <path d="M 185 128 L 285 128"/>
+    <!-- Middle trunk C7 -->
+    <path d="M 80 210 L 285 210"/>
+    <!-- Lower trunk C8+T1 -->
+    <path d="M 80 265 L 185 292"/>
+    <path d="M 80 320 L 185 292"/>
+    <path d="M 185 292 L 285 292"/>
+
+    <!-- Divisions -->
+    <path d="M 285 128 L 445 128"/>
+    <path d="M 285 210 L 445 128"/>
+    <path d="M 285 128 L 445 210" stroke-dasharray="6 4"/>
+    <path d="M 285 210 L 445 210" stroke-dasharray="6 4"/>
+    <path d="M 285 292 L 445 210" stroke-dasharray="6 4"/>
+    <path d="M 285 292 L 445 292"/>
+
+    <!-- Cords to branches -->
+    <path d="M 445 128 L 580 105"/>
+    <path d="M 445 128 L 580 195"/>
+    <path d="M 445 210 L 580 155" stroke-dasharray="6 4"/>
+    <path d="M 445 210 L 580 245" stroke-dasharray="6 4"/>
+    <path d="M 445 292 L 580 195"/>
+    <path d="M 445 292 L 580 305"/>
+  </g>
+
+  <!-- Branches Labels -->
+  <g font-family="sans-serif" font-size="12.5" font-weight="bold" fill="#1e293b">
+    <text x="590" y="109">Musculocutaneous</text>
+    <text x="590" y="159">Axillary</text>
+    <text x="590" y="199">Median</text>
+    <text x="590" y="249">Radial</text>
+    <text x="590" y="309">Ulnar</text>
+  </g>
+
+  <!-- Pinned Spot 'X' at Erb's Point -->
+  <circle cx="220" cy="128" r="20" fill="#dc2626" fill-opacity="0.22" stroke="#dc2626" stroke-width="3"/>
+  <text x="220" y="134" font-family="sans-serif" font-size="18" font-weight="bold" fill="#b91c1c" text-anchor="middle">X</text>
+  <rect x="145" y="158" width="150" height="28" rx="6" fill="#dc2626"/>
+  <text x="220" y="177" font-family="sans-serif" font-size="12" font-weight="bold" fill="#ffffff" text-anchor="middle">PINNED SITE "X"</text>
+</svg>

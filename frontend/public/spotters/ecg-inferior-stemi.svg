@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" width="800" height="380">
+  <defs>
+    <pattern id="smallGrid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#fecdd3" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="url(#smallGrid)"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#fda4af" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="380" fill="#fff1f2"/>
+  <rect width="800" height="380" fill="url(#grid)"/>
+  <text x="16" y="26" font-family="monospace" font-size="14" font-weight="bold" fill="#881337">25 mm/s  10 mm/mV  |  12-Lead Rhythm Excerpt (Leads II, III, aVF &amp; aVL)</text>
+
+  <!-- Lead II: Marked convex ST elevation -->
+  <text x="20" y="75" font-family="monospace" font-size="16" font-weight="bold" fill="#1e293b">II</text>
+  <path d="M 55 100 L 95 100 Q 105 90 115 100 L 128 100 L 134 107 L 142 52 L 150 96 C 156 70 185 70 202 100 L 255 100 Q 265 90 275 100 L 288 100 L 294 107 L 302 52 L 310 96 C 316 70 345 70 362 100 L 415 100 Q 425 90 435 100 L 448 100 L 454 107 L 462 52 L 470 96 C 476 70 505 70 522 100 L 575 100 Q 585 90 595 100 L 608 100 L 614 107 L 622 52 L 630 96 C 636 70 665 70 682 100 L 760 100" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <!-- Lead III: Prominent tombstone ST elevation -->
+  <text x="20" y="165" font-family="monospace" font-size="16" font-weight="bold" fill="#1e293b">III</text>
+  <path d="M 55 190 L 95 190 Q 105 182 115 190 L 128 190 L 135 202 L 143 136 L 151 178 C 158 152 192 152 206 190 L 255 190 Q 265 182 275 190 L 288 190 L 295 202 L 303 136 L 311 178 C 318 152 352 152 366 190 L 415 190 Q 425 182 435 190 L 448 190 L 455 202 L 463 136 L 471 178 C 478 152 512 152 526 190 L 575 190 Q 585 182 595 190 L 608 190 L 615 202 L 623 136 L 631 178 C 638 152 672 152 686 190 L 760 190" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <!-- Lead aVF: ST elevation -->
+  <text x="20" y="255" font-family="monospace" font-size="16" font-weight="bold" fill="#1e293b">aVF</text>
+  <path d="M 55 275 L 95 275 Q 105 266 115 275 L 128 275 L 134 282 L 142 230 L 150 269 C 156 247 188 247 204 275 L 255 275 Q 265 266 275 275 L 288 275 L 294 282 L 302 230 L 310 269 C 316 247 348 247 364 275 L 415 275 Q 425 266 435 275 L 448 275 L 454 282 L 462 230 L 470 269 C 476 247 508 247 524 275 L 575 275 Q 585 266 595 275 L 608 275 L 614 282 L 622 230 L 630 269 C 636 247 668 247 684 275 L 760 275" fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <!-- Lead aVL: Reciprocal ST depression -->
+  <text x="20" y="335" font-family="monospace" font-size="16" font-weight="bold" fill="#9f1239">aVL</text>
+  <path d="M 55 340 L 95 340 Q 105 334 115 340 L 128 340 L 135 344 L 142 308 L 150 356 L 178 358 Q 192 362 205 340 L 255 340 Q 265 334 275 340 L 288 340 L 295 344 L 302 308 L 310 356 L 338 358 Q 352 362 365 340 L 415 340 Q 425 334 435 340 L 448 340 L 455 344 L 462 308 L 470 356 L 498 358 Q 512 362 525 340 L 575 340 Q 585 334 595 340 L 608 340 L 615 344 L 622 308 L 630 356 L 658 358 Q 672 362 685 340 L 760 340" fill="none" stroke="#9f1239" stroke-width="2.2" stroke-linejoin="round"/>
+</svg>

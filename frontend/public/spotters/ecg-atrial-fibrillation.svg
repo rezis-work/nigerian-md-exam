@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360">
+  <defs>
+    <pattern id="sg" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#fecdd3" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="bg" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="url(#sg)"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#fda4af" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="360" fill="#fff1f2"/>
+  <rect width="800" height="360" fill="url(#bg)"/>
+  <text x="16" y="24" font-family="monospace" font-size="13" font-weight="bold" fill="#881337">25 mm/s  10 mm/mV  |  Rhythm Strip (Lead II &amp; Lead V1)</text>
+  
+  <text x="18" y="95" font-family="monospace" font-size="15" font-weight="bold" fill="#0f172a">II</text>
+  <path d="M 50 120 Q 58 115 66 123 Q 74 116 82 121 L 87 126 L 92 60 L 97 132 L 105 120 Q 118 106 130 120
+           Q 138 124 146 116 Q 154 123 162 117 Q 170 122 178 119 L 183 125 L 188 58 L 193 130 L 201 120 Q 213 107 226 120
+           Q 234 116 242 124 Q 250 115 258 123 Q 266 117 274 121 Q 286 116 298 122 Q 310 115 320 120 L 325 127 L 330 62 L 335 131 L 343 120 Q 355 107 368 120
+           Q 376 123 384 117 L 390 125 L 395 60 L 400 130 L 408 120 Q 420 108 432 120
+           Q 444 115 456 123 Q 468 116 480 122 Q 492 117 504 121 Q 516 116 528 123 Q 540 118 552 120 L 557 127 L 562 59 L 567 132 L 575 120 Q 587 106 600 120
+           Q 610 116 620 123 Q 630 117 640 121 L 645 126 L 650 61 L 655 130 L 663 120 Q 675 107 688 120
+           Q 700 124 712 116 Q 724 123 736 118 Q 748 122 762 119"
+        fill="none" stroke="#0f172a" stroke-width="2.3" stroke-linejoin="round"/>
+
+  <text x="18" y="235" font-family="monospace" font-size="15" font-weight="bold" fill="#0f172a">V1</text>
+  <path d="M 50 250 Q 56 244 62 255 Q 68 245 74 254 Q 80 246 86 250 L 90 236 L 94 294 L 100 250 Q 112 242 124 250
+           Q 132 256 140 244 Q 148 255 156 245 Q 164 254 172 246 Q 178 252 183 250 L 187 235 L 191 295 L 197 250 Q 209 242 221 250
+           Q 230 255 240 244 Q 250 256 260 245 Q 270 255 280 244 Q 290 254 300 245 Q 310 255 320 250 L 324 236 L 328 294 L 334 250 Q 346 242 358 250
+           Q 368 256 378 244 Q 384 252 390 250 L 394 236 L 398 295 L 404 250 Q 416 243 428 250
+           Q 438 256 448 244 Q 458 255 468 245 Q 478 255 488 244 Q 498 254 508 246 Q 518 256 528 245 Q 538 255 552 250 L 556 235 L 560 294 L 566 250 Q 578 242 590 250
+           Q 600 255 610 245 Q 620 256 630 244 Q 638 252 645 250 L 649 236 L 653 295 L 659 250 Q 671 243 683 250
+           Q 695 255 707 245 Q 719 256 731 245 Q 743 254 762 249"
+        fill="none" stroke="#0f172a" stroke-width="2.3" stroke-linejoin="round"/>
+  <text x="55" y="336" font-family="monospace" font-size="12" fill="#475569">HR: ~108 bpm (variable R–R)  |  QRS: 84 ms</text>
+        
+</svg>

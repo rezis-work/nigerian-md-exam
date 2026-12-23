@@ -1,0 +1,1873 @@
+[
+  {
+    "id": "mcq-mdcn-01",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_final"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "Severe Malaria",
+    "difficulty": "medium",
+    "year_tag": "MDCN High-Yield",
+    "stem": "A 6-year-old boy weighing 18 kg is brought to the Children's Emergency Room in Lagos with high-grade fever, 3 episodes of generalized tonic-clonic convulsions, and unarousable coma (Blantyre score 2/5). Blood film shows P. falciparum trophozoites (++++), blood glucose is 1.9 mmol/L, and PCV is 22%. After securing the airway and correcting hypoglycaemia, what is the single best immediate antimalarial drug and dose per FMOH Nigeria guidelines?",
+    "options": [
+      "IV Quinine 20 mg/kg loading dose in 5% dextrose over 4 hours",
+      "IV Artesunate 3.0 mg/kg at 0, 12, and 24 hours, followed by a full 3-day oral ACT",
+      "IV Artesunate 2.4 mg/kg at 0, 12, and 24 hours only",
+      "Oral Artemether-Lumefantrine via nasogastric tube immediately",
+      "IM Chloroquine 5 mg/kg 6-hourly"
+    ],
+    "correct_index": 1,
+    "explanation": "Under FMOH Nigeria & WHO guidelines, IV Artesunate is strictly first-line for severe malaria. Critically, children weighing LESS than 20 kg require a HIGHER dose of 3.0 mg/kg (not 2.4 mg/kg, which is for ≥20 kg) at 0, 12, and 24 hours, followed by a complete 3-day course of oral ACT once able to tolerate orally.",
+    "nigeria_guideline_note": "FMOH Nigeria NMEP trap: <20 kg children receive 3.0 mg/kg IV Artesunate (≥20 kg receive 2.4 mg/kg). Always complete with 3-day oral ACT.",
+    "source_citation": "FMOH Nigeria National Malaria Guidelines"
+  },
+  {
+    "id": "mcq-mdcn-02",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_final"
+    ],
+    "subject": "Obstetrics & Gynaecology",
+    "subtopic": "Eclampsia & MgSO4 Toxicity",
+    "difficulty": "hard",
+    "year_tag": "MDCN Recall Pattern",
+    "stem": "A 24-year-old primigravida at 36 weeks gestation admitted for eclampsia received the Pritchard loading dose of Magnesium Sulfate 4 hours ago. Before administering the next 5g IM maintenance dose, you note her respiratory rate is 10 breaths/min, deep tendon reflexes are absent, and urine output over the past 4 hours is 60 mL. What is your immediate next step?",
+    "options": [
+      "Give half the maintenance dose (2.5g IM) and recheck in 2 hours",
+      "Administer IV Diazepam 10 mg to prevent recurrent fits",
+      "Withhold Magnesium Sulfate and give 10 mL of 10% Calcium Gluconate IV slowly over 3–5 minutes",
+      "Administer IV Frusemide 40 mg to boost urine output before giving MgSO4",
+      "Switch immediately to IV Phenytoin loading dose"
+    ],
+    "correct_index": 2,
+    "explanation": "Absent patellar reflexes, respiratory depression (RR <16/min), and oliguria (<100 mL over 4 hours or <30 mL/hr) are classic signs of life-threatening Magnesium Sulfate toxicity. You must IMMEDIATELY withhold further MgSO4, support ventilation/oxygen, and administer the specific antidote: 10 mL of 10% Calcium Gluconate IV slowly.",
+    "nigeria_guideline_note": "MDCN & Final MB safety-critical rule: Before EVERY MgSO4 maintenance dose, verify knee jerk (+), RR ≥16/min, and Urine Output ≥30 mL/hr.",
+    "source_citation": "FMOH Nigeria Maternal Care Guidelines / Kwawukume O&G"
+  },
+  {
+    "id": "mcq-mdcn-03",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_final"
+    ],
+    "subject": "Community Health",
+    "subtopic": "Lassa Fever & IDSR",
+    "difficulty": "medium",
+    "year_tag": "NCDC High-Yield",
+    "stem": "A 32-year-old trader from Edo State presents in January with an 8-day history of high-grade fever unresponsive to Artemether-Lumefantrine and Amoxicillin-Clavulanate. She has exudative pharyngitis, retrosternal chest pain, mild facial puffiness, and oozing from venepuncture sites. Alongside strict isolation/PPE and sending blood for RT-PCR, which specific therapy and notification channel are indicated?",
+    "options": [
+      "IV Acyclovir and notify the hospital Medical Director only",
+      "IV Ribavirin and immediately notify the LGA Disease Surveillance and Notification Officer (DSNO)",
+      "Oral Doxycycline and notify NAFDAC",
+      "IV Artesunate and wait for PCR before isolation",
+      "Convalescent plasma only; no antiviral is used"
+    ],
+    "correct_index": 1,
+    "explanation": "This is classic Lassa fever (endemic state, dry season peak, fever unresponsive to antimalarials/antibiotics, exudative pharyngitis, facial oedema, bleeding). NCDC guidelines mandate immediate barrier isolation/PPE, IV Ribavirin (most effective early), and immediate notification via IDSR to the LGA DSNO.",
+    "nigeria_guideline_note": "NCDC Nigeria: Never wait for RT-PCR confirmation before isolating a suspected viral haemorrhagic fever case or notifying the LGA DSNO.",
+    "source_citation": "NCDC National Lassa Fever Guidelines"
+  },
+  {
+    "id": "mcq-mdcn-04",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_final"
+    ],
+    "subject": "Paediatrics",
+    "subtopic": "Severe Acute Malnutrition",
+    "difficulty": "hard",
+    "year_tag": "MDCN / Final MB Classic",
+    "stem": "An 18-month-old child presents with bilateral pitting pedal oedema, flaky-paint dermatosis, sparse reddish hair, MUAC of 10.4 cm, and watery diarrhoea without signs of circulatory shock. Which of the following interventions is CONTRAINDICATED during the initial stabilization phase (first 48 hours)?",
+    "options": [
+      "Starting cautious 2-hourly F-75 feeds",
+      "Administering broad-spectrum empirical antibiotics",
+      "Oral ReSoMal for rehydration",
+      "Routine IV Normal Saline bolus and oral Iron supplementation",
+      "Checking and treating hypoglycaemia with 10% dextrose"
+    ],
+    "correct_index": 3,
+    "explanation": "In Severe Acute Malnutrition (kwashiorkor/SAM), routine IV fluids (without shock) precipitate fatal fluid overload/heart failure, and iron during the stabilization phase worsens sepsis and oxidative free-radical injury. Use ReSoMal orally/NG and defer iron until the rehabilitation phase (F-100/RUTF).",
+    "nigeria_guideline_note": "WHO/FMOH Nigeria 10-Step SAM Protocol: Avoid IV fluids unless in true shock, never give frusemide for kwashiorkor oedema, and withhold iron in Phase 1.",
+    "source_citation": "Azubuike & Nkanginieme / WHO IMCI SAM Protocol"
+  },
+  {
+    "id": "mcq-mdcn-05",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_final"
+    ],
+    "subject": "Surgery",
+    "subtopic": "Typhoid Ileal Perforation",
+    "difficulty": "medium",
+    "year_tag": "Badoe / Final MB Classic",
+    "stem": "A 17-year-old male with a 2-week history of persistent fever and headache suddenly develops severe generalized abdominal pain and vomiting. On examination he is toxic, BP 85/55 mmHg, PR 128 bpm, abdomen is distended with board-like rigidity and absent bowel sounds. Erect CXR shows air under the right hemidiaphragm. What is the most appropriate immediate management priority?",
+    "options": [
+      "Rush immediately to the operating theatre before IV access to close the perforation",
+      "Aggressive resuscitation (IV crystalloids, NPO, NG tube, Foley catheter, IV Ceftriaxone + Metronidazole) prior to exploratory laparotomy",
+      "Conservative non-operative management with oral ciprofloxacin for 14 days",
+      "Perform diagnostic colonoscopy to localize the site of perforation",
+      "Give IV atropine and observe for 24 hours"
+    ],
+    "correct_index": 1,
+    "explanation": "This is Typhoid Ileal Perforation with generalized peritonitis and septic/hypovolaemic shock. The cardinal rule in West African surgery (Badoe) is 'Resuscitate, then Operate': stabilize haemodynamics with IV fluids, decompress with NG tube, monitor urine output, give broad-spectrum IV antibiotics (Ceftriaxone + Metronidazole), and then perform emergency laparotomy.",
+    "nigeria_guideline_note": "Operating on an unresuscitated toxic typhoid perforation patient carries extremely high anaesthetic mortality; brief aggressive resuscitation (2–6h) is mandatory.",
+    "source_citation": "Badoe's Principles and Practice of Surgery in the Tropics"
+  },
+  {
+    "id": "mcq-mdcn-06",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_final",
+      "mbbs_3rd",
+      "primary_wacp",
+      "primary_npmcn"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "HIV-TB Co-infection",
+    "difficulty": "hard",
+    "year_tag": "NACA / NTBLCP Update",
+    "stem": "A 38-year-old newly diagnosed HIV-positive man in Abuja tests positive for drug-susceptible pulmonary TB on sputum GeneXpert MTB/RIF. He is started on 2RHZE/4RH. Two weeks later, you initiate him on Nigeria's preferred first-line ART regimen (TLD: Tenofovir + Lamivudine + Dolutegravir). What critical dosage adjustment must be made?",
+    "options": [
+      "Halve the dose of Rifampicin to avoid hepatotoxicity",
+      "Increase Dolutegravir to 50 mg TWICE daily (add an extra 50 mg evening dose) throughout Rifampicin therapy",
+      "Defer ART for 6 months until TB therapy is completely finished",
+      "Stop Ethambutol because it interacts with Tenofovir",
+      "Replace Lamivudine with Nevirapine"
+    ],
+    "correct_index": 1,
+    "explanation": "Rifampicin is a potent inducer of UGT1A1 and CYP3A4 enzymes, drastically lowering Dolutegravir plasma levels. Under Nigeria's NACA/FMOH guidelines, patients co-treated with Rifampicin and TLD MUST receive an extra 50 mg dose of Dolutegravir 12 hours later (50 mg BD) until 2 weeks after completing Rifampicin.",
+    "nigeria_guideline_note": "NACA/FMOH Nigeria Test-and-Treat: TLD is first-line, ART starts within 2 weeks of pulmonary TB treatment, and Dolutegravir is doubled (50 mg BD) with Rifampicin.",
+    "source_citation": "NACA / FMOH Nigeria HIV & TB Guidelines"
+  },
+  {
+    "id": "mcq-mdcn-07",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_final"
+    ],
+    "subject": "Obstetrics & Gynaecology",
+    "subtopic": "Partograph & Obstructed Labour",
+    "difficulty": "medium",
+    "year_tag": "MDCN High-Yield",
+    "stem": "A 34-year-old Para 4+0 in active labour has cervical dilatation arrested at 6 cm for 4 hours, crossing the Action Line on the partograph. Uterine contractions are strong (4 in 10 min, lasting 50 seconds), fetal head is 4/5 palpable per abdomen with grade 3+ moulding, significant caput, and haematuria. What is the SINGLE MOST APPROPRIATE management?",
+    "options": [
+      "Augment labour with IV Oxytocin infusion to overcome arrest",
+      "Perform vacuum extraction immediately",
+      "Emergency Caesarean Section after resuscitation, IV antibiotics, and bladder catheterization",
+      "Wait another 2 hours and repeat vaginal examination",
+      "Give oral Misoprostol 25 mcg"
+    ],
+    "correct_index": 2,
+    "explanation": "Crossing the Action Line with strong contractions, high fetal head (4/5 palpable), severe moulding (3+), caput, and haematuria indicates OBSTRUCTED LABOUR (CPD). Giving Oxytocin in a multipara with obstructed labour causes catastrophic UTERINE RUPTURE. Immediate emergency Caesarean section is mandatory.",
+    "nigeria_guideline_note": "Critical MDCN safety trap: NEVER prescribe oxytocin for arrest of labour in the presence of strong contractions, severe moulding, or suspected CPD/obstructed labour.",
+    "source_citation": "WHO / Nigerian Partograph Protocol & Kwawukume O&G"
+  },
+  {
+    "id": "mcq-mdcn-08",
+    "exam_tracks": [
+      "mdcn",
+      "mbbs",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mdcn_medical",
+      "mbbs_3rd",
+      "mbbs_final",
+      "primary_wacp",
+      "primary_npmcn"
+    ],
+    "subject": "Pharmacology",
+    "subtopic": "Hypertension in Nigeria",
+    "difficulty": "medium",
+    "year_tag": "FMOH Guideline",
+    "stem": "A 52-year-old Nigerian civil servant with no diabetes, kidney disease, or heart failure has persistent Stage 1 essential hypertension (BP 152/96 mmHg on three separate visits). According to Nigerian Hypertension Guidelines, which single drug class is preferred as initial monotherapy?",
+    "options": [
+      "Calcium Channel Blocker (e.g., Amlodipine) or Thiazide-like diuretic",
+      "Beta-blocker (e.g., Atenolol) monotherapy",
+      "ACE inhibitor (e.g., Lisinopril) monotherapy",
+      "Alpha-blocker (e.g., Prazosin) monotherapy",
+      "Hydralazine monotherapy"
+    ],
+    "correct_index": 0,
+    "explanation": "In Black African patients with uncomplicated essential hypertension, dihydropyridine CCBs (Amlodipine) and Thiazide/Thiazide-like diuretics provide superior BP reduction and lower risk of ACEi-induced angioedema compared to ACEi monotherapy.",
+    "nigeria_guideline_note": "If the same patient had Diabetic Nephropathy or HFrEF, an ACEi/ARB would become compellingly indicated—read the stem carefully!",
+    "source_citation": "FMOH Nigeria Standard Treatment Guidelines"
+  },
+  {
+    "id": "mcq-mdcn-09",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_dental"
+    ],
+    "subject": "Oral Surgery & Pathology",
+    "subtopic": "Odontogenic Tumours in West Africa",
+    "difficulty": "medium",
+    "year_tag": "MDCN Dental High-Yield",
+    "stem": "A 29-year-old man presents to a Nigerian dental clinic with a painless, slow-growing multilocular swelling of the posterior mandible causing facial asymmetry and root resorption. Orthopantomogram shows a classic 'soap-bubble' multilocular radiolucency. What is the most likely diagnosis?",
+    "options": [
+      "Periapical radicular cyst",
+      "Ameloblastoma",
+      "Osteosarcoma",
+      "Mucocele",
+      "Acute apical abscess"
+    ],
+    "correct_index": 1,
+    "explanation": "Ameloblastoma is the most common clinically significant odontogenic tumour in Nigeria/West Africa, classically affecting the posterior mandible with a painless swelling and a multilocular 'soap-bubble' or 'honeycomb' radiolucency on radiograph.",
+    "nigeria_guideline_note": "Ameloblastoma accounts for a disproportionately high share of jaw tumours in Nigerian oral surgery clinics and requires wide surgical excision with clear margins to prevent recurrence.",
+    "source_citation": "Nigerian Oral & Maxillofacial Surgery Curriculum"
+  },
+  {
+    "id": "mcq-mbbs2-01",
+    "exam_tracks": [
+      "mbbs",
+      "primaries",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_npmcn",
+      "mdcn_medical"
+    ],
+    "subject": "Anatomy",
+    "subtopic": "Upper Limb Nerve Injuries",
+    "difficulty": "medium",
+    "year_tag": "2nd MB / WACS Classic",
+    "stem": "A 26-year-old motorcyclist sustains a closed mid-shaft fracture of the right humerus. On neurological exam he cannot extend his right wrist or metacarpophalangeal joints ('wrist drop'), and has sensory loss over the dorsal first web space, yet elbow extension remains intact. Which nerve is injured and why is elbow extension preserved?",
+    "options": [
+      "Axillary nerve; triceps is supplied by the ulnar nerve",
+      "Radial nerve in the spiral groove; branches to the long and medial heads of triceps arise proximally in the axilla",
+      "Posterior interosseous nerve; sensory branches are preserved",
+      "Median nerve in the cubital fossa; triceps is supplied by musculocutaneous nerve",
+      "Ulnar nerve behind medial epicondyle; radial nerve supplies triceps"
+    ],
+    "correct_index": 1,
+    "explanation": "The radial nerve runs directly in the radial (spiral) groove of the mid-shaft humerus. Injury here causes wrist drop and anaesthesia over the anatomical snuffbox/1st dorsal web space, while sparing triceps extension because the motor branches to the long and medial heads arise proximally before the spiral groove.",
+    "nigeria_guideline_note": "High-yield 2nd MB Viva & WACS Primary pearl: Distinguish spiral groove injury (wrist drop + sensory loss, triceps spared) from posterior interosseous nerve injury (finger drop, NO sensory loss, wrist extension partially preserved via ECRL).",
+    "source_citation": "Moore's Clinically Oriented Anatomy / Harold Ellis"
+  },
+  {
+    "id": "mcq-mbbs2-02",
+    "exam_tracks": [
+      "mbbs",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd",
+      "primary_wacs",
+      "primary_npmcn"
+    ],
+    "subject": "Anatomy",
+    "subtopic": "Cubital Fossa Relations",
+    "difficulty": "easy",
+    "year_tag": "2nd MB Steeplechase",
+    "stem": "During venepuncture of the median cubital vein in the cubital fossa, which anatomical structure directly separates the superficial vein from the underlying brachial artery and median nerve, protecting them from inadvertent needle puncture?",
+    "options": [
+      "Flexor retinaculum",
+      "Bicipital aponeurosis (lacertus fibrosus)",
+      "Pronator teres humeral head",
+      "Supinator arcade of Frohse",
+      "Interosseous membrane"
+    ],
+    "correct_index": 1,
+    "explanation": "The bicipital aponeurosis (lacertus fibrosus) passes medially from the biceps tendon into the deep fascia of the forearm, forming part of the roof of the cubital fossa directly between the median cubital vein superficially and the brachial artery/median nerve deeply.",
+    "nigeria_guideline_note": "Remember cubital fossa contents Medial -> Lateral with mnemonic MBBR (Median nerve, Brachial artery, Biceps tendon, Radial nerve).",
+    "source_citation": "Harold Ellis Clinical Anatomy"
+  },
+  {
+    "id": "mcq-mbbs2-03",
+    "exam_tracks": [
+      "mbbs",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd",
+      "primary_wacp",
+      "primary_wacs",
+      "primary_npmcn"
+    ],
+    "subject": "Physiology",
+    "subtopic": "Renal Tubule & Diuretics",
+    "difficulty": "medium",
+    "year_tag": "2nd MB / WACP Core",
+    "stem": "A patient with acute pulmonary oedema receives IV Frusemide. Which specific nephron segment and transporter does this drug inhibit, and what is its direct effect on the medullary countercurrent osmotic gradient?",
+    "options": [
+      "Proximal convoluted tubule SGLT2; increases medullary hypertonicity",
+      "Thick ascending limb of Loop of Henle NKCC2 co-transporter; abolishes/reduces the medullary osmotic gradient",
+      "Distal convoluted tubule NCC co-transporter; increases calcium excretion",
+      "Collecting duct ENaC channel; causes hyperkalaemia",
+      "Thin descending limb aquaporin-1; blocks urea recycling"
+    ],
+    "correct_index": 1,
+    "explanation": "Frusemide inhibits the Na+/K+/2Cl- (NKCC2) symporter on the luminal membrane of the Thick Ascending Limb (TAL) of the Loop of Henle. Because TAL active solute transport drives the countercurrent multiplier, loop diuretics blunt the medullary osmotic gradient and produce brisk natriuresis, diuresis, hypokalaemia, and hypercalciuria.",
+    "nigeria_guideline_note": "Classic 2nd MB & WACP Primary contrast: Loop diuretics cause hypercalciuria ('Loops Lose Calcium'), whereas Thiazides cause hypocalciuria (helpful in calcium nephrolithiasis).",
+    "source_citation": "Guyton & Hall Textbook of Medical Physiology"
+  },
+  {
+    "id": "mcq-mbbs2-04",
+    "exam_tracks": [
+      "mbbs",
+      "primaries",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd",
+      "primary_wacp",
+      "primary_npmcn",
+      "mdcn_medical"
+    ],
+    "subject": "Biochemistry",
+    "subtopic": "Pentose Phosphate Pathway & G6PD",
+    "difficulty": "medium",
+    "year_tag": "2nd MB / Nigerian Clinical",
+    "stem": "A 4-day-old male neonate in Ibadan whose clothes were stored with naphthalene (camphor) balls develops severe jaundice, dark urine, and acute anaemia. Peripheral smear shows bite cells and Heinz bodies. Deficiency of which enzyme directly impairs NADPH generation needed to maintain reduced glutathione in RBCs?",
+    "options": [
+      "Pyruvate kinase",
+      "Glucose-6-phosphate dehydrogenase (G6PD)",
+      "Hexokinase",
+      "UDP-glucuronosyltransferase",
+      "ALA synthase"
+    ],
+    "correct_index": 1,
+    "explanation": "G6PD is the rate-limiting enzyme of the Pentose Phosphate Pathway (HMP shunt), which is the ONLY source of NADPH in mature erythrocytes. Without NADPH, glutathione cannot be reduced to neutralize reactive oxygen species triggered by naphthalene/menthol/infections, leading to Heinz bodies, bite cells, and intravascular haemolysis.",
+    "nigeria_guideline_note": "In Nigerian neonatology & 2nd MB Biochemistry, camphor/naphthalene balls and mentholated dusting powders ('Robb'/mentholatum) are classic exam triggers for G6PD neonatal jaundice & kernicterus.",
+    "source_citation": "Harper's Illustrated Biochemistry / Azubuike Paediatrics"
+  },
+  {
+    "id": "mcq-mbbs3-01",
+    "exam_tracks": [
+      "mbbs",
+      "primaries",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd",
+      "primary_wacp",
+      "primary_wacs",
+      "primary_npmcn",
+      "mdcn_medical"
+    ],
+    "subject": "Pathology",
+    "subtopic": "Endemic Burkitt Lymphoma",
+    "difficulty": "medium",
+    "year_tag": "3rd MB / Primaries Classic",
+    "stem": "A 6-year-old boy from South-West Nigeria presents with a rapidly enlarging painless swelling of the right maxilla displacing his teeth. Biopsy reveals sheets of uniform intermediate-sized lymphoid cells interspersed with pale phagocytic macrophages producing a 'starry-sky' appearance. Which chromosomal translocation and viral co-factor are classically associated with this tumour?",
+    "options": [
+      "t(9;22) BCR-ABL and HTLV-1",
+      "t(8;14) c-MYC and Epstein-Barr Virus (EBV)",
+      "t(14;18) BCL-2 and HHV-8",
+      "t(15;17) PML-RARA and Hepatitis C virus",
+      "t(11;14) Cyclin D1 and HPV-16"
+    ],
+    "correct_index": 1,
+    "explanation": "Endemic (African) Burkitt lymphoma classically presents as a jaw mass in Nigerian children, linked to EBV and chronic holoendemic P. falciparum malaria, driven by the t(8;14) translocation activating c-MYC, and showing the pathognomonic 'starry-sky' histology.",
+    "nigeria_guideline_note": "3rd MB Pathology & Final MB Paeds staple: Watch for Tumour Lysis Syndrome (hyperkalaemia, hyperuricaemia, hyperphosphataemia, hypocalcaemia) right after starting chemotherapy!",
+    "source_citation": "Robbins & Cotran Pathologic Basis of Disease"
+  },
+  {
+    "id": "mcq-mbbs3-02",
+    "exam_tracks": [
+      "mbbs",
+      "primaries",
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd",
+      "primary_wacp",
+      "primary_npmcn",
+      "mdcn_medical"
+    ],
+    "subject": "Pharmacology",
+    "subtopic": "Organophosphate Toxicology",
+    "difficulty": "medium",
+    "year_tag": "3rd MB / Emergency Pharm",
+    "stem": "A farmer in Ogun State accidentally inhales an organophosphate insecticide ('Sniper'/DDVP) and presents with profuse salivation, pinpoint pupils, wheezing, bradycardia, and muscle fasciculations. After airway protection and decontamination, what is the pharmacological rationale for administering BOTH Atropine and Pralidoxime?",
+    "options": [
+      "Atropine reverses nicotinic paralysis; Pralidoxime blocks muscarinic bronchorrhoea",
+      "Atropine competitively antagonizes muscarinic receptors (drying bronchial secretions); Pralidoxime reactivates phosphorylated acetylcholinesterase before 'aging' to reverse nicotinic weakness",
+      "Atropine chelates the organophosphate; Pralidoxime stimulates adrenergic receptors",
+      "Both drugs directly inhibit GABA receptors to stop seizures",
+      "Pralidoxime is sufficient alone; Atropine is only for tachycardia"
+    ],
+    "correct_index": 1,
+    "explanation": "Atropine blocks excess acetylcholine at muscarinic receptors (life-saving for bronchorrhoea, bronchospasm, bradycardia) but has NO effect at nicotinic neuromuscular junctions. Pralidoxime (2-PAM) cleaves the organophosphate from AChE if given early (before 'aging'), restoring neuromuscular transmission.",
+    "nigeria_guideline_note": "Titrate IV Atropine until bronchial secretions clear (atropinization)—do NOT stop just because pupils dilate or heart rate rises.",
+    "source_citation": "Katzung Basic & Clinical Pharmacology"
+  },
+  {
+    "id": "mcq-mbbs3-03",
+    "exam_tracks": [
+      "mbbs",
+      "primaries"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd",
+      "primary_wacp",
+      "primary_npmcn"
+    ],
+    "subject": "Microbiology & Parasitology",
+    "subtopic": "Tropical Parasitology",
+    "difficulty": "medium",
+    "year_tag": "3rd MB Spotting",
+    "stem": "A 14-year-old boy from a rural riverine community in Niger State presents with painless terminal haematuria. Urine microscopy shows large oval ova with a prominent TERMINAL SPINE. Which organism is responsible and what long-term bladder malignancy is it associated with?",
+    "options": [
+      "Schistosoma mansoni — Transitional cell carcinoma",
+      "Schistosoma haematobium — Squamous cell carcinoma of the bladder",
+      "Schistosoma japonicum — Adenocarcinoma of the colon",
+      "Wuchereria bancrofti — Renal cell carcinoma",
+      "Onchocerca volvulus — Bladder sarcoma"
+    ],
+    "correct_index": 1,
+    "explanation": "Schistosoma haematobium eggs have a characteristic TERMINAL spine (S. mansoni has a lateral spine) and reside in the vesical venous plexus, causing painless terminal haematuria, bladder wall calcification, and predisposing to Squamous Cell Carcinoma of the urinary bladder. Treatment is Praziquantel 40 mg/kg single oral dose.",
+    "nigeria_guideline_note": "Urinary schistosomiasis is endemic across many Nigerian states; always collect a midday (10am–2pm) terminal urine sample for highest egg yield!",
+    "source_citation": "Nigerian Medical Microbiology & Parasitology Curriculum"
+  },
+  {
+    "id": "mcq-prim-01",
+    "exam_tracks": [
+      "primaries",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "primary_wacs",
+      "primary_npmcn",
+      "mbbs_2nd"
+    ],
+    "subject": "Anatomy",
+    "subtopic": "Inguinal Canal & Hernia Surgery",
+    "difficulty": "hard",
+    "year_tag": "WACS Surgical Primary",
+    "stem": "During an open inguinal hernia repair, the surgical resident identifies the hernial sac protruding through Hesselbach's triangle MEDIAL to the inferior epigastric vessels. Which structures form the boundaries of Hesselbach's triangle?",
+    "options": [
+      "Inferior epigastric vessels (lateral), lateral border of rectus abdominis (medial), inguinal ligament (inferior)",
+      "Femoral vein (lateral), lacunar ligament (medial), pectineal ligament (inferior)",
+      "Sartorius (lateral), adductor longus (medial), inguinal ligament (superior)",
+      "External oblique aponeurosis (lateral), conjoint tendon (medial), pubic symphysis (inferior)",
+      "Deep inguinal ring (lateral), superficial inguinal ring (medial), Cooper's ligament (inferior)"
+    ],
+    "correct_index": 0,
+    "explanation": "Direct inguinal hernias protrude through Hesselbach's triangle, bounded laterally by the inferior epigastric vessels, medially by the lateral border of rectus abdominis (linea semilunaris), and inferiorly by the inguinal ligament. Indirect hernias enter the deep ring LATERAL to the inferior epigastric vessels.",
+    "nigeria_guideline_note": "WACS Primary favourite: Direct hernias are covered by transversalis fascia and external spermatic fascia (not internal spermatic fascia) and rarely descend into the scrotum.",
+    "source_citation": "Harold Ellis Clinical Anatomy / WACS Primary Syllabus"
+  },
+  {
+    "id": "mcq-prim-02",
+    "exam_tracks": [
+      "primaries",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "primary_wacp",
+      "primary_npmcn",
+      "mbbs_2nd"
+    ],
+    "subject": "Physiology",
+    "subtopic": "Acid-Base & Winter's Formula",
+    "difficulty": "hard",
+    "year_tag": "WACP Physician Primary",
+    "stem": "A 22-year-old with Type 1 Diabetes Mellitus presents in DKA. Arterial blood gas shows: pH 7.18, HCO3- 10 mEq/L, PaCO2 24 mmHg, Na+ 138 mEq/L, Cl- 102 mEq/L. What is the exact acid-base disturbance?",
+    "options": [
+      "High Anion Gap Metabolic Acidosis (HAGMA) with appropriate respiratory compensation",
+      "Normal Anion Gap Metabolic Acidosis with superimposed respiratory acidosis",
+      "HAGMA with superimposed primary respiratory alkalosis",
+      "Primary respiratory acidosis with metabolic compensation",
+      "Metabolic alkalosis with respiratory compensation"
+    ],
+    "correct_index": 0,
+    "explanation": "Anion gap = Na+ - (Cl- + HCO3-) = 138 - (102 + 10) = 26 mEq/L (elevated >12 -> HAGMA). Using Winter's formula: Expected PaCO2 = (1.5 × 10) + 8 ± 2 = 23 ± 2 mmHg (21–25 mmHg). Measured PaCO2 of 24 mmHg falls squarely within the expected range, confirming appropriate respiratory compensation.",
+    "nigeria_guideline_note": "WACP & NPMCN Internal Medicine Primaries love exact Winter's Formula calculations—always compute Anion Gap first, then check compensation.",
+    "source_citation": "Ganong's Review of Medical Physiology"
+  },
+  {
+    "id": "mcq-prim-03",
+    "exam_tracks": [
+      "primaries",
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "primary_wacs",
+      "primary_wacp",
+      "primary_npmcn",
+      "mbbs_3rd"
+    ],
+    "subject": "Pathology",
+    "subtopic": "Haemodynamics & Thrombosis",
+    "difficulty": "medium",
+    "year_tag": "NPMCN / WACS Primary",
+    "stem": "At autopsy following sudden postoperative collapse, a pulmonary artery embolus displays alternating pale layers of platelets/fibrin and dark layers of red blood cells macroscopically and microscopically. What are these striations called and what do they prove?",
+    "options": [
+      "Aschoff bodies — proves rheumatic carditis",
+      "Lines of Zahn — proves the thrombus formed ante-mortem in flowing blood",
+      "Psammoma bodies — proves dystrophic calcification",
+      "Councilman bodies — proves viral hepatic apoptosis",
+      "Negri bodies — proves post-mortem clotting"
+    ],
+    "correct_index": 1,
+    "explanation": "Lines of Zahn are alternating laminations of pale platelet/fibrin bands and darker RBC-rich layers. Because they require active blood flow to form, their presence definitively proves an ante-mortem thrombus rather than a post-mortem 'chicken-fat / currant-jelly' clot.",
+    "nigeria_guideline_note": "Tested across 3rd MB Morbid Anatomy, WACS Surgery Primaries, and WACP Primaries.",
+    "source_citation": "Robbins & Cotran Pathologic Basis of Disease"
+  },
+  {
+    "id": "mcq-prim-04",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_wacp",
+      "primary_npmcn"
+    ],
+    "subject": "Biochemistry",
+    "subtopic": "Enzyme Kinetics & Pharmacology",
+    "difficulty": "hard",
+    "year_tag": "WACP Primary Core",
+    "stem": "In Michaelis-Menten enzyme kinetics, how does a pure COMPETITIVE inhibitor alter the apparent Km and Vmax of an enzyme-catalysed reaction?",
+    "options": [
+      "Increases apparent Km; Vmax remains unchanged",
+      "Km remains unchanged; decreases Vmax",
+      "Decreases both apparent Km and Vmax proportionally",
+      "Increases both apparent Km and Vmax",
+      "Decreases apparent Km; Vmax remains unchanged"
+    ],
+    "correct_index": 0,
+    "explanation": "A competitive inhibitor binds reversibly to the active site, raising the substrate concentration needed to achieve half-maximal velocity (higher apparent Km). Because excess substrate can outcompete the inhibitor, Vmax remains unchanged (on Lineweaver-Burk plot, lines intersect on the Y-axis).",
+    "nigeria_guideline_note": "Compare with Non-competitive inhibition (Km unchanged, Vmax decreased) and Uncompetitive inhibition (both Km and Vmax decreased).",
+    "source_citation": "Harper's Illustrated Biochemistry"
+  },
+  {
+    "id": "ai-mcq-mbbs-a2743e8988",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_final"
+    ],
+    "subject": "Paediatrics",
+    "subtopic": "Rehydration in severe acute malnutrition",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A 10-month-old child with a MUAC of 10.8 cm is admitted with severe acute malnutrition and watery diarrhoea. The child is clinically dehydrated but has no evidence of hypovolaemic shock. Which rehydration plan best follows the inpatient stabilization protocol?",
+    "options": [
+      "Give ReSoMal orally or by nasogastric tube at 5 mL/kg every 30 minutes for 2 hours, then 5–10 mL/kg/hour.",
+      "Give Ringer’s lactate 15 mL/kg intravenously over 1 hour as routine treatment for dehydration in severe acute malnutrition.",
+      "Give half-strength Darrow’s solution with 5% dextrose intravenously at 15 mL/kg over 1 hour despite the absence of shock.",
+      "Give standard oral rehydration solution at 5 mL/kg every 30 minutes for 2 hours, then 5–10 mL/kg/hour, instead of ReSoMal.",
+      "Withhold oral and nasogastric rehydration and give a diuretic to reduce the risk of oedema."
+    ],
+    "correct_index": 0,
+    "explanation": "For dehydration in severe acute malnutrition without hypovolaemic shock, the protocol recommends ReSoMal orally or by nasogastric tube: 5 mL/kg every 30 minutes for 2 hours, followed by 5–10 mL/kg/hour. IV fluids are reserved for true hypovolaemic shock because routine IV fluid administration carries a risk of fatal heart failure. The specified IV fluid regimen is therefore not appropriate without shock, and the protocol specifies ReSoMal rather than standard oral rehydration solution for this plan.",
+    "nigeria_guideline_note": "In severe acute malnutrition, use oral or nasogastric ReSoMal for dehydration and reserve IV fluids for true hypovolaemic shock.",
+    "source_citation": "Severe Acute Malnutrition (SAM) & Sickle Cell Disease Crises in Nigerian Paediatrics",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-a2743e8988"
+  },
+  {
+    "id": "ai-mcq-mbbs-75ccad5cd1",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Pharmacology",
+    "subtopic": "Severe malaria treatment in a child weighing less than 20 kg",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 4-year-old child weighing 16 kg is admitted to a Nigerian hospital with parasitologically confirmed malaria, impaired consciousness and a blood glucose of 1.9 mmol/L. Which antimalarial regimen is indicated?",
+    "options": [
+      "IV artesunate 3.0 mg/kg at 0, 12 and 24 hours, then daily until oral therapy is tolerated; give a full 3-day oral ACT course thereafter",
+      "IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then stop parenteral treatment and give a single dose of oral ACT",
+      "Oral artemether-lumefantrine for 3 days as the sole initial treatment, despite impaired consciousness",
+      "IV quinine until the child is alert, followed by no further antimalarial treatment",
+      "IV artesunate 3.0 mg/kg once, followed immediately by a 3-day oral ACT course"
+    ],
+    "correct_index": 0,
+    "explanation": "This child has severe malaria and weighs less than 20 kg, so the Nigerian guideline specifies IV artesunate 3.0 mg/kg at 0, 12 and 24 hours, then daily until oral therapy is tolerated, with at least 24 hours of parenteral treatment and a full 3-day oral ACT course. The 2.4 mg/kg dose is for patients outside the under-20-kg group; oral-only treatment is unsuitable initially in severe disease, and a single artesunate dose is not the recommended schedule. Correct the accompanying hypoglycaemia with 10% dextrose.",
+    "nigeria_guideline_note": "In severe malaria, Nigerian guidance uses IV artesunate first-line and requires a full 3-day oral ACT course once oral treatment is tolerated.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-75ccad5cd1"
+  },
+  {
+    "id": "ai-mcq-mbbs-8fc4ff0727",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Microbiology & Parasitology",
+    "subtopic": "Immediate infection prevention and control for suspected Lassa fever",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "During the dry season, a patient from Edo State is assessed at a Nigerian hospital with an illness considered highly suspicious for Lassa fever. RT-PCR has not yet been performed. What is the most appropriate immediate infection-prevention action?",
+    "options": [
+      "Immediately isolate the patient and use full PPE, including gloves, gown, face shield or goggles, and a medical mask",
+      "Wait for a positive RT-PCR result before isolating the patient or using PPE",
+      "Proceed with invasive procedures before isolation so that diagnostic samples can be obtained quickly",
+      "Place the patient in a general ward while awaiting confirmation, using a medical mask only if symptoms worsen",
+      "Discharge the patient to reduce exposure in the hospital and arrange testing as an outpatient"
+    ],
+    "correct_index": 0,
+    "explanation": "NCDC guidance calls for immediate isolation and full PPE for a suspected Lassa fever case; isolation should not wait for laboratory confirmation. Unnecessary invasive procedures should be avoided. Safely collect whole blood for RT-PCR and arrange notification and appropriate care while maintaining IPC.",
+    "nigeria_guideline_note": "NCDC requires immediate isolation and full barrier PPE for suspected Lassa fever, without waiting for RT-PCR confirmation.",
+    "source_citation": "NCDC National Guidelines for Lassa Fever Case Management & IPC",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-8fc4ff0727"
+  },
+  {
+    "id": "ai-mcq-primaries-27de9e2f94",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_wacp"
+    ],
+    "subject": "Microbiology & Parasitology",
+    "subtopic": "Uncomplicated malaria in the first trimester of pregnancy",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A woman at 9 weeks’ gestation has fever and a positive malaria rapid diagnostic test. She is haemodynamically stable, alert, tolerating oral medication and has no features of severe malaria. Artemether-lumefantrine is available. What is the preferred treatment?",
+    "options": [
+      "Artemether-lumefantrine for 3 days, taken with a fatty meal",
+      "Oral quinine plus clindamycin, because artemether-lumefantrine is contraindicated in the first trimester",
+      "Intermittent preventive treatment with sulfadoxine-pyrimethamine as treatment for the current infection",
+      "Artesunate-amodiaquine as the required first-line regimen in the first trimester",
+      "Withhold antimalarial treatment until the second trimester"
+    ],
+    "correct_index": 0,
+    "explanation": "This is parasitologically confirmed uncomplicated malaria in the first trimester. Updated WHO/FMOH guidance in the provided material recommends artemether-lumefantrine as the preferred treatment in this setting; oral quinine plus clindamycin is an alternative where AL is unavailable. IPTp-SP is preventive therapy beginning at 13 weeks, not treatment for this acute infection. The other options either select a non-preferred regimen or delay necessary treatment.",
+    "nigeria_guideline_note": "In the provided updated Nigerian guidance, AL is preferred for uncomplicated malaria in the first trimester, with quinine plus clindamycin an alternative when AL is unavailable.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-27de9e2f94"
+  },
+  {
+    "id": "ai-mcq-mdcn-29c133215f",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Paediatrics",
+    "subtopic": "Rehydration and iron use in severe acute malnutrition",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A 20-month-old child with bilateral pitting pedal oedema and severe wasting has profuse diarrhoea. The child is alert, has no clinical features of hypovolaemic shock, and is being managed in the stabilization phase of severe acute malnutrition. Which plan is most appropriate?",
+    "options": [
+      "Give ReSoMal orally or by nasogastric tube at 5 mL/kg every 30 minutes for 2 hours, then 5–10 mL/kg/hour; withhold iron until rehabilitation.",
+      "Give IV Ringer's lactate at 15 mL/kg over 1 hour and start iron immediately to correct likely deficiency.",
+      "Give standard high-sodium oral rehydration solution at 5–10 mL/kg/hour and start iron during stabilization.",
+      "Give ReSoMal orally or by nasogastric tube at the specified schedule, but add iron immediately because oedema indicates iron deficiency.",
+      "Restrict all oral and nasogastric fluids, give IV half-strength Darrow's solution with dextrose, and withhold iron until rehabilitation."
+    ],
+    "correct_index": 0,
+    "explanation": "In severe acute malnutrition without hypovolaemic shock, rehydration should be with low-sodium, higher-potassium ReSoMal orally or by nasogastric tube: 5 mL/kg every 30 minutes for 2 hours, then 5–10 mL/kg/hour. IV fluids are reserved for true hypovolaemic shock because of the risk of fatal heart failure. Iron is withheld during stabilization and introduced in rehabilitation when the child is gaining weight. Standard high-sodium ORS and early iron are therefore inappropriate in this scenario.",
+    "nigeria_guideline_note": "In Nigerian paediatric SAM care, avoid routine IV rehydration without shock and withhold iron until the rehabilitation phase.",
+    "source_citation": "Severe Acute Malnutrition (SAM) & Sickle Cell Disease Crises in Nigerian Paediatrics",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-29c133215f"
+  },
+  {
+    "id": "ai-mcq-mdcn-5f62ec2f69",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Paediatrics",
+    "subtopic": "Severe acute malnutrition and dehydration",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 20-month-old child with bilateral pitting pedal oedema and severe wasting is admitted with diarrhoea and signs of dehydration. The child is alert, has warm extremities and a palpable pulse, with no evidence of hypovolaemic shock. Which fluid approach is most appropriate?",
+    "options": [
+      "Give IV Ringer's lactate routinely, then add frusemide to reduce the oedema",
+      "Give ReSoMal orally or by nasogastric tube, 5 mL/kg every 30 minutes for 2 hours, then 5–10 mL/kg/hour",
+      "Give rapid IV normal saline boluses until the oedema resolves",
+      "Withhold all fluid because oedema excludes dehydration",
+      "Give oral standard low-osmolarity ORS at 20 mL/kg every 30 minutes for 2 hours"
+    ],
+    "correct_index": 1,
+    "explanation": "This child has severe acute malnutrition with dehydration but no hypovolaemic shock. The recommended approach is ReSoMal orally or by nasogastric tube, starting at 5 mL/kg every 30 minutes for 2 hours, then 5–10 mL/kg/hour. Routine IV fluids can precipitate fatal heart failure in SAM and are reserved for true hypovolaemic shock. Frusemide should never be given for kwashiorkor oedema, and oedema does not rule out dehydration.",
+    "nigeria_guideline_note": "In SAM, use oral or NG ReSoMal for dehydration and reserve IV fluids for true hypovolaemic shock.",
+    "source_citation": "Severe Acute Malnutrition (SAM) & Sickle Cell Disease Crises in Nigerian Paediatrics",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-5f62ec2f69"
+  },
+  {
+    "id": "ai-mcq-mdcn-76756934f1",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "Parasitological confirmation of malaria",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A 24-year-old adult in Nigeria presents with fever, chills, and headache. Malaria is suspected, but no diagnostic test has yet been performed. According to the national guideline, what should be done before starting antimalarial treatment?",
+    "options": [
+      "Start artemether-lumefantrine based on the symptoms alone",
+      "Confirm malaria using an mRDT or light microscopy",
+      "Start oral quinine and request microscopy only if symptoms persist",
+      "Prescribe an antibiotic and reassess after 48 hours",
+      "Treat empirically with artesunate-amodiaquine without testing"
+    ],
+    "correct_index": 1,
+    "explanation": "The FMOH/NMEP guideline requires parasitological confirmation of suspected malaria before antimalarial treatment, using an mRDT or light microscopy. Starting an ACT solely on symptoms or waiting to test until after treatment is not guideline-concordant; IV artesunate is for severe malaria, not routine suspected uncomplicated malaria.",
+    "nigeria_guideline_note": "In Nigeria, confirm suspected malaria with an mRDT or microscopy before initiating antimalarial therapy.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-76756934f1"
+  },
+  {
+    "id": "ai-mcq-mbbs-0435ca914d",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Microbiology & Parasitology",
+    "subtopic": "Parasitological confirmation before malaria treatment",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A stable, non-pregnant adult in a Nigerian outpatient clinic has fever and chills and is suspected of having malaria. No malaria test has yet been performed. What is the most appropriate next step before initiating antimalarial treatment?",
+    "options": [
+      "Perform an mRDT or light microscopy, and use the result to guide treatment",
+      "Start artemether-lumefantrine immediately and test only if symptoms persist",
+      "Start IV artesunate because any suspected malaria may become severe",
+      "Give intermittent preventive treatment with sulfadoxine-pyrimethamine",
+      "Start oral quinine and arrange microscopy only after completing treatment"
+    ],
+    "correct_index": 0,
+    "explanation": "The Nigerian malaria guideline requires parasitological confirmation with an mRDT or light microscopy before antimalarial therapy. Empiric treatment before testing is not the recommended approach; IV artesunate is for severe malaria, and IPTp-SP is preventive therapy in pregnancy, not treatment for this patient.",
+    "nigeria_guideline_note": "For suspected malaria in Nigeria, obtain an mRDT or microscopy result before starting antimalarial treatment.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-0435ca914d"
+  },
+  {
+    "id": "ai-mcq-mdcn-654fd5fbb5",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "Uncomplicated malaria in the first trimester",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A woman at 9 weeks' gestation presents with a short history of fever and headache. She is haemodynamically stable, has no features of severe malaria, and her malaria rapid diagnostic test is positive. According to the updated Nigerian guidance in the source material, which treatment is preferred?",
+    "options": [
+      "Artemether-lumefantrine for 3 days, taken with a fatty meal.",
+      "Oral quinine plus clindamycin as the preferred regimen, because artemether-lumefantrine is not recommended in the first trimester.",
+      "Sulfadoxine-pyrimethamine as treatment for the acute episode, because she is in the first trimester.",
+      "IV artesunate at 0, 12 and 24 hours, followed by a full 3-day oral ACT course.",
+      "No antimalarial treatment until she reaches the second trimester; provide an insecticide-treated net in the meantime."
+    ],
+    "correct_index": 0,
+    "explanation": "She has parasitologically confirmed uncomplicated malaria in the first trimester. The updated WHO/FMOH guidance stated in the source recommends artemether-lumefantrine as the preferred treatment; it should be taken with a fatty meal to maximise lumefantrine absorption. Oral quinine plus clindamycin is an alternative where AL is unavailable, not the preferred option here. Sulfadoxine-pyrimethamine is used for IPTp from at least 13 weeks, not as treatment for this acute episode. IV artesunate is for severe malaria, and treatment should not be deferred.",
+    "nigeria_guideline_note": "For confirmed uncomplicated malaria in the first trimester, the updated Nigerian guidance prefers artemether-lumefantrine; quinine plus clindamycin is an alternative where AL is unavailable.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-654fd5fbb5"
+  },
+  {
+    "id": "ai-mcq-mdcn-0529d92b22",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Community Health",
+    "subtopic": "Levels of prevention",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A public health clinic offers cervical screening to detect precancerous lesions in women who have no symptoms. Which level of prevention does this activity represent?",
+    "options": [
+      "Primordial prevention",
+      "Primary prevention",
+      "Secondary prevention",
+      "Tertiary prevention",
+      "Rehabilitation"
+    ],
+    "correct_index": 2,
+    "explanation": "Cervical screening is an example of secondary prevention because it aims at early detection and prompt management of disease or precancerous change. Primordial prevention prevents the emergence of risk factors, primary prevention includes measures such as immunization and ITNs, and tertiary prevention limits disability or supports rehabilitation.",
+    "nigeria_guideline_note": "Screening such as a Pap smear is secondary prevention because it enables early detection.",
+    "source_citation": "MDCN Code of Medical Ethics, Informed Consent & Primary Health Care in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-0529d92b22"
+  },
+  {
+    "id": "ai-mcq-mbbs-b8b632c893",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_final"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "Uncomplicated malaria in the first trimester",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A pregnant woman at 9 weeks’ gestation presents with fever and headache. She is alert, haemodynamically stable, and has no features of severe malaria; her malaria rapid diagnostic test is positive. Artemether-lumefantrine is available. What is the preferred treatment?",
+    "options": [
+      "Treat with artemether-lumefantrine as a 3-day ACT course.",
+      "Treat with oral quinine plus clindamycin as the preferred first-line regimen, even though artemether-lumefantrine is available.",
+      "Give sulfadoxine-pyrimethamine as intermittent preventive treatment and withhold curative antimalarial therapy.",
+      "Start IV artesunate because any malaria in the first trimester is severe malaria.",
+      "Withhold treatment and require microscopy confirmation because an RDT alone is insufficient."
+    ],
+    "correct_index": 0,
+    "explanation": "The patient has parasitologically confirmed uncomplicated malaria, and updated WHO/FMOH guidance in the source recommends artemether-lumefantrine in the first trimester. Oral quinine plus clindamycin is an alternative where AL is unavailable, not the preferred regimen when it is available. IPTp-SP is preventive rather than curative treatment for this confirmed episode; IV artesunate is for severe malaria, and an RDT is an accepted method of parasitological confirmation.",
+    "nigeria_guideline_note": "For uncomplicated first-trimester malaria, current guidance in the source prefers artemether-lumefantrine, with oral quinine plus clindamycin as an alternative if AL is unavailable.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-b8b632c893"
+  },
+  {
+    "id": "ai-mcq-mbbs-02c9479b98",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Pharmacology",
+    "subtopic": "Emergency treatment of organophosphate poisoning",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A farm worker is brought to a Nigerian emergency department after pesticide exposure. He has miosis, profuse salivation, bronchorrhoea, diarrhoea and muscle weakness. Which management approach best addresses the cholinergic crisis?",
+    "options": [
+      "Decontaminate, give high-dose IV atropine titrated until bronchial secretions dry up, and administer pralidoxime",
+      "Give atropine only until the pupil size becomes normal, without decontamination or pralidoxime",
+      "Give pralidoxime alone and wait for spontaneous resolution of the bronchial secretions",
+      "Give an antimuscarinic only after the patient has developed respiratory arrest",
+      "Use decontamination alone because atropine and pralidoxime do not treat organophosphate poisoning"
+    ],
+    "correct_index": 0,
+    "explanation": "Organophosphates inhibit acetylcholinesterase and cause a cholinergic crisis. The source recommends decontamination plus high-dose IV atropine, titrated to drying of bronchial secretions, and pralidoxime to reactivate acetylcholinesterase before ageing and help reverse nicotinic weakness. Atropine alone or titration to pupil size misses the stated treatment endpoint and omits pralidoxime.",
+    "nigeria_guideline_note": "In organophosphate poisoning, titrate IV atropine to dry bronchial secretions and give pralidoxime alongside decontamination.",
+    "source_citation": "Nigerian Hypertension Guidelines & Core Clinical Pharmacology (3rd MB / MDCN / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-02c9479b98"
+  },
+  {
+    "id": "ai-mcq-mbbs-5412c2e060",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Biochemistry",
+    "subtopic": "G6PD deficiency and erythrocyte antioxidant defence",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A boy develops acute intravascular haemolysis during an infection. Testing reveals glucose-6-phosphate dehydrogenase deficiency. Which biochemical defect most directly makes his erythrocytes vulnerable to oxidative damage?",
+    "options": [
+      "Reduced NADPH production, impairing regeneration of reduced glutathione",
+      "Reduced ATP production, impairing haemoglobin synthesis",
+      "Increased NADPH production, causing glutathione depletion",
+      "Failure of bilirubin conjugation in hepatocytes",
+      "Increased synthesis of oxidised haemoglobin"
+    ],
+    "correct_index": 0,
+    "explanation": "G6PD deficiency reduces erythrocyte NADPH availability, so reduced glutathione cannot be adequately regenerated to protect haemoglobin from oxidative damage. The other options do not describe the mechanism given for G6PD-related haemolysis.",
+    "nigeria_guideline_note": "In Nigerian patients, infection and oxidant exposures can precipitate acute haemolysis in G6PD deficiency.",
+    "source_citation": "Carbohydrate Metabolism, Haem Synthesis & Clinical Biochemistry (2nd MB / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-5412c2e060"
+  },
+  {
+    "id": "ai-mcq-primaries-9a1e3eef70",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_wacp"
+    ],
+    "subject": "Pharmacology",
+    "subtopic": "Antidotal treatment of organophosphate poisoning",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A farm worker is brought to hospital after pesticide exposure with profuse salivation, bronchorrhoea, miosis, diarrhoea and muscle fasciculations. Which antidotal approach best addresses both the immediate muscarinic crisis and the nicotinic weakness?",
+    "options": [
+      "Decontamination, high-dose IV atropine titrated until bronchial secretions dry up, and pralidoxime to reactivate acetylcholinesterase before ageing",
+      "Decontamination and pralidoxime alone, because atropine would worsen the muscarinic manifestations",
+      "Decontamination and IV atropine, stopped once the pupils are no longer miotic",
+      "Decontamination and atropine titrated until muscle fasciculations cease, without pralidoxime",
+      "Decontamination and an ACE inhibitor to reduce acetylcholine release"
+    ],
+    "correct_index": 0,
+    "explanation": "Organophosphates inhibit acetylcholinesterase and produce both muscarinic and nicotinic effects. The source recommends decontamination, high-dose IV atropine titrated to drying of bronchial secretions, and pralidoxime, which can reactivate acetylcholinesterase before ageing and reverse nicotinic muscle weakness. Atropine is not titrated to pupil size or fasciculation resolution, and atropine alone does not address the nicotinic component.",
+    "nigeria_guideline_note": "In organophosphate poisoning, titrate atropine to drying of bronchial secretions and give pralidoxime to address acetylcholinesterase inhibition before ageing.",
+    "source_citation": "Nigerian Hypertension Guidelines & Core Clinical Pharmacology (3rd MB / MDCN / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-9a1e3eef70"
+  },
+  {
+    "id": "ai-mcq-primaries-6e196ee010",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_npmcn"
+    ],
+    "subject": "Microbiology & Parasitology",
+    "subtopic": "Parasitological confirmation of malaria",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A 24-year-old man presents to a primary care clinic in Nigeria with fever, headache and chills. Malaria is suspected, but no test has yet been performed. According to the Nigerian national guideline, what should be done before starting antimalarial treatment?",
+    "options": [
+      "Start artemether-lumefantrine immediately based on symptoms",
+      "Confirm malaria with a rapid diagnostic test or light microscopy",
+      "Give oral quinine and test only if symptoms persist",
+      "Start intravenous artesunate while awaiting a blood film",
+      "Begin preventive sulfadoxine-pyrimethamine"
+    ],
+    "correct_index": 1,
+    "explanation": "The Nigerian guideline requires parasitological confirmation of suspected malaria using an mRDT or light microscopy before antimalarial therapy. Treating on symptoms alone or using severe-malaria therapy without evidence of severe disease does not follow this recommendation.",
+    "nigeria_guideline_note": "In Nigeria, suspected malaria must be confirmed by mRDT or microscopy before treatment.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-6e196ee010"
+  },
+  {
+    "id": "ai-mcq-mbbs-7038b9317e",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_final"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "Severe malaria in a child",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "An 18-kg child has microscopy-confirmed malaria, a Glasgow Coma Scale score of 9, and a blood glucose of 1.8 mmol/L. The child is unable to take oral medication. Which is the most appropriate immediate treatment plan?",
+    "options": [
+      "Give IV artesunate 54 mg at 0, 12, and 24 hours, then daily until oral therapy is tolerated, while correcting hypoglycaemia with 10% dextrose; after at least 24 hours of parenteral treatment, complete a 3-day oral ACT course.",
+      "Give IV artesunate 43.2 mg at 0, 12, and 24 hours, then daily until oral therapy is tolerated; follow with a 3-day oral ACT course.",
+      "Give oral artemether-lumefantrine immediately as sole treatment, because parasitological confirmation has already been obtained.",
+      "Give IV artesunate 54 mg once daily from admission and stop antimalarial treatment when consciousness improves.",
+      "Give oral quinine with clindamycin and defer glucose correction until the child can take feeds."
+    ],
+    "correct_index": 0,
+    "explanation": "This child has severe malaria and weighs less than 20 kg, so the Nigerian guideline dose is IV artesunate 3.0 mg/kg: 54 mg at 0, 12, and 24 hours, then daily until oral therapy is tolerated. Parenteral treatment must continue for at least 24 hours, followed by a full 3-day oral ACT course. Hypoglycaemia also requires prompt correction with 10% dextrose. Option B uses the adult/older-child dose of 2.4 mg/kg; the other options omit the required parenteral schedule, oral completion course, or urgent glucose correction.",
+    "nigeria_guideline_note": "For severe malaria in children under 20 kg, use IV artesunate 3.0 mg/kg at 0, 12, and 24 hours, then daily, and follow with a full 3-day oral ACT course.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-7038b9317e"
+  },
+  {
+    "id": "ai-mcq-primaries-0a71232033",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_npmcn"
+    ],
+    "subject": "Biochemistry",
+    "subtopic": "G6PD deficiency and oxidative haemolysis",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A Nigerian newborn develops severe jaundice after exposure to naphthalene mothballs. The blood film shows bite cells. Which biochemical defect best explains this presentation?",
+    "options": [
+      "Reduced erythrocyte NADPH production, impairing regeneration of reduced glutathione",
+      "Failure to synthesise haemoglobin due to absent iron incorporation",
+      "Excess production of reduced glutathione causing membrane damage",
+      "Failure of acetylcholinesterase reactivation in erythrocytes",
+      "Reduced renal clearance of unconjugated bilirubin as the primary defect"
+    ],
+    "correct_index": 0,
+    "explanation": "G6PD deficiency reduces NADPH production in erythrocytes, preventing adequate regeneration of reduced glutathione and leaving haemoglobin vulnerable to oxidative damage. This produces Heinz bodies and bite cells and may cause acute haemolysis after exposures such as naphthalene. The other options do not describe the stated G6PD mechanism.",
+    "nigeria_guideline_note": "In Nigeria, remember G6PD deficiency as a cause of neonatal jaundice and oxidant-triggered haemolysis, including after naphthalene exposure.",
+    "source_citation": "Carbohydrate Metabolism, Haem Synthesis & Clinical Biochemistry (2nd MB / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-0a71232033"
+  },
+  {
+    "id": "ai-mcq-mdcn-c7a411379d",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Obstetrics & Gynaecology",
+    "subtopic": "Uncomplicated malaria in first-trimester pregnancy",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 24-year-old woman at 9 weeks’ gestation presents to a Nigerian antenatal clinic with fever and headache. She is haemodynamically stable, has no features of severe malaria, and her malaria RDT is positive. Which treatment is preferred under updated Nigerian guidance?",
+    "options": [
+      "A 3-day course of artemether-lumefantrine",
+      "Sulfadoxine-pyrimethamine as treatment for the acute episode",
+      "Oral quinine alone, because artemether-lumefantrine is contraindicated in the first trimester",
+      "IV artesunate followed by no oral treatment once the fever resolves",
+      "No antimalarial treatment until the second trimester"
+    ],
+    "correct_index": 0,
+    "explanation": "This is parasitologically confirmed uncomplicated malaria in the first trimester. Updated WHO/FMOH guidance recommends artemether-lumefantrine as the preferred treatment; oral quinine plus clindamycin remains an alternative where AL is unavailable. Sulfadoxine-pyrimethamine is used for intermittent preventive treatment beginning in the second trimester, not as treatment for this acute episode. IV artesunate is for severe malaria, and treatment should not be delayed.",
+    "nigeria_guideline_note": "For uncomplicated malaria in the first trimester, updated Nigerian guidance prefers artemether-lumefantrine; quinine plus clindamycin is an alternative if AL is unavailable.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-c7a411379d"
+  },
+  {
+    "id": "ai-mcq-mdcn-9c439bd051",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "Severe malaria",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 32-year-old man presents to a district hospital in Nigeria with fever, confusion and repeated convulsions. His GCS is 8, and an RDT confirms malaria. His blood glucose is 1.9 mmol/L. Which antimalarial regimen is most appropriate?",
+    "options": [
+      "Oral artemether-lumefantrine immediately, without parenteral treatment",
+      "IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily until oral therapy is tolerated, followed by a full 3-day oral ACT course",
+      "IV quinine until the patient is fully conscious, with no subsequent oral antimalarial",
+      "IV artesunate 3.0 mg/kg at 0, 12 and 24 hours, followed by a single dose of oral artemether-lumefantrine",
+      "Oral artesunate monotherapy for 7 days"
+    ],
+    "correct_index": 1,
+    "explanation": "Impaired consciousness and multiple convulsions indicate severe malaria. The Nigerian guideline recommends IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily until oral therapy is tolerated, with at least 24 hours of parenteral treatment and a full 3-day oral ACT course afterward. The 3.0 mg/kg dose is for children weighing less than 20 kg; oral therapy alone is inappropriate in severe disease, and artesunate monotherapy is not the recommended completion regimen. Correct the hypoglycaemia urgently with 10% dextrose alongside antimalarial treatment.",
+    "nigeria_guideline_note": "For severe malaria in adults, use IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily, and complete treatment with a full 3-day oral ACT course.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-9c439bd051"
+  },
+  {
+    "id": "ai-mcq-mbbs-1664eba5f0",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Biochemistry",
+    "subtopic": "Peripheral blood film findings in G6PD deficiency",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A patient with G6PD deficiency develops acute haemolysis after an oxidant exposure. Which pair of red-cell findings is characteristic of this condition?",
+    "options": [
+      "Heinz bodies and bite cells",
+      "Spherocytes and schistocytes",
+      "Target cells and sickle cells",
+      "Auer rods and bite cells",
+      "Heinz bodies and target cells"
+    ],
+    "correct_index": 0,
+    "explanation": "Oxidative damage in G6PD deficiency causes haemoglobin to precipitate as Heinz bodies; removal of damaged portions of red cells produces bite cells. The other pairs do not match the characteristic findings stated in the source.",
+    "nigeria_guideline_note": "Heinz bodies with bite cells are a high-yield blood-film clue to oxidant-induced haemolysis in G6PD deficiency.",
+    "source_citation": "Carbohydrate Metabolism, Haem Synthesis & Clinical Biochemistry (2nd MB / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-1664eba5f0"
+  },
+  {
+    "id": "ai-mcq-primaries-83a517ab60",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_wacs"
+    ],
+    "subject": "Pathology",
+    "subtopic": "Endemic Burkitt lymphoma",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 6-year-old child in Nigeria presents with a rapidly enlarging jaw mass. Biopsy shows sheets of darkly staining lymphoblasts with scattered pale tingible-body macrophages, producing a starry-sky appearance. Which cytogenetic abnormality is characteristic of this tumour?",
+    "options": [
+      "t(8;14), juxtaposing c-MYC with the immunoglobulin heavy-chain locus",
+      "t(9;22), creating the BCR-ABL fusion gene",
+      "t(14;18), involving BCL2 and the immunoglobulin heavy-chain locus",
+      "t(11;14), involving CCND1 and the immunoglobulin heavy-chain locus",
+      "t(15;17), creating the PML-RARA fusion gene"
+    ],
+    "correct_index": 0,
+    "explanation": "The child’s age, jaw mass and starry-sky histology are characteristic of endemic Burkitt lymphoma. Its classic cytogenetic abnormality is t(8;14), which places c-MYC from chromosome 8 next to the immunoglobulin heavy-chain locus on chromosome 14. The other translocations are not the characteristic abnormality stated for Burkitt lymphoma in the source.",
+    "nigeria_guideline_note": "A rapidly growing jaw mass in a West African child with starry-sky histology should prompt recognition of endemic Burkitt lymphoma and its t(8;14) c-MYC translocation.",
+    "source_citation": "Inflammation, Neoplasia, Thrombosis & Tropical Pathology (3rd MB / Primaries)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-83a517ab60"
+  },
+  {
+    "id": "ai-mcq-mbbs-1241c653ce",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_3rd"
+    ],
+    "subject": "Morbid Anatomy",
+    "subtopic": "Endemic Burkitt lymphoma cytogenetics",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 6-year-old child in Nigeria presents with a rapidly enlarging jaw mass. Biopsy shows sheets of darkly staining lymphoblasts interspersed with pale tingible-body macrophages, producing a starry-sky appearance. Which cytogenetic abnormality is characteristic of this tumour?",
+    "options": [
+      "t(8;14), juxtaposing c-MYC on chromosome 8 with the immunoglobulin heavy-chain promoter on chromosome 14",
+      "t(9;22), juxtaposing BCR with ABL",
+      "t(14;18), juxtaposing BCL2 with the immunoglobulin heavy-chain locus",
+      "A translocation between chromosomes 15 and 17 involving PML and RARA",
+      "A translocation between chromosomes 11 and 14 involving CCND1 and the immunoglobulin heavy-chain locus"
+    ],
+    "correct_index": 0,
+    "explanation": "The age, jaw mass and starry-sky histology are characteristic of endemic Burkitt lymphoma. Its defining translocation in the provided source is t(8;14), which places c-MYC under the influence of the immunoglobulin heavy-chain promoter. The other listed translocations are not the characteristic Burkitt lesion described in the source.",
+    "nigeria_guideline_note": "A rapidly growing jaw mass in a West African child with starry-sky histology should prompt recognition of endemic Burkitt lymphoma and t(8;14).",
+    "source_citation": "Inflammation, Neoplasia, Thrombosis & Tropical Pathology (3rd MB / Primaries)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-1241c653ce"
+  },
+  {
+    "id": "ai-mcq-mbbs-20a87c507b",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Physiology",
+    "subtopic": "Atropine endpoint in organophosphate poisoning",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A patient with organophosphate poisoning is receiving high-dose intravenous atropine. Which clinical finding is the stated endpoint for titrating atropine?",
+    "options": [
+      "Bronchial secretions have dried up",
+      "The pupils have returned to their normal size",
+      "Muscle strength has fully returned",
+      "The patient has passed urine",
+      "The heart rate has returned to baseline"
+    ],
+    "correct_index": 0,
+    "explanation": "Atropine is titrated until bronchial secretions dry up, reflecting control of the dangerous muscarinic secretions. Pralidoxime, rather than atropine, reactivates acetylcholinesterase before ageing and helps reverse nicotinic muscle weakness; the other options are not the stated atropine endpoint.",
+    "nigeria_guideline_note": "In organophosphate poisoning, titrate atropine to drying of bronchial secretions and give pralidoxime as an adjunct as specified in the source.",
+    "source_citation": "Nigerian Hypertension Guidelines & Core Clinical Pharmacology (3rd MB / MDCN / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-20a87c507b"
+  },
+  {
+    "id": "ai-mcq-mdcn-404495e3eb",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "Severe malaria in a child",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "An 18-kg child is brought to a Nigerian emergency department with fever, repeated convulsions and impaired consciousness. Malaria microscopy is positive, the Glasgow Coma Scale is 9, and blood glucose is 1.8 mmol/L. Which immediate treatment plan best follows the Nigerian severe-malaria protocol?",
+    "options": [
+      "Give IV artesunate 3 mg/kg at 0, 12 and 24 hours, then daily until oral therapy is tolerated; correct hypoglycaemia with 10% dextrose and, after at least 24 hours of parenteral treatment, give a full 3-day oral ACT course.",
+      "Give IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily until oral therapy is tolerated; correct hypoglycaemia with 10% dextrose and then give a full 3-day oral ACT course.",
+      "Start oral artemether-lumefantrine immediately and reserve IV artesunate for failure to improve after 24 hours.",
+      "Give IV artesunate 3 mg/kg once, then change to oral ACT as soon as the first dose has been administered.",
+      "Give IV quinine as first-line treatment and defer correction of hypoglycaemia until the convulsions have stopped."
+    ],
+    "correct_index": 0,
+    "explanation": "This child has severe malaria, including impaired consciousness and hypoglycaemia. For children weighing less than 20 kg, the Nigerian protocol specifies IV artesunate 3 mg/kg at 0, 12 and 24 hours, then daily until oral therapy is tolerated, with at least 24 hours of parenteral treatment before completing a full 3-day oral ACT course. Hypoglycaemia requires prompt correction with 10% dextrose. The 2.4 mg/kg option is the specified dose for patients not in the under-20-kg group; oral ACT alone and a single artesunate dose are inadequate for severe disease, and IV quinine is not the stated first-line treatment.",
+    "nigeria_guideline_note": "In Nigerian severe malaria, use IV artesunate first-line, at 3 mg/kg for children under 20 kg, and follow it with a full 3-day oral ACT course.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-404495e3eb"
+  },
+  {
+    "id": "ai-mcq-primaries-9abd37811d",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_wacs"
+    ],
+    "subject": "Microbiology & Parasitology",
+    "subtopic": "Severe malaria in a child",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "An 18-kg child is brought to a Nigerian hospital with fever, repeated convulsions and impaired consciousness. Malaria is confirmed by a rapid diagnostic test, and the child is found to be hypoglycaemic. Which antimalarial regimen is recommended?",
+    "options": [
+      "IV artesunate 3.0 mg/kg at 0, 12 and 24 hours, then daily until oral treatment is tolerated, followed by a full 3-day oral ACT course",
+      "IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily until oral treatment is tolerated, followed by a full 3-day oral ACT course",
+      "Oral artemether-lumefantrine alone, starting immediately despite impaired consciousness",
+      "Oral quinine plus clindamycin until the child can tolerate food",
+      "IV artesunate once, followed by oral artemether-lumefantrine the next day regardless of clinical status"
+    ],
+    "correct_index": 0,
+    "explanation": "This child has severe malaria, and the FMOH/NMEP guideline recommends IV artesunate at 3.0 mg/kg for children weighing less than 20 kg, given at 0, 12 and 24 hours and then daily until oral therapy is tolerated. Parenteral treatment must continue for at least 24 hours, followed by a full 3-day oral ACT course. The 2.4 mg/kg dose is for patients weighing 20 kg or more; oral therapy alone is unsuitable with impaired consciousness, and a single artesunate dose is insufficient. Hypoglycaemia should also be corrected with 10% dextrose.",
+    "nigeria_guideline_note": "In Nigerian guidance, IV artesunate is first-line for severe malaria, with 3.0 mg/kg used in children weighing under 20 kg.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-9abd37811d"
+  },
+  {
+    "id": "ai-mcq-primaries-f6da36df85",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_wacp"
+    ],
+    "subject": "Pharmacology",
+    "subtopic": "Hypertension with diabetic albuminuria in pregnancy",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A woman with chronic hypertension and diabetic albuminuria presents at 10 weeks’ gestation. Her clinician is considering renoprotective treatment, but she also requires ongoing blood-pressure control. Which drug is the best choice from the options listed?",
+    "options": [
+      "Lisinopril",
+      "Losartan",
+      "Ramipril",
+      "Enalapril",
+      "Methyldopa"
+    ],
+    "correct_index": 4,
+    "explanation": "Although ACE inhibitors or ARBs are indicated for diabetic albuminuria outside pregnancy, they are strictly contraindicated during pregnancy because of fetal renal dysgenesis and oligohydramnios. Methyldopa is one of the pregnancy-compatible antihypertensive options listed in the source. The other four choices are ACE inhibitors or an ARB and are therefore inappropriate in this pregnant patient.",
+    "nigeria_guideline_note": "Pregnancy overrides the usual ACE inhibitor or ARB indication for diabetic albuminuria: use a pregnancy-compatible agent such as methyldopa, labetalol or nifedipine.",
+    "source_citation": "Nigerian Hypertension Guidelines & Core Clinical Pharmacology (3rd MB / MDCN / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-f6da36df85"
+  },
+  {
+    "id": "ai-mcq-mdcn-11530d2deb",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "Dolutegravir adjustment during rifampicin-based TB treatment",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A patient with HIV who is stable on tenofovir disoproxil fumarate, lamivudine and dolutegravir is diagnosed with drug-susceptible pulmonary tuberculosis. Rifampicin is started as part of the standard 2RHZE/4RH regimen. What adjustment to dolutegravir is required during rifampicin co-treatment?",
+    "options": [
+      "Increase dolutegravir to 50 mg twice daily because rifampicin induces its metabolism.",
+      "Reduce dolutegravir to 50 mg once daily because rifampicin inhibits its metabolism.",
+      "Continue dolutegravir 50 mg once daily because rifampicin does not affect its exposure.",
+      "Stop dolutegravir for the entire six-month TB regimen and continue only tenofovir and lamivudine.",
+      "Replace dolutegravir with efavirenz because dolutegravir must not be co-administered with rifampicin."
+    ],
+    "correct_index": 0,
+    "explanation": "Rifampicin is a potent enzyme inducer and reduces dolutegravir exposure. The Nigerian HIV guidance in the source specifies doubling dolutegravir to 50 mg twice daily during rifampicin co-treatment. Reducing the dose or continuing once-daily dolutegravir risks inadequate exposure; stopping dolutegravir or changing to an unmentioned regimen is not the recommended adjustment.",
+    "nigeria_guideline_note": "When treating TB with rifampicin in a patient receiving dolutegravir, the Nigerian guidance specifies dolutegravir 50 mg twice daily.",
+    "source_citation": "National Tuberculosis & HIV/AIDS Treatment Protocols (Nigeria)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-11530d2deb"
+  },
+  {
+    "id": "ai-mcq-mdcn-8ec9502c32",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Paediatrics",
+    "subtopic": "Dehydration management in severe acute malnutrition",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A 2-year-old child with severe acute malnutrition has diarrhoea and clinical dehydration but no signs of hypovolaemic shock. What is the recommended approach to rehydration?",
+    "options": [
+      "Give routine intravenous Ringer's lactate",
+      "Give ReSoMal orally or by nasogastric tube",
+      "Give intravenous half-strength Darrow's solution over one hour",
+      "Withhold fluids until the diarrhoea stops",
+      "Give a standard high-sodium oral rehydration solution rapidly"
+    ],
+    "correct_index": 1,
+    "explanation": "For dehydration in severe acute malnutrition without shock, the recommended treatment is ReSoMal orally or by nasogastric tube. Routine IV fluids are avoided because of the risk of fatal heart failure; the specified IV fluid approach is reserved for true hypovolaemic shock, and high-sodium fluid is not the recommended routine choice.",
+    "nigeria_guideline_note": "In SAM, use oral or NG ReSoMal for dehydration and reserve IV fluids for true hypovolaemic shock.",
+    "source_citation": "Severe Acute Malnutrition (SAM) & Sickle Cell Disease Crises in Nigerian Paediatrics",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-8ec9502c32"
+  },
+  {
+    "id": "ai-mcq-mbbs-3c3a6a66b4",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Physiology",
+    "subtopic": "Organophosphate poisoning and cholinergic crisis",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A farm worker presents after pesticide exposure with miosis, diarrhoea, bronchorrhoea and excessive salivation. Which mechanism best explains this clinical picture?",
+    "options": [
+      "Irreversible inhibition of acetylcholinesterase causing a cholinergic crisis",
+      "Competitive blockade of muscarinic receptors",
+      "Inhibition of acetylcholine synthesis at nerve terminals",
+      "Irreversible blockade of nicotinic receptors",
+      "Inhibition of acetylcholine release from nerve terminals"
+    ],
+    "correct_index": 0,
+    "explanation": "Organophosphates irreversibly inhibit acetylcholinesterase, causing excess cholinergic activity and features such as miosis, bronchorrhoea, diarrhoea and salivation. The other options reduce or block cholinergic signalling rather than producing the described crisis.",
+    "nigeria_guideline_note": "Recognise the DUMBELS cholinergic features of organophosphate poisoning as an emergency presentation.",
+    "source_citation": "Nigerian Hypertension Guidelines & Core Clinical Pharmacology (3rd MB / MDCN / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-3c3a6a66b4"
+  },
+  {
+    "id": "ai-mcq-primaries-57e188fe37",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_wacp"
+    ],
+    "subject": "Microbiology & Parasitology",
+    "subtopic": "Severe malaria in a child weighing less than 20 kg",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "An 18-kg child is brought to a Nigerian emergency unit with a positive malaria rapid diagnostic test, a Glasgow Coma Scale score of 8, and a blood glucose concentration of 1.8 mmol/L. The child has no history of antimalarial treatment. Which immediate antimalarial regimen is most appropriate?",
+    "options": [
+      "IV artesunate 54 mg at 0, 12 and 24 hours, then daily until oral therapy is tolerated, with at least 24 hours of parenteral treatment; subsequently give a full 3-day oral ACT course",
+      "IV artesunate 43.2 mg at 0, 12 and 24 hours, then daily until oral therapy is tolerated; subsequently give a full 3-day oral ACT course",
+      "Oral artemether-lumefantrine immediately, because a positive rapid test confirms uncomplicated malaria",
+      "IV artesunate 54 mg once, followed by oral artemether-lumefantrine as soon as the child can swallow, even if less than 24 hours of parenteral treatment has been given",
+      "IV quinine until consciousness returns, followed by a single dose of sulfadoxine-pyrimethamine"
+    ],
+    "correct_index": 0,
+    "explanation": "Impaired consciousness and hypoglycaemia meet criteria for severe malaria. The Nigerian NMEP guideline specifies IV artesunate 3.0 mg/kg for children weighing less than 20 kg: 18 × 3 = 54 mg per dose at 0, 12 and 24 hours, then daily until oral therapy is tolerated, with a minimum of 24 hours of parenteral treatment. A full 3-day oral ACT course follows. The 2.4 mg/kg dose is for adults and children weighing at least 20 kg; oral therapy alone is inappropriate for severe malaria; and the guideline does not recommend the single-dose or quinine regimens offered. Hypoglycaemia must also be checked and corrected.",
+    "nigeria_guideline_note": "For severe malaria in Nigerian children under 20 kg, use IV artesunate 3 mg/kg at 0, 12 and 24 hours, then daily as needed, followed by a full 3-day oral ACT course.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-57e188fe37"
+  },
+  {
+    "id": "ai-mcq-mbbs-0842bb2035",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_final"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "Organophosphate poisoning",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A farm worker is brought to the emergency unit after pesticide exposure. He has profuse salivation, bronchorrhoea, miosis, diarrhoea, and muscle weakness. Which treatment strategy most appropriately addresses both the muscarinic and nicotinic effects of this poisoning?",
+    "options": [
+      "Decontaminate, give high-dose IV atropine titrated until bronchial secretions dry up, and administer pralidoxime before acetylcholinesterase aging occurs.",
+      "Decontaminate and give IV atropine only, stopping when the pupils are no longer miotic.",
+      "Give pralidoxime alone because it directly blocks muscarinic receptors and dries bronchial secretions.",
+      "Give IV atropine at a fixed, non-escalating dose and withhold pralidoxime once muscle weakness is present.",
+      "Give oral atropine and observe, reserving decontamination and antidotes for patients who develop respiratory arrest."
+    ],
+    "correct_index": 0,
+    "explanation": "Organophosphate poisoning causes a cholinergic crisis through irreversible acetylcholinesterase inhibition. The source recommends decontamination and high-dose IV atropine, titrated to drying of bronchial secretions, to control muscarinic effects; pralidoxime reactivates acetylcholinesterase before aging and helps reverse nicotinic muscle weakness. Pupil size is not the stated atropine endpoint, pralidoxime does not replace atropine, and delaying treatment or omitting decontamination is inappropriate.",
+    "nigeria_guideline_note": "In organophosphate poisoning, titrate IV atropine to drying of bronchial secretions and add pralidoxime before acetylcholinesterase aging.",
+    "source_citation": "Nigerian Hypertension Guidelines & Core Clinical Pharmacology (3rd MB / MDCN / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-0842bb2035"
+  },
+  {
+    "id": "ai-mcq-mdcn-ff6ca21a1e",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Basic Medical Sciences",
+    "subtopic": "Treatment of organophosphate poisoning",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A farm worker is brought to the emergency department after pesticide exposure with miosis, bronchorrhoea, salivation, and muscle weakness. During treatment with IV atropine, which clinical endpoint should guide atropine dose titration?",
+    "options": [
+      "Pupils become fully dilated",
+      "Bronchial secretions dry up",
+      "Muscle strength returns completely",
+      "The heart rate falls to the normal range",
+      "The patient becomes fully alert"
+    ],
+    "correct_index": 1,
+    "explanation": "In organophosphate poisoning, IV atropine is titrated until bronchial secretions dry up. Pralidoxime is also used to reactivate acetylcholinesterase before ageing and help reverse nicotinic weakness, but muscle strength, pupil size, heart rate, or alertness are not the stated atropine titration endpoint.",
+    "nigeria_guideline_note": "For organophosphate poisoning, titrate IV atropine to drying of bronchial secretions and give pralidoxime as indicated.",
+    "source_citation": "Nigerian Hypertension Guidelines & Core Clinical Pharmacology (3rd MB / MDCN / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-ff6ca21a1e"
+  },
+  {
+    "id": "ai-mcq-mdcn-256aa6cb46",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "Organophosphate poisoning",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 45-year-old farm worker is brought to an emergency department after spraying crops with an insecticide. He is sweating and salivating profusely, with miosis, bronchorrhoea, diarrhoea and fasciculations. Which treatment approach is most appropriate?",
+    "options": [
+      "Decontamination and IV atropine titrated until bronchial secretions dry, together with pralidoxime",
+      "Decontamination and a fixed low dose of atropine, stopping treatment once the pupils dilate",
+      "Pralidoxime alone, because atropine worsens nicotinic muscle weakness",
+      "Atropine alone, because pralidoxime is ineffective in organophosphate poisoning",
+      "Decontamination and an anticholinesterase drug to restore neuromuscular transmission"
+    ],
+    "correct_index": 0,
+    "explanation": "The combination of muscarinic symptoms and fasciculations after insecticide exposure is characteristic of organophosphate poisoning. Management includes decontamination, high-dose IV atropine titrated to drying of bronchial secretions, and pralidoxime to reactivate acetylcholinesterase before ageing and help reverse nicotinic muscle weakness. Atropine should not be titrated to pupil size, while either antidote alone fails to address the full toxic syndrome; an anticholinesterase would worsen it.",
+    "nigeria_guideline_note": "In organophosphate poisoning, titrate atropine to drying of bronchial secretions and give pralidoxime as well.",
+    "source_citation": "Nigerian Hypertension Guidelines & Core Clinical Pharmacology (3rd MB / MDCN / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-256aa6cb46"
+  },
+  {
+    "id": "ai-mcq-primaries-32e2cb6a2c",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_npmcn"
+    ],
+    "subject": "Pharmacology",
+    "subtopic": "First-line treatment of severe malaria in adults",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A 35-year-old adult with confirmed malaria is confused and has a Glasgow Coma Scale score of 9. He is unable to take oral medication. Which is the recommended immediate antimalarial treatment and schedule?",
+    "options": [
+      "Oral artemether-lumefantrine for 3 days",
+      "Intravenous artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily until oral therapy is tolerated",
+      "Intravenous artesunate 3.0 mg/kg once, followed by oral quinine",
+      "Intravenous quinine until consciousness returns, without subsequent oral treatment",
+      "Oral artesunate-amodiaquine until the patient can swallow"
+    ],
+    "correct_index": 1,
+    "explanation": "Impaired consciousness is a feature of severe malaria. The Nigerian guideline recommends IV artesunate 2.4 mg/kg at 0, 12 and 24 hours, then daily until oral therapy is tolerated, with at least 24 hours of parenteral treatment and a full 3-day oral ACT course afterward. The 3.0 mg/kg dose is specified for children weighing under 20 kg, not this adult.",
+    "nigeria_guideline_note": "IV artesunate is first-line for severe malaria; complete treatment with a full 3-day oral ACT course once oral therapy is tolerated.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-32e2cb6a2c"
+  },
+  {
+    "id": "ai-mcq-mdcn-1ab80825f4",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "Diagnosis of pulmonary tuberculosis",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A 38-year-old patient presents to a Nigerian clinic with a cough lasting three weeks, weight loss, and night sweats. Pulmonary tuberculosis is suspected. Which is the preferred first-line diagnostic test under the Nigerian protocol?",
+    "options": [
+      "Chest radiography as the sole diagnostic test",
+      "Sputum GeneXpert MTB/RIF",
+      "Sputum acid-fast bacillus smear alone",
+      "Tuberculin skin testing",
+      "A trial of anti-tuberculosis treatment without testing"
+    ],
+    "correct_index": 1,
+    "explanation": "The Nigerian NTBLCP protocol prefers sputum GeneXpert MTB/RIF as the first-line diagnostic test for suspected pulmonary TB; it also detects rifampicin resistance. AFB smear alone is not the preferred test, while chest radiography and tuberculin testing do not replace the recommended sputum test.",
+    "nigeria_guideline_note": "For suspected TB in Nigeria, GeneXpert MTB/RIF is the preferred initial test and also assesses rifampicin resistance.",
+    "source_citation": "National Tuberculosis & HIV/AIDS Treatment Protocols (Nigeria)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-1ab80825f4"
+  },
+  {
+    "id": "ai-mcq-primaries-4d5ba731a2",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_wacs"
+    ],
+    "subject": "Pharmacology",
+    "subtopic": "ACE inhibitors in pregnancy",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A pregnant woman with hypertension presents for antenatal care and reports taking lisinopril daily. She has no other compelling indication for an ACE inhibitor. Which medication should be stopped because it is contraindicated during pregnancy?",
+    "options": [
+      "Lisinopril",
+      "Methyldopa",
+      "Labetalol",
+      "Nifedipine",
+      "Indapamide"
+    ],
+    "correct_index": 0,
+    "explanation": "Lisinopril is an ACE inhibitor, and ACE inhibitors are strictly contraindicated in pregnancy because of the risk of fetal renal dysgenesis and oligohydramnios. Methyldopa, labetalol and nifedipine are listed as options for hypertension in pregnancy. Indapamide is not the specific pregnancy contraindication identified in the source.",
+    "nigeria_guideline_note": "Stop ACE inhibitors and ARBs in pregnancy; the source lists methyldopa, labetalol and nifedipine as pregnancy-compatible options.",
+    "source_citation": "Nigerian Hypertension Guidelines & Core Clinical Pharmacology (3rd MB / MDCN / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-4d5ba731a2"
+  },
+  {
+    "id": "ai-mcq-mdcn-170c3c59d8",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "HIV and tuberculosis co-treatment",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 38-year-old man living with HIV is taking tenofovir, lamivudine and dolutegravir. Sputum GeneXpert confirms drug-susceptible pulmonary tuberculosis, and he is started on a rifampicin-containing regimen. What adjustment to his antiretroviral treatment is recommended?",
+    "options": [
+      "Stop dolutegravir and continue tenofovir plus lamivudine alone",
+      "Continue dolutegravir 50 mg once daily without adjustment",
+      "Increase dolutegravir to 50 mg twice daily while rifampicin is being given",
+      "Replace dolutegravir with rifampicin once daily",
+      "Stop all antiretroviral therapy for the duration of tuberculosis treatment"
+    ],
+    "correct_index": 2,
+    "explanation": "Rifampicin induces CYP and UGT1A1 pathways and reduces dolutegravir exposure. The Nigerian HIV guideline note recommends doubling dolutegravir to 50 mg twice daily during rifampicin co-treatment. Continuing once-daily dolutegravir risks inadequate exposure; stopping the antiretroviral regimen or replacing dolutegravir with rifampicin is not appropriate.",
+    "nigeria_guideline_note": "When a patient on dolutegravir receives rifampicin for TB in Nigeria, increase dolutegravir to 50 mg twice daily.",
+    "source_citation": "National Tuberculosis & HIV/AIDS Treatment Protocols (Nigeria)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-170c3c59d8"
+  },
+  {
+    "id": "ai-mcq-mbbs-771b0951d2",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_2nd"
+    ],
+    "subject": "Biochemistry",
+    "subtopic": "Inheritance of G6PD deficiency",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A student is revising the inheritance pattern of G6PD deficiency, a cause of oxidant-triggered haemolysis. Which inheritance pattern is identified in the source material?",
+    "options": [
+      "X-linked recessive",
+      "Autosomal dominant",
+      "Autosomal recessive",
+      "Y-linked",
+      "Mitochondrial"
+    ],
+    "correct_index": 0,
+    "explanation": "The source identifies G6PD deficiency as an X-linked recessive disorder. The other options are different inheritance patterns and are not the pattern specified for this deficiency.",
+    "nigeria_guideline_note": "Remember G6PD deficiency as an X-linked recessive condition in Nigerian clinical and examination settings.",
+    "source_citation": "Carbohydrate Metabolism, Haem Synthesis & Clinical Biochemistry (2nd MB / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-771b0951d2"
+  },
+  {
+    "id": "ai-mcq-mdcn-dbaaccd126",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mdcn"
+    ],
+    "sub_tracks": [
+      "mdcn_medical"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "Emergency treatment of organophosphate poisoning",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A farm worker is brought in after pesticide exposure with profuse salivation, bronchorrhoea, miosis, diarrhoea and marked muscle weakness. After decontamination, which antidotal approach best addresses both the immediate cholinergic crisis and the underlying enzyme inhibition?",
+    "options": [
+      "Give high-dose IV atropine titrated until bronchial secretions dry up, together with pralidoxime to reactivate acetylcholinesterase before aging occurs.",
+      "Give IV atropine only until the pupils dilate, then stop treatment; pralidoxime is unnecessary once muscarinic signs improve.",
+      "Give pralidoxime alone because it rapidly dries bronchial secretions and atropine does not treat cholinergic symptoms.",
+      "Give high-dose IV atropine titrated until bronchial secretions dry up, but withhold pralidoxime because acetylcholinesterase cannot be reactivated after organophosphate exposure.",
+      "Give a fixed low dose of IV atropine and observe; administer pralidoxime only if miosis persists after the secretions have resolved."
+    ],
+    "correct_index": 0,
+    "explanation": "Organophosphate poisoning causes a cholinergic crisis through irreversible acetylcholinesterase inhibition. High-dose IV atropine, titrated until bronchial secretions dry up, treats the muscarinic manifestations; pralidoxime reactivates acetylcholinesterase if given before aging and helps reverse nicotinic muscle weakness. Titrating atropine to pupil size rather than secretion control is incorrect, and pralidoxime is not a substitute for atropine or something to omit in this presentation.",
+    "nigeria_guideline_note": "For organophosphate poisoning, the Nigerian exam clincher is atropine titrated to dry bronchial secretions plus pralidoxime before enzyme aging.",
+    "source_citation": "Nigerian Hypertension Guidelines & Core Clinical Pharmacology (3rd MB / MDCN / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mdcn-dbaaccd126"
+  },
+  {
+    "id": "ai-mcq-primaries-5448f812c4",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_wacs"
+    ],
+    "subject": "Microbiology & Parasitology",
+    "subtopic": "Uncomplicated malaria in the first trimester",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A 24-year-old woman at 10 weeks’ gestation has fever and myalgia. Her malaria rapid diagnostic test is positive, and she has no features of severe malaria. Which treatment is recommended by the updated WHO/FMOH guidance described in the Nigerian guideline?",
+    "options": [
+      "Artemether-lumefantrine for 3 days",
+      "Sulfadoxine-pyrimethamine as intermittent preventive treatment",
+      "IV artesunate followed by a 3-day oral ACT course",
+      "Oral quinine plus clindamycin as the preferred regimen, even when artemether-lumefantrine is available",
+      "No antimalarial treatment until the second trimester"
+    ],
+    "correct_index": 0,
+    "explanation": "For confirmed uncomplicated malaria in the first trimester, the updated WHO/FMOH guidance in the source recommends artemether-lumefantrine; oral quinine plus clindamycin is an alternative where AL is unavailable. IPTp-SP starts from at least 13 weeks and is preventive rather than treatment for this episode. IV artesunate is for severe malaria, and delaying treatment is not recommended.",
+    "nigeria_guideline_note": "For uncomplicated malaria in the first trimester, AL is preferred in the updated guidance; quinine plus clindamycin is an alternative if AL is unavailable.",
+    "source_citation": "National Guidelines for Diagnosis and Treatment of Malaria in Nigeria",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-5448f812c4"
+  },
+  {
+    "id": "ai-mcq-primaries-4e6996a8a0",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_npmcn"
+    ],
+    "subject": "Pharmacology",
+    "subtopic": "Emergency treatment of organophosphate poisoning",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A farm worker is brought to hospital after pesticide exposure with miosis, bronchorrhoea, salivation and muscle weakness. Which treatment approach best addresses the cholinergic crisis and its nicotinic effects?",
+    "options": [
+      "Atropine titrated until bronchial secretions dry up, together with pralidoxime",
+      "Pralidoxime alone until the pupils return to normal",
+      "Atropine stopped once the heart rate rises, without an oxime",
+      "A beta-blocker followed by intravenous fluids",
+      "An ACE inhibitor followed by pralidoxime"
+    ],
+    "correct_index": 0,
+    "explanation": "Organophosphate poisoning causes a cholinergic crisis through irreversible acetylcholinesterase inhibition. High-dose IV atropine is titrated until bronchial secretions dry up, while pralidoxime can reactivate acetylcholinesterase before aging and helps reverse nicotinic muscle weakness. Pralidoxime alone does not provide the required muscarinic antagonism.",
+    "nigeria_guideline_note": "The treatment combination is decontamination, atropine titrated to dry bronchial secretions, and pralidoxime.",
+    "source_citation": "Nigerian Hypertension Guidelines & Core Clinical Pharmacology (3rd MB / MDCN / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-4e6996a8a0"
+  },
+  {
+    "id": "ai-mcq-primaries-0c2e42d7c7",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_wacp"
+    ],
+    "subject": "Biochemistry",
+    "subtopic": "G6PD deficiency and oxidant-induced haemolysis",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A Nigerian male neonate develops severe jaundice after exposure at home to mothballs. Blood-film examination during haemolysis shows bite cells, and supravital staining reveals Heinz bodies. Which biochemical defect best explains this presentation?",
+    "options": [
+      "Reduced erythrocyte NADPH production, impairing regeneration of reduced glutathione and leaving haemoglobin vulnerable to oxidative damage",
+      "Failure of erythrocytes to synthesise haem, causing accumulation of unincorporated globin chains",
+      "Failure of erythrocyte glycolysis to generate ATP, causing reduced-glutathione depletion through ATP-dependent transport",
+      "Defective globin-chain synthesis, causing precipitation of structurally abnormal haemoglobin without oxidative stress",
+      "Excess erythrocyte NADPH production, causing oxidation of haemoglobin and formation of bite cells"
+    ],
+    "correct_index": 0,
+    "explanation": "G6PD deficiency reduces erythrocyte NADPH availability, impairing regeneration of reduced glutathione and defence against oxidative stress. Oxidative injury precipitates haemoglobin as Heinz bodies, while splenic removal of damaged portions of red cells produces bite cells. Mothballs are a recognised oxidant trigger in the provided Nigerian context; the alternative options do not describe the stated G6PD mechanism.",
+    "nigeria_guideline_note": "In Nigerian neonatal jaundice or acute haemolysis after naphthalene or camphor exposure, consider G6PD deficiency and its oxidant-mediated haemoglobin damage.",
+    "source_citation": "Carbohydrate Metabolism, Haem Synthesis & Clinical Biochemistry (2nd MB / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-0c2e42d7c7"
+  },
+  {
+    "id": "ai-mcq-primaries-af27635985",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_npmcn"
+    ],
+    "subject": "Pharmacology",
+    "subtopic": "First-line treatment of uncomplicated essential hypertension",
+    "difficulty": "foundation",
+    "year_tag": "AI Adaptive • Level 1 • Foundation",
+    "stem": "A 52-year-old Nigerian man has uncomplicated essential hypertension. He has no diabetes, CKD with proteinuria or heart failure. Which drug is a preferred first-line option in this clinical context?",
+    "options": [
+      "Amlodipine",
+      "Lisinopril as preferred monotherapy for all such patients",
+      "Losartan because proteinuria is present",
+      "Methyldopa because it is the preferred treatment in non-pregnant adults",
+      "A medicine from the ACE-inhibitor class because it is required in uncomplicated hypertension"
+    ],
+    "correct_index": 0,
+    "explanation": "For uncomplicated essential hypertension in Black African or Nigerian patients without diabetes or CKD proteinuria, the source identifies a dihydropyridine calcium-channel blocker such as amlodipine, or a thiazide-like diuretic, as preferred first-line therapy over ACE-inhibitor monotherapy. The listed compelling indications for ACE inhibitors or ARBs are absent.",
+    "nigeria_guideline_note": "For uncomplicated hypertension in Nigerian patients, a calcium-channel blocker or thiazide-like diuretic is preferred; ACE inhibitors or ARBs have specific compelling indications.",
+    "source_citation": "Nigerian Hypertension Guidelines & Core Clinical Pharmacology (3rd MB / MDCN / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-af27635985"
+  },
+  {
+    "id": "ai-mcq-primaries-9fa74fad88",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "primaries"
+    ],
+    "sub_tracks": [
+      "primary_wacs"
+    ],
+    "subject": "Pharmacology",
+    "subtopic": "Organophosphate poisoning",
+    "difficulty": "clinical",
+    "year_tag": "AI Adaptive • Level 2 • Clinical Core",
+    "stem": "A farm worker is brought to an emergency unit after spraying insecticide without protective equipment. He has miosis, profuse salivation, bronchorrhoea, diarrhoea and muscle weakness. Which antidotal approach is most appropriate?",
+    "options": [
+      "Decontamination, high-dose IV atropine titrated until bronchial secretions dry up, and pralidoxime",
+      "Decontamination and IV atropine titrated until the pupils are fully dilated, without pralidoxime",
+      "Pralidoxime alone, because atropine does not treat organophosphate poisoning",
+      "IV atropine as a single fixed dose, with no further doses once the heart rate rises",
+      "A beta-blocker and supportive care while the organophosphate is eliminated"
+    ],
+    "correct_index": 0,
+    "explanation": "The cholinergic syndrome after insecticide exposure indicates organophosphate poisoning. Management includes decontamination, high-dose IV atropine titrated to drying of bronchial secretions, and pralidoxime, which can reactivate acetylcholinesterase before ageing and help reverse nicotinic muscle weakness. Titrating atropine to pupil size or heart rate alone is not the source’s endpoint, and pralidoxime should not be omitted.",
+    "nigeria_guideline_note": "In organophosphate poisoning, titrate IV atropine to drying of bronchial secretions and give pralidoxime to address acetylcholinesterase inhibition.",
+    "source_citation": "Nigerian Hypertension Guidelines & Core Clinical Pharmacology (3rd MB / MDCN / WACP)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-primaries-9fa74fad88"
+  },
+  {
+    "id": "ai-mcq-mbbs-28c6ba2d53",
+    "question_type": "sba_mcq",
+    "exam_tracks": [
+      "mbbs"
+    ],
+    "sub_tracks": [
+      "mbbs_final"
+    ],
+    "subject": "Internal Medicine",
+    "subtopic": "HIV and drug-susceptible tuberculosis co-treatment",
+    "difficulty": "hard",
+    "year_tag": "AI Adaptive • Level 3 • Exam Mastery",
+    "stem": "A man with HIV is stable on tenofovir disoproxil fumarate, lamivudine, and dolutegravir. Sputum GeneXpert detects Mycobacterium tuberculosis and reports no rifampicin resistance. He is starting the standard rifampicin-containing 2RHZE/4RH regimen. Which adjustment to his antiretroviral treatment is indicated?",
+    "options": [
+      "Continue tenofovir and lamivudine, and increase dolutegravir to 50 mg twice daily while he receives rifampicin.",
+      "Continue the once-daily dolutegravir dose unchanged because rifampicin does not affect its efficacy.",
+      "Stop dolutegravir for the full course of tuberculosis treatment and continue tenofovir and lamivudine alone.",
+      "Double the doses of tenofovir and lamivudine but leave dolutegravir once daily.",
+      "Continue the fixed-dose TLD tablet twice daily, thereby doubling all three antiretroviral drugs."
+    ],
+    "correct_index": 0,
+    "explanation": "Rifampicin induces drug-metabolising pathways and reduces dolutegravir exposure. The Nigerian HIV treatment guidance specifies doubling dolutegravir to 50 mg twice daily during rifampicin co-treatment; tenofovir and lamivudine are not the drugs identified for dose doubling. Leaving dolutegravir once daily risks inadequate exposure, while stopping it or doubling the entire fixed-dose combination is not the recommended adjustment.",
+    "nigeria_guideline_note": "When rifampicin is used with dolutegravir in Nigeria, increase dolutegravir to 50 mg twice daily.",
+    "source_citation": "National Tuberculosis & HIV/AIDS Treatment Protocols (Nigeria)",
+    "generated_by": "gpt-6-luna-healthcare",
+    "owner_id": "global",
+    "item_id": "ai-mcq-mbbs-28c6ba2d53"
+  }
+]

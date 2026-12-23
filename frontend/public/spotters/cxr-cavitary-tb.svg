@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+  <defs>
+    <radialGradient id="filmBg" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <filter id="softBlur"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="medBlur"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="720" height="520" fill="url(#filmBg)"/>
+  <text x="18" y="28" font-family="monospace" font-size="13" font-weight="bold" fill="#94a3b8">PA CHEST RADIOGRAPH  |  ADULT WITH 6-WEEK PRODUCTIVE COUGH &amp; NIGHT SWEATS</text>
+  
+  <text x="65" y="75" font-family="monospace" font-size="22" font-weight="bold" fill="#e2e8f0">R</text>
+  <ellipse cx="360" cy="275" rx="250" ry="205" fill="#0b1120" stroke="#475569" stroke-width="4"/>
+  <!-- Midline trachea & heart -->
+  <rect x="349" y="65" width="22" height="365" rx="6" fill="#94a3b8" opacity="0.4"/>
+  <path d="M 325 225 C 310 285, 312 355, 345 385 L 455 390 C 468 335, 445 255, 395 220 Z" fill="#cbd5e1" opacity="0.68" filter="url(#softBlur)"/>
+  <!-- Normal lower lung vascularity -->
+  <g stroke="#64748b" stroke-width="1.4" opacity="0.45" fill="none">
+    <path d="M 315 260 Q 225 265 160 315"/><path d="M 315 300 Q 230 325 165 370"/>
+    <path d="M 415 270 Q 500 280 555 330"/><path d="M 425 315 Q 505 335 550 375"/>
+  </g>
+  <!-- Right upper zone thick-walled cavity + patchy consolidation -->
+  <ellipse cx="245" cy="172" rx="65" ry="48" fill="#cbd5e1" opacity="0.42" filter="url(#medBlur)"/>
+  <circle cx="238" cy="168" r="28" fill="#020617" stroke="#e2e8f0" stroke-width="7"/>
+  <!-- Air-fluid level inside cavity -->
+  <path d="M 215 178 L 261 178 A 24 24 0 0 1 215 178 Z" fill="#94a3b8" opacity="0.7"/>
+  <!-- Left upper zone fibro-nodular infiltrates + smaller cavity -->
+  <ellipse cx="470" cy="168" rx="58" ry="42" fill="#cbd5e1" opacity="0.38" filter="url(#medBlur)"/>
+  <circle cx="478" cy="162" r="18" fill="#020617" stroke="#e2e8f0" stroke-width="5"/>
+  <!-- Reticulonodular miliary/acinar shadows -->
+  <g fill="#e2e8f0" opacity="0.45">
+    <circle cx="195" cy="215" r="5"/><circle cx="265" cy="212" r="6"/><circle cx="290" cy="150" r="5"/>
+    <circle cx="435" cy="205" r="5"/><circle cx="510" cy="198" r="6"/><circle cx="445" cy="145" r="4"/>
+  </g>
+  <!-- Hemidiaphragms -->
+  <path d="M 135 395 Q 230 355 330 392" fill="none" stroke="#cbd5e1" stroke-width="5"/>
+  <path d="M 390 402 Q 490 368 585 402" fill="none" stroke="#cbd5e1" stroke-width="5"/>
+        
+</svg>

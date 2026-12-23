@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440">
+  <defs>
+    <radialGradient id="fov" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f5f3ff"/>
+      <stop offset="86%" stop-color="#f5f3ff"/>
+      <stop offset="100%" stop-color="#ddd6fe"/>
+    </radialGradient>
+    <clipPath id="circleClip"><circle cx="320" cy="230" r="180"/></clipPath>
+  </defs>
+  <rect width="640" height="440" fill="#0f172a"/>
+  <text x="18" y="26" font-family="monospace" font-size="13" font-weight="bold" fill="#cbd5e1">GIEMSA THIN PERIPHERAL BLOOD FILM (100x OIL IMMERSION)  |  FEBRILE CHILD</text>
+  <circle cx="320" cy="230" r="184" fill="#1e293b" stroke="#475569" stroke-width="4"/>
+  <circle cx="320" cy="230" r="180" fill="url(#fov)"/>
+  <g clip-path="url(#circleClip)">
+    
+  <!-- Multiple pink-lilac RBCs -->
+  <g fill="#f5d0fe" stroke="#c084fc" stroke-width="2">
+    <circle cx="215" cy="155" r="28"/><circle cx="285" cy="135" r="28"/><circle cx="365" cy="145" r="28"/>
+    <circle cx="435" cy="175" r="28"/><circle cx="200" cy="235" r="28"/><circle cx="275" cy="225" r="28"/>
+    <circle cx="350" cy="235" r="28"/><circle cx="425" cy="255" r="28"/><circle cx="245" cy="315" r="28"/>
+    <circle cx="330" cy="325" r="28"/><circle cx="405" cy="330" r="28"/>
+  </g>
+  <!-- Infected RBC #1: Double delicate ring trophozoites ("headphone" double chromatin dots) -->
+  <circle cx="270" cy="220" r="8" fill="none" stroke="#3b82f6" stroke-width="2"/>
+  <circle cx="264" cy="214" r="2.6" fill="#be123c"/><circle cx="276" cy="214" r="2.6" fill="#be123c"/>
+  <circle cx="286" cy="234" r="7" fill="none" stroke="#3b82f6" stroke-width="2"/>
+  <circle cx="281" cy="229" r="2.5" fill="#be123c"/>
+  <!-- Infected RBC #2: Accolé (appliqué) marginal ring on RBC rim -->
+  <path d="M 380 124 Q 391 135 388 148" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+  <circle cx="388" cy="136" r="3" fill="#be123c"/>
+  <!-- Infected RBC #3: Ring form -->
+  <circle cx="212" cy="154" r="8" fill="none" stroke="#3b82f6" stroke-width="2"/>
+  <circle cx="206" cy="148" r="2.6" fill="#be123c"/>
+  <!-- Infected RBC #4: Double rings -->
+  <circle cx="342" cy="232" r="7" fill="none" stroke="#3b82f6" stroke-width="2"/>
+  <circle cx="337" cy="227" r="2.4" fill="#be123c"/>
+  <circle cx="360" cy="244" r="7" fill="none" stroke="#3b82f6" stroke-width="2"/>
+  <circle cx="355" cy="239" r="2.4" fill="#be123c"/>
+  <!-- Classic BANANA / CRESCENT-SHAPED GAMETOCYTE in center-bottom -->
+  <path d="M 295 305 Q 340 278 380 315 Q 338 308 295 305 Z" fill="#6366f1" stroke="#312e81" stroke-width="2"/>
+  <ellipse cx="338" cy="300" rx="11" ry="5" fill="#9f1239"/>
+  <circle cx="334" cy="299" r="2" fill="#0f172a"/><circle cx="342" cy="301" r="2" fill="#0f172a"/>
+        
+  </g>
+</svg>

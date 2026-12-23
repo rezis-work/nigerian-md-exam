@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+  <defs>
+    <radialGradient id="filmBg" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <filter id="softBlur"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="medBlur"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="720" height="520" fill="url(#filmBg)"/>
+  <text x="18" y="28" font-family="monospace" font-size="13" font-weight="bold" fill="#94a3b8">SUPINE ABDOMINAL RADIOGRAPH  |  68-YEAR-OLD WITH MASSIVE DISTENSION &amp; OBSTIPATION</text>
+  
+  <rect x="135" y="60" width="450" height="425" rx="80" fill="#1e293b" opacity="0.6" stroke="#475569" stroke-width="3"/>
+  <!-- Pelvis rim -->
+  <path d="M 210 420 Q 360 475 510 420" fill="none" stroke="#94a3b8" stroke-width="10" opacity="0.35"/>
+  <!-- Giant inverted-U / Coffee-Bean ahaustral dilated sigmoid loop pointing toward RUQ -->
+  <g transform="rotate(14 360 275)">
+    <path d="M 290 425 C 210 315, 215 110, 360 105 C 505 110, 510 315, 430 425 Z"
+          fill="#020617" stroke="#e2e8f0" stroke-width="5"/>
+    <!-- Central thick apposed bowel wall cleft ("coffee bean" crease) -->
+    <path d="M 360 420 L 360 140" stroke="#e2e8f0" stroke-width="7" stroke-linecap="round"/>
+    <!-- Subtle inner gas glow -->
+    <ellipse cx="305" cy="255" rx="40" ry="105" fill="#0f172a" opacity="0.6"/>
+    <ellipse cx="415" cy="255" rx="40" ry="105" fill="#0f172a" opacity="0.6"/>
+  </g>
+  <text x="175" y="502" font-family="monospace" font-size="12" fill="#94a3b8">Ahaustral massively dilated loop arising from left pelvis toward RUQ</text>
+        
+</svg>

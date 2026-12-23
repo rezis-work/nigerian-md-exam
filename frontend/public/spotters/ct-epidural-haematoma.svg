@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+  <defs>
+    <radialGradient id="filmBg" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <filter id="softBlur"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="medBlur"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="720" height="520" fill="url(#filmBg)"/>
+  <text x="18" y="28" font-family="monospace" font-size="13" font-weight="bold" fill="#94a3b8">NON-CONTRAST AXIAL HEAD CT  |  RTA HEAD INJURY WITH LUCID INTERVAL</text>
+  
+  <!-- Outer skull table (bright white bone) -->
+  <ellipse cx="360" cy="265" rx="168" ry="205" fill="#1e293b" stroke="#f8fafc" stroke-width="14"/>
+  <!-- Brain parenchyma -->
+  <ellipse cx="360" cy="265" rx="154" ry="191" fill="#475569"/>
+  <!-- Sulci / gyri subtle texture -->
+  <path d="M 270 140 Q 290 160 275 185 M 445 145 Q 430 165 445 190 M 250 320 Q 275 335 265 360"
+        stroke="#334155" stroke-width="3" fill="none"/>
+  <!-- Midline falx + compressed ventricles shifted to contralateral side (right of viewer) -->
+  <path d="M 360 76 Q 402 250 360 452" fill="none" stroke="#94a3b8" stroke-width="3"/>
+  <path d="M 385 195 Q 410 245 388 305 Q 378 250 385 195 Z" fill="#0f172a"/>
+  <path d="M 412 195 Q 436 250 412 315 Q 396 255 412 195 Z" fill="#0f172a"/>
+  <!-- Classic BICONVEX / LENTIFORM bright white acute blood collection bounded by sutures -->
+  <path d="M 225 148 Q 195 255 225 362 Q 305 262 225 148 Z" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+  <!-- Subtle swirl sign inside acute haematoma -->
+  <ellipse cx="236" cy="255" rx="16" ry="38" fill="#e2e8f0" opacity="0.65"/>
+  <!-- Subtle overlying temporoparietal skull fracture notch -->
+  <line x1="184" y1="240" x2="205" y2="246" stroke="#020617" stroke-width="3.5"/>
+        
+</svg>

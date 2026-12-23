@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360">
+  <defs>
+    <pattern id="sg" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#fecdd3" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="bg" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="url(#sg)"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#fda4af" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="360" fill="#fff1f2"/>
+  <rect width="800" height="360" fill="url(#bg)"/>
+  <text x="16" y="24" font-family="monospace" font-size="13" font-weight="bold" fill="#881337">25 mm/s  10 mm/mV  |  Continuous Rhythm Strip (Lead II)</text>
+  
+  <text x="18" y="135" font-family="monospace" font-size="15" font-weight="bold" fill="#0f172a">II</text>
+  <!-- Independent P waves every 120px (x=90,210,330,450,570,690); wide escape QRS at x=145, 425, 705 -->
+  <path d="M 50 185 L 80 185 Q 90 165 100 185 L 130 185 L 138 198 L 148 106 L 160 218 L 172 185 Q 186 164 200 185
+           Q 210 165 220 185 L 320 185 Q 330 165 340 185 L 410 185 L 418 198 L 428 106 L 440 218 L 446 185 Q 454 163 464 185 Q 474 168 486 185
+           L 560 185 Q 570 165 580 185 L 680 185 Q 690 165 700 185 L 706 198 L 716 106 L 728 218 L 740 185 Q 752 164 766 185"
+        fill="none" stroke="#0f172a" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Small marker dots above independent atrial deflections -->
+  <circle cx="90" cy="154" r="3" fill="#be123c"/><circle cx="210" cy="154" r="3" fill="#be123c"/>
+  <circle cx="330" cy="154" r="3" fill="#be123c"/><circle cx="454" cy="154" r="3" fill="#be123c"/>
+  <circle cx="570" cy="154" r="3" fill="#be123c"/><circle cx="690" cy="154" r="3" fill="#be123c"/>
+  <text x="55" y="295" font-family="monospace" font-size="13" fill="#475569">Atrial rate: ~82/min (regular)   |   Ventricular rate: ~36/min (regular, QRS 140 ms)</text>
+        
+</svg>

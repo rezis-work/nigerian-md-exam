@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440">
+  <defs>
+    <radialGradient id="fov" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dbeafe"/>
+      <stop offset="86%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </radialGradient>
+    <clipPath id="circleClip"><circle cx="320" cy="230" r="180"/></clipPath>
+  </defs>
+  <rect width="640" height="440" fill="#0f172a"/>
+  <text x="18" y="26" font-family="monospace" font-size="13" font-weight="bold" fill="#cbd5e1">ZIEHL–NEELSEN (ZN) SPUTUM SMEAR  |  100x OIL IMMERSION</text>
+  <circle cx="320" cy="230" r="184" fill="#1e293b" stroke="#475569" stroke-width="4"/>
+  <circle cx="320" cy="230" r="180" fill="url(#fov)"/>
+  <g clip-path="url(#circleClip)">
+    
+  <!-- Blue background epithelial / inflammatory cell nuclei & mucus strands -->
+  <g fill="#60a5fa" opacity="0.45">
+    <ellipse cx="235" cy="180" rx="42" ry="26"/><ellipse cx="410" cy="285" rx="48" ry="30"/>
+    <circle cx="295" cy="315" r="22"/><circle cx="390" cy="165" r="20"/>
+  </g>
+  <g stroke="#3b82f6" stroke-width="2" opacity="0.35" fill="none">
+    <path d="M 165 245 Q 275 215 470 255"/><path d="M 185 280 Q 320 255 455 310"/>
+  </g>
+  <!-- Slender bright red-magenta beaded rods (Acid-Fast Bacilli), some in classic V/cording pairs -->
+  <g stroke="#e11d48" stroke-width="3.6" stroke-linecap="round">
+    <line x1="255" y1="195" x2="288" y2="182"/>
+    <line x1="292" y1="215" x2="322" y2="232"/>
+    <line x1="316" y1="228" x2="346" y2="212"/>
+    <line x1="352" y1="175" x2="380" y2="195"/>
+    <line x1="242" y1="258" x2="274" y2="266"/>
+    <line x1="318" y1="274" x2="350" y2="262"/>
+    <line x1="365" y1="248" x2="395" y2="255"/>
+    <line x1="372" y1="262" x2="404" y2="245"/>
+    <line x1="285" y1="305" x2="312" y2="322"/>
+  </g>
+        
+  </g>
+</svg>

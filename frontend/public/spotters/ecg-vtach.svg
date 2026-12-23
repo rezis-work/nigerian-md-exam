@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360">
+  <defs>
+    <pattern id="sg" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#fecdd3" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="bg" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="url(#sg)"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#fda4af" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="360" fill="#fff1f2"/>
+  <rect width="800" height="360" fill="url(#bg)"/>
+  <text x="16" y="24" font-family="monospace" font-size="13" font-weight="bold" fill="#881337">25 mm/s  10 mm/mV  |  Emergency Monitor Strip (Lead II)</text>
+  
+  <text x="18" y="135" font-family="monospace" font-size="15" font-weight="bold" fill="#0f172a">II</text>
+  <path d="M 50 185
+           C 62 72, 82 72, 92 248 C 102 272, 114 252, 122 185
+           C 134 72, 154 72, 164 248 C 174 272, 186 252, 194 185
+           C 206 72, 226 72, 236 248 C 246 272, 258 252, 266 185
+           C 278 72, 298 72, 308 248 C 318 272, 330 252, 338 185
+           C 350 72, 370 72, 380 248 C 390 272, 402 252, 410 185
+           C 422 72, 442 72, 452 248 C 462 272, 474 252, 482 185
+           C 494 72, 514 72, 524 248 C 534 272, 546 252, 554 185
+           C 566 72, 586 72, 596 248 C 606 272, 618 252, 626 185
+           C 638 72, 658 72, 668 248 C 678 272, 690 252, 698 185
+           C 710 72, 730 72, 740 248 C 750 272, 762 252, 770 185"
+        fill="none" stroke="#0f172a" stroke-width="2.8" stroke-linejoin="round"/>
+  <text x="55" y="320" font-family="monospace" font-size="13" fill="#881337">Rate: 188 bpm  |  Regular broad complexes (QRS width: 170 ms)  |  BP: 78/48 mmHg</text>
+        
+</svg>

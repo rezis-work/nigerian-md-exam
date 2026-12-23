@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 520" width="720" height="520">
+  <defs>
+    <radialGradient id="filmBg" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+    <filter id="softBlur"><feGaussianBlur stdDeviation="2.5"/></filter>
+    <filter id="medBlur"><feGaussianBlur stdDeviation="5"/></filter>
+  </defs>
+  <rect width="720" height="520" fill="url(#filmBg)"/>
+  <text x="18" y="28" font-family="monospace" font-size="13" font-weight="bold" fill="#94a3b8">PA CHEST RADIOGRAPH  |  ERECT  |  R MARKER ON LEFT OF IMAGE</text>
+  
+  <text x="65" y="75" font-family="monospace" font-size="22" font-weight="bold" fill="#e2e8f0">R</text>
+  <!-- Thoracic cage outline -->
+  <ellipse cx="360" cy="275" rx="255" ry="205" fill="#090d16" stroke="#475569" stroke-width="4"/>
+  <!-- Ribs -->
+  <g stroke="#64748b" stroke-width="4" opacity="0.38" fill="none">
+    <path d="M 150 155 Q 255 120 355 145"/><path d="M 125 215 Q 245 180 355 205"/>
+    <path d="M 118 275 Q 240 245 355 265"/><path d="M 128 335 Q 245 305 355 325"/>
+    <path d="M 570 155 Q 465 120 365 145"/><path d="M 595 215 Q 475 180 365 205"/>
+    <path d="M 602 275 Q 480 245 365 265"/><path d="M 592 335 Q 475 305 365 325"/>
+  </g>
+  <!-- Right hemithorax: jet-black hyperlucency with NO lung markings -->
+  <path d="M 135 150 Q 210 95 315 110 L 315 445 Q 210 468 135 415 Q 100 285 135 150 Z" fill="#02040a"/>
+  <!-- Collapsed right lung stump hugging hilum -->
+  <path d="M 305 185 Q 272 230 278 305 Q 290 345 328 345 L 335 190 Z" fill="#64748b" opacity="0.65" filter="url(#softBlur)"/>
+  <path d="M 305 185 Q 272 230 278 305 Q 290 345 328 345" fill="none" stroke="#e2e8f0" stroke-width="2.2" stroke-dasharray="5,3"/>
+  <!-- Depressed / flattened right hemidiaphragm -->
+  <path d="M 125 430 Q 230 458 340 432" fill="none" stroke="#cbd5e1" stroke-width="5"/>
+  <!-- Deviated trachea (shifted to patient's LEFT = viewer's right) -->
+  <path d="M 365 55 Q 385 120 405 175" fill="none" stroke="#0f172a" stroke-width="14"/>
+  <path d="M 365 55 Q 385 120 405 175" fill="none" stroke="#94a3b8" stroke-width="2" stroke-dasharray="4,4"/>
+  <!-- Mediastinum & heart shifted far to patient's LEFT -->
+  <path d="M 365 160 C 445 170, 515 260, 520 375 L 390 390 C 375 310, 355 230, 365 160 Z" fill="#cbd5e1" opacity="0.72" filter="url(#softBlur)"/>
+  <!-- Compressed left lung with normal vascular markings -->
+  <g stroke="#94a3b8" stroke-width="1.5" opacity="0.55" fill="none">
+    <path d="M 455 215 Q 520 185 565 195"/><path d="M 475 260 Q 535 245 585 265"/>
+    <path d="M 490 305 Q 545 310 582 335"/>
+  </g>
+  <!-- Left hemidiaphragm -->
+  <path d="M 390 392 Q 495 362 590 400" fill="none" stroke="#cbd5e1" stroke-width="5"/>
+  <!-- Spine -->
+  <rect x="348" y="80" width="24" height="360" rx="6" fill="#94a3b8" opacity="0.35"/>
+        
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400">
+  <defs>
+    <linearGradient id="metal" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="40%" stop-color="#cbd5e1"/>
+      <stop offset="75%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="latex" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="50%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#ca8a04"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="400" fill="#f1f5f9"/>
+  <rect x="16" y="42" width="728" height="340" rx="18" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="20" y="28" font-family="monospace" font-size="13" font-weight="bold" fill="#334155">AIRWAY MANAGEMENT APPARATUS  |  EMERGENCY RESUSCITATION TRAY</text>
+  
+  <!-- Flanged bite block (colour coded green = size 3 adult) -->
+  <rect x="165" y="130" width="22" height="96" rx="6" fill="#16a34a" stroke="#14532d" stroke-width="2.5"/>
+  <rect x="187" y="156" width="68" height="44" rx="5" fill="#22c55e" stroke="#14532d" stroke-width="2.5"/>
+  <!-- Curved hollow pharyngeal body -->
+  <path d="M 255 156 C 415 156, 515 195, 545 315 L 502 325 C 478 232, 395 200, 255 200 Z"
+        fill="#f8fafc" stroke="#334155" stroke-width="3"/>
+  <!-- Central air channel groove -->
+  <path d="M 255 178 C 400 178, 492 212, 520 315" fill="none" stroke="#94a3b8" stroke-width="8" stroke-dasharray="10,6"/>
+  <!-- Sizing callouts -->
+  <text x="150" y="114" font-family="sans-serif" font-size="12" font-weight="bold" fill="#14532d">Flange &amp; Reinforced Bite Block</text>
+  <text x="415" y="135" font-family="sans-serif" font-size="12" font-weight="bold" fill="#334155">Curved Pharyngeal Channel</text>
+  <text x="165" y="352" font-family="monospace" font-size="12" fill="#475569">Size measured from central incisors / corner of mouth to angle of mandible</text>
+        
+</svg>

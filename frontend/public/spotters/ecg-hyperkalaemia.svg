@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 360" width="800" height="360">
+  <defs>
+    <pattern id="sg" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M 8 0 L 0 0 0 8" fill="none" stroke="#fecdd3" stroke-width="0.6"/>
+    </pattern>
+    <pattern id="bg" width="40" height="40" patternUnits="userSpaceOnUse">
+      <rect width="40" height="40" fill="url(#sg)"/>
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#fda4af" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="360" fill="#fff1f2"/>
+  <rect width="800" height="360" fill="url(#bg)"/>
+  <text x="16" y="24" font-family="monospace" font-size="13" font-weight="bold" fill="#881337">25 mm/s  10 mm/mV  |  Precordial Leads V2, V3 &amp; V4</text>
+  
+  <text x="18" y="85" font-family="monospace" font-size="15" font-weight="bold" fill="#0f172a">V2</text>
+  <path d="M 55 115 L 95 115 Q 108 111 122 115 L 136 115 L 144 128 L 154 78 L 166 142 L 178 115 L 194 40 L 210 115
+           L 265 115 Q 278 111 292 115 L 306 115 L 314 128 L 324 78 L 336 142 L 348 115 L 364 40 L 380 115
+           L 435 115 Q 448 111 462 115 L 476 115 L 484 128 L 494 78 L 506 142 L 518 115 L 534 40 L 550 115
+           L 605 115 Q 618 111 632 115 L 646 115 L 654 128 L 664 78 L 676 142 L 688 115 L 704 40 L 720 115 L 765 115"
+        fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <text x="18" y="195" font-family="monospace" font-size="15" font-weight="bold" fill="#0f172a">V3</text>
+  <path d="M 55 220 L 95 220 Q 108 217 122 220 L 136 220 L 145 234 L 156 172 L 169 246 L 180 220 L 197 132 L 214 220
+           L 265 220 Q 278 217 292 220 L 306 220 L 315 234 L 326 172 L 339 246 L 350 220 L 367 132 L 384 220
+           L 435 220 Q 448 217 462 220 L 476 220 L 485 234 L 496 172 L 509 246 L 520 220 L 537 132 L 554 220
+           L 605 220 Q 618 217 632 220 L 646 220 L 655 234 L 666 172 L 679 246 L 690 220 L 707 132 L 724 220 L 765 220"
+        fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <text x="18" y="305" font-family="monospace" font-size="15" font-weight="bold" fill="#0f172a">V4</text>
+  <path d="M 55 325 L 95 325 L 136 325 L 145 338 L 157 268 L 170 345 L 182 325 L 198 242 L 214 325
+           L 265 325 L 306 325 L 315 338 L 327 268 L 340 345 L 352 325 L 368 242 L 384 325
+           L 435 325 L 476 325 L 485 338 L 497 268 L 510 345 L 522 325 L 538 242 L 554 325
+           L 605 325 L 646 325 L 655 338 L 667 268 L 680 345 L 692 325 L 708 242 L 724 325 L 765 325"
+        fill="none" stroke="#0f172a" stroke-width="2.4" stroke-linejoin="round"/>
+        
+</svg>
