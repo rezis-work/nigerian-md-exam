@@ -37,6 +37,11 @@ class Settings(BaseSettings):
     openai_luna_model: str = "gpt-6-luna-healthcare"
     openai_chat_model: str = "gpt-6-luna-healthcare"
     openai_embed_model: str = "text-embedding-3-small"
+    openai_realtime_model: str = "gpt-realtime-2.1-mini"
+
+    # GetStream Video / Voice OSCE Live Call credentials
+    stream_api_key: str = ""
+    stream_api_secret: str = ""
 
     dense_vector_dim: int = 768
 

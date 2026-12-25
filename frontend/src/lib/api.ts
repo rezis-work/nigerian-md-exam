@@ -32,6 +32,8 @@ import type {
   TrackId,
   UploadedDoc,
   UserProfile,
+  VoiceOsceStartResponse,
+  VoiceOsceTranscriptResponse,
 } from "./types";
 
 const API_URL = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
@@ -411,6 +413,29 @@ export const api = {
     apiFetch<OsceScorecard>("/api/osce/finish", {
       method: "POST",
       body: JSON.stringify({ session_id }),
+    }),
+
+  getVoiceOsceStatus: () =>
+    apiFetch<{ enabled: boolean; realtime_model: string; provider: string }>("/api/osce/voice/status"),
+
+  startVoiceOsce: (station_id: string, exam_track: TrackId) =>
+    apiFetch<VoiceOsceStartResponse>("/api/osce/voice/start", {
+      method: "POST",
+      body: JSON.stringify({ station_id, exam_track }),
+    }),
+
+  greetVoiceOsce: (session_id: string) =>
+    apiFetch<{ ok: boolean; status: string; greeted?: boolean }>(`/api/osce/voice/${session_id}/greet`, {
+      method: "POST",
+    }),
+
+  getVoiceOsceTranscript: (session_id: string) =>
+    apiFetch<VoiceOsceTranscriptResponse>(`/api/osce/voice/${session_id}/transcript`),
+
+  finishVoiceOsce: (session_id: string, additional_notes?: string) =>
+    apiFetch<OsceScorecard>(`/api/osce/voice/${session_id}/finish`, {
+      method: "POST",
+      body: JSON.stringify({ additional_notes: additional_notes || "" }),
     }),
 
   getMeqCases: (exam_track: TrackId, sub_track?: string) => {

@@ -8,8 +8,17 @@ from pydantic import BaseModel
 from sqlalchemy.orm import Session
 
 from app.auth import get_current_user
+from app.config import get_settings
 from app.db import OsceSession, User, get_db
 from app.services.grading import generate_osce_reply, grade_osce_session
+from app.services.osce_voice import (
+    get_voice_call_snapshot,
+    is_voice_osce_configured,
+    share_osce_debrief_to_mentor_board,
+    start_voice_osce_call,
+    stop_voice_osce_call,
+    trigger_voice_greeting,
+)
 from app.services.qdrant_store import COLLECTION_OSCE, qdrant_store
 
 router = APIRouter(prefix="/api/osce", tags=["osce"])
@@ -42,6 +51,15 @@ class OsceMessageRequest(BaseModel):
 
 class FinishOsceRequest(BaseModel):
     session_id: str
+
+
+class StartVoiceOsceRequest(BaseModel):
+    station_id: str
+    exam_track: str = "mdcn"
+
+
+class FinishVoiceOsceRequest(BaseModel):
+    additional_notes: Optional[str] = None
 
 
 def _serialize_station(s: Dict[str, Any]) -> Dict[str, Any]:
@@ -293,7 +311,159 @@ def finish_osce(
     db.add(sess)
     db.commit()
 
-    return scorecard
+    board_meta = share_osce_debrief_to_mentor_board(
+        db=db,
+        user=user,
+        sess=sess,
+        scorecard=scorecard,
+        mode_label="OSCE Text Simulation",
+    )
+    return {
+        **scorecard,
+        **board_meta,
+        "mode": "text",
+        "transcript": list(sess.transcript or []),
+    }
+
+
+@router.get("/voice/status")
+def voice_osce_status():
+    s = get_settings()
+    return {
+        "enabled": is_voice_osce_configured(),
+        "realtime_model": s.openai_realtime_model,
+        "provider": "getstream+openai_realtime",
+    }
+
+
+@router.post("/voice/start")
+async def start_voice_osce(
+    req: StartVoiceOsceRequest,
+    user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    if not is_voice_osce_configured():
+        raise HTTPException(
+            status_code=503,
+            detail="Live Voice OSCE call is not configured on this server yet.",
+        )
+    station = qdrant_store.get_by_item_id(COLLECTION_OSCE, req.station_id)
+    if not station:
+        raise HTTPException(status_code=404, detail="OSCE/Viva station not found")
+
+    sess = OsceSession(
+        id=f"osce-voice-{uuid.uuid4().hex[:10]}",
+        user_id=user.id,
+        station_id=req.station_id,
+        exam_track=req.exam_track,
+        station_title=station.get("title", "Clinical Station"),
+        station_type=station.get("station_type", "History Taking"),
+        subject=station.get("subject", "Clinical"),
+        status="in_progress",
+        transcript=[],
+    )
+    db.add(sess)
+    db.commit()
+    db.refresh(sess)
+
+    try:
+        call_info = await start_voice_osce_call(session_id=sess.id, user=user, station=station)
+    except Exception as exc:
+        sess.status = "failed"
+        db.add(sess)
+        db.commit()
+        raise HTTPException(status_code=502, detail=f"Could not start live OSCE voice call: {exc}")
+
+    return {
+        **call_info,
+        "station": _serialize_station(station),
+    }
+
+
+@router.post("/voice/{session_id}/greet")
+async def greet_voice_osce(
+    session_id: str,
+    user: User = Depends(get_current_user),
+):
+    return trigger_voice_greeting(session_id=session_id, user_id=user.id)
+
+
+@router.get("/voice/{session_id}/transcript")
+def voice_osce_transcript(
+    session_id: str,
+    user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    sess = (
+        db.query(OsceSession)
+        .filter(OsceSession.id == session_id, OsceSession.user_id == user.id)
+        .first()
+    )
+    if not sess:
+        raise HTTPException(status_code=404, detail="OSCE voice session not found")
+    return get_voice_call_snapshot(
+        session_id=session_id,
+        user_id=user.id,
+        fallback_transcript=list(sess.transcript or []),
+    )
+
+
+@router.post("/voice/{session_id}/finish")
+async def finish_voice_osce(
+    session_id: str,
+    req: Optional[FinishVoiceOsceRequest] = None,
+    user: User = Depends(get_current_user),
+    db: Session = Depends(get_db),
+):
+    sess = (
+        db.query(OsceSession)
+        .filter(OsceSession.id == session_id, OsceSession.user_id == user.id)
+        .first()
+    )
+    if not sess:
+        raise HTTPException(status_code=404, detail="OSCE voice session not found")
+
+    station = qdrant_store.get_by_item_id(COLLECTION_OSCE, sess.station_id)
+    if not station:
+        raise HTTPException(status_code=404, detail="Station blueprint missing")
+
+    live_transcript = await stop_voice_osce_call(session_id)
+    final_transcript = live_transcript if len(live_transcript) >= len(sess.transcript or []) else list(sess.transcript or [])
+
+    if req and req.additional_notes and req.additional_notes.strip():
+        final_transcript.append(
+            {
+                "sender": "candidate",
+                "role": "Candidate (Closing Summary)",
+                "text": req.additional_notes.strip(),
+                "timestamp": datetime.now(timezone.utc).isoformat(),
+            }
+        )
+
+    sess.transcript = final_transcript
+    scorecard = grade_osce_session(station=station, transcript=final_transcript, user_id=user.id)
+    sess.status = "completed"
+    sess.score_percent = scorecard["score_percent"]
+    sess.passed = scorecard["passed"]
+    sess.critical_safety_failed = scorecard["critical_safety_failed"]
+    sess.scorecard = scorecard
+    sess.completed_at = datetime.now(timezone.utc)
+    db.add(sess)
+    db.commit()
+
+    board_meta = share_osce_debrief_to_mentor_board(
+        db=db,
+        user=user,
+        sess=sess,
+        scorecard=scorecard,
+        mode_label="Live Voice/Video OSCE Call",
+    )
+    return {
+        **scorecard,
+        **board_meta,
+        "mode": "voice_call",
+        "transcript": final_transcript,
+    }
 
 
 @router.get("/sessions")

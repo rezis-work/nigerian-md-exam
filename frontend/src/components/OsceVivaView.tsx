@@ -1,25 +1,33 @@
 "use client";
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import {
   AlertTriangle,
   ArrowRight,
   Award,
   BookmarkPlus,
   CheckCircle2,
+  ChevronDown,
+  ChevronUp,
   Clock,
   Layers,
   Loader2,
+  MessageSquare,
   Mic,
   MicOff,
+  PhoneCall,
   Play,
   RotateCcw,
   Search,
   Send,
   ShieldAlert,
+  Sparkles,
   Square,
   Stethoscope,
+  Target,
   Timer,
+  Users,
   Volume2,
   VolumeX,
   XCircle,
@@ -31,8 +39,10 @@ import type {
   OsceScorecard,
   OsceStation,
   OsceStatsResponse,
+  VoiceOsceStartResponse,
 } from "@/lib/types";
 import { MarkdownRenderer } from "@/components/MarkdownRenderer";
+import { OsceCallRoom } from "@/components/OsceCallRoom";
 
 interface Props {
   track: ExamTrack;
@@ -74,6 +84,10 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
   const [activeStation, setActiveStation] = useState<OsceStation | null>(null);
   const [sessionId, setSessionId] = useState<string | null>(null);
   const [startingStationId, setStartingStationId] = useState<string | null>(null);
+  const [startingVoiceId, setStartingVoiceId] = useState<string | null>(null);
+  const [activeVoiceCall, setActiveVoiceCall] = useState<VoiceOsceStartResponse | null>(null);
+  const [voiceCallEnabled, setVoiceCallEnabled] = useState<boolean>(true);
+  const [voiceError, setVoiceError] = useState<string | null>(null);
   const [transcript, setTranscript] = useState<OsceMessage[]>([]);
   const [input, setInput] = useState("");
   const [sending, setSending] = useState(false);
@@ -81,10 +95,12 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
   const [timeLeft, setTimeLeft] = useState(300);
   const [scorecard, setScorecard] = useState<OsceScorecard | null>(null);
   const [savedCard, setSavedCard] = useState(false);
+  const [showTranscriptReview, setShowTranscriptReview] = useState(false);
 
   // Day-2 Multi-Station Circuit State
   const [circuitSize, setCircuitSize] = useState<number>(5);
   const [circuitDifficulty, setCircuitDifficulty] = useState("all");
+  const [circuitMode, setCircuitMode] = useState<"voice" | "text">("voice");
   const [circuitQueue, setCircuitQueue] = useState<OsceStation[]>([]);
   const [circuitIdx, setCircuitIdx] = useState<number>(0);
   const [circuitResults, setCircuitResults] = useState<OsceScorecard[]>([]);
@@ -101,12 +117,15 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
   const loadData = async () => {
     setLoading(true);
     try {
-      const [stStats, stList] = await Promise.all([
+      const [stStats, stList, voiceSt] = await Promise.all([
         api.getOsceStats(track.id),
         api.getOsceStations(track.id),
+        api.getVoiceOsceStatus().catch(() => ({ enabled: false, realtime_model: "", provider: "" })),
       ]);
       setStats(stStats);
       setStations(stList.stations);
+      setVoiceCallEnabled(Boolean(voiceSt.enabled));
+      if (!voiceSt.enabled) setCircuitMode("text");
     } finally {
       setLoading(false);
     }
@@ -115,7 +134,9 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
   useEffect(() => {
     setSessionId(null);
     setActiveStation(null);
+    setActiveVoiceCall(null);
     setScorecard(null);
+    setVoiceError(null);
     setCircuitQueue([]);
     setCircuitResults([]);
     setShowCircuitSummary(false);
@@ -182,8 +203,11 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
 
   const startStation = async (station: OsceStation, inCircuit = false) => {
     setStartingStationId(station.id);
+    setActiveVoiceCall(null);
+    setVoiceError(null);
     setScorecard(null);
     setSavedCard(false);
+    setShowTranscriptReview(false);
     setTranscript([]);
     setInput("");
     if (!inCircuit) {
@@ -203,11 +227,49 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
     }
   };
 
+  const startVoiceStation = async (station: OsceStation, inCircuit = false) => {
+    setStartingVoiceId(station.id);
+    setVoiceError(null);
+    setScorecard(null);
+    setSavedCard(false);
+    setShowTranscriptReview(false);
+    setTranscript([]);
+    setInput("");
+    if (!inCircuit) {
+      setCircuitQueue([]);
+      setCircuitResults([]);
+      setShowCircuitSummary(false);
+    }
+    try {
+      const res = await api.startVoiceOsce(station.id, track.id);
+      setSessionId(res.session_id);
+      setActiveStation(res.station);
+      setActiveVoiceCall(res);
+      setTimeLeft(res.station.time_limit_sec || 300);
+    } catch (err: unknown) {
+      setVoiceError(err instanceof Error ? err.message : "Could not launch Live Voice OSCE Call.");
+    } finally {
+      setStartingVoiceId(null);
+    }
+  };
+
+  const handleVoiceCallCompleted = (sc: OsceScorecard) => {
+    setActiveVoiceCall(null);
+    setScorecard(sc);
+    if (sc.transcript) setTranscript(sc.transcript);
+    if (circuitQueue.length > 0) {
+      setCircuitResults((prev) => [...prev, sc]);
+    }
+    api.getOsceStats(track.id).then(setStats).catch(() => {});
+    onAttemptComplete?.();
+  };
+
   const launchDay2Circuit = async () => {
     setLaunchingCircuit(true);
     setShowCircuitSummary(false);
     setCircuitResults([]);
     setCircuitIdx(0);
+    setVoiceError(null);
     try {
       const res = await api.getOsceStations(track.id, {
         difficulty: circuitDifficulty,
@@ -215,7 +277,11 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
       });
       if (res.stations.length > 0) {
         setCircuitQueue(res.stations);
-        await startStation(res.stations[0], true);
+        if (circuitMode === "voice" && voiceCallEnabled) {
+          await startVoiceStation(res.stations[0], true);
+        } else {
+          await startStation(res.stations[0], true);
+        }
       }
     } finally {
       setLaunchingCircuit(false);
@@ -256,7 +322,11 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
     const nextIdx = circuitIdx + 1;
     if (nextIdx < circuitQueue.length) {
       setCircuitIdx(nextIdx);
-      await startStation(circuitQueue[nextIdx], true);
+      if (circuitMode === "voice" && voiceCallEnabled) {
+        await startVoiceStation(circuitQueue[nextIdx], true);
+      } else {
+        await startStation(circuitQueue[nextIdx], true);
+      }
     } else {
       setSessionId(null);
       setActiveStation(null);
@@ -525,14 +595,53 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
                 </div>
               </div>
 
-              <div className="pt-3 border-t border-slate-100 flex justify-end">
+              <div className="pt-3 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+                <div className="inline-flex items-center rounded-xl bg-slate-100 p-1 border border-slate-200 text-xs font-bold">
+                  <button
+                    type="button"
+                    disabled={!voiceCallEnabled}
+                    onClick={() => setCircuitMode("voice")}
+                    className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 transition-all disabled:opacity-50 ${
+                      circuitMode === "voice" && voiceCallEnabled
+                        ? "bg-emerald-600 text-white shadow-2xs"
+                        : "text-slate-600 hover:text-slate-900"
+                    }`}
+                  >
+                    <PhoneCall className="h-3.5 w-3.5" />
+                    Live Voice/Video Call
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setCircuitMode("text")}
+                    className={`inline-flex items-center gap-1.5 rounded-lg px-3 py-1.5 transition-all ${
+                      circuitMode === "text" || !voiceCallEnabled
+                        ? "bg-slate-900 text-white shadow-2xs"
+                        : "text-slate-600 hover:text-slate-900"
+                    }`}
+                  >
+                    <MessageSquare className="h-3.5 w-3.5" />
+                    Text Simulation
+                  </button>
+                </div>
+
                 <button
                   onClick={launchDay2Circuit}
                   disabled={launchingCircuit}
-                  className="inline-flex items-center gap-2 rounded-xl bg-rose-600 px-6 py-2.5 text-xs font-bold text-white hover:bg-rose-700 disabled:opacity-50 shadow-xs"
+                  className={`inline-flex items-center gap-2 rounded-xl px-6 py-2.5 text-xs font-bold text-white disabled:opacity-50 shadow-xs ${
+                    circuitMode === "voice" && voiceCallEnabled
+                      ? "bg-emerald-600 hover:bg-emerald-700"
+                      : "bg-rose-600 hover:bg-rose-700"
+                  }`}
                 >
-                  {launchingCircuit ? <Loader2 className="h-4 w-4 animate-spin" /> : <Play className="h-4 w-4" />}
-                  Launch {circuitSize}-Station Day-2 Circuit
+                  {launchingCircuit ? (
+                    <Loader2 className="h-4 w-4 animate-spin" />
+                  ) : circuitMode === "voice" && voiceCallEnabled ? (
+                    <PhoneCall className="h-4 w-4" />
+                  ) : (
+                    <Play className="h-4 w-4" />
+                  )}
+                  Launch {circuitSize}-Station{" "}
+                  {circuitMode === "voice" && voiceCallEnabled ? "Live Voice Circuit" : "Day-2 Circuit"}
                 </button>
               </div>
             </div>
@@ -605,10 +714,24 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
                 </div>
               </div>
 
+              {voiceError && (
+                <div className="rounded-xl bg-rose-50 border border-rose-200 px-4 py-3 text-xs font-semibold text-rose-800 flex items-center justify-between gap-2">
+                  <span>{voiceError}</span>
+                  <button
+                    type="button"
+                    onClick={() => setVoiceError(null)}
+                    className="text-rose-600 hover:underline font-bold"
+                  >
+                    Dismiss
+                  </button>
+                </div>
+              )}
+
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 {filteredStations.map((st) => {
                   const hist = stats?.completed_stations?.[st.id];
                   const isStarting = startingStationId === st.id;
+                  const isStartingVoice = startingVoiceId === st.id;
                   return (
                     <div
                       key={st.id}
@@ -671,14 +794,38 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
                         </div>
                       </div>
 
-                      <button
-                        onClick={() => startStation(st)}
-                        disabled={isStarting}
-                        className="inline-flex items-center justify-center gap-2 rounded-xl bg-rose-600 px-4 py-2.5 text-xs font-bold text-white hover:bg-rose-700 disabled:opacity-60"
-                      >
-                        {isStarting ? <Loader2 className="h-3.5 w-3.5 animate-spin" /> : <Play className="h-3.5 w-3.5" />}
-                        {isStarting ? "Entering Station..." : "Enter 5-Min Station"}
-                      </button>
+                      <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        {voiceCallEnabled && (
+                          <button
+                            onClick={() => startVoiceStation(st)}
+                            disabled={isStartingVoice || isStarting}
+                            className="inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-600 px-3.5 py-2.5 text-xs font-bold text-white hover:bg-emerald-700 disabled:opacity-60 shadow-2xs"
+                          >
+                            {isStartingVoice ? (
+                              <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                            ) : (
+                              <PhoneCall className="h-3.5 w-3.5" />
+                            )}
+                            {isStartingVoice ? "Dialing Room..." : "Start Live Call"}
+                          </button>
+                        )}
+                        <button
+                          onClick={() => startStation(st)}
+                          disabled={isStarting || isStartingVoice}
+                          className={`inline-flex items-center justify-center gap-1.5 rounded-xl px-3.5 py-2.5 text-xs font-bold disabled:opacity-60 ${
+                            voiceCallEnabled
+                              ? "border border-slate-300 bg-white text-slate-800 hover:bg-slate-50"
+                              : "sm:col-span-2 bg-rose-600 text-white hover:bg-rose-700"
+                          }`}
+                        >
+                          {isStarting ? (
+                            <Loader2 className="h-3.5 w-3.5 animate-spin" />
+                          ) : (
+                            <MessageSquare className="h-3.5 w-3.5" />
+                          )}
+                          {isStarting ? "Entering..." : "Text Station"}
+                        </button>
+                      </div>
                     </div>
                   );
                 })}
@@ -697,26 +844,40 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
         /* OSCE RUBRIC & CRITICAL SAFETY SCORECARD                           */
         /* ================================================================= */
         <div className="space-y-5">
+          {/* Hero Feedback & Verdict Banner */}
           <div
             className={`rounded-2xl border p-6 ${
               scorecard.passed ? "bg-emerald-50 border-emerald-200" : "bg-rose-50 border-rose-200"
             }`}
           >
-            <div className="flex flex-wrap items-center justify-between gap-4">
-              <div>
-                <div className="text-xs font-bold uppercase tracking-wider text-slate-600">
-                  {isInCircuit
-                    ? `Day-2 Circuit Station ${circuitIdx + 1} of ${circuitQueue.length} — `
-                    : "OSCE / Viva Examiner Scorecard — "}
-                  {scorecard.station_title}
+            <div className="flex flex-wrap items-start justify-between gap-4">
+              <div className="space-y-2">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-xs font-bold uppercase tracking-wider text-slate-600">
+                    {isInCircuit
+                      ? `Day-2 Circuit Station ${circuitIdx + 1} of ${circuitQueue.length} — `
+                      : "OSCE / Viva Examiner Scorecard — "}
+                    {scorecard.station_title}
+                  </span>
+                  {scorecard.mode === "voice_call" && (
+                    <span className="inline-flex items-center gap-1 rounded-full bg-emerald-700 text-white px-2.5 py-0.5 text-[10px] font-bold">
+                      <PhoneCall className="h-3 w-3" />
+                      Live Voice Call
+                    </span>
+                  )}
+                  {scorecard.communication_rating && (
+                    <span className="inline-flex items-center gap-1 rounded-full bg-white/90 border border-slate-200 px-2.5 py-0.5 text-[10px] font-bold text-slate-800">
+                      Communication: {scorecard.communication_rating}
+                    </span>
+                  )}
                 </div>
-                <div className="text-3xl font-extrabold text-slate-900 mt-1">
+                <div className="text-3xl font-extrabold text-slate-900">
                   {scorecard.score_percent}% ({scorecard.earned_points}/{scorecard.total_points} pts) —{" "}
                   <span className={scorecard.passed ? "text-emerald-700" : "text-rose-700"}>
                     {scorecard.passed ? "STATION PASS" : "STATION FAIL"}
                   </span>
                 </div>
-                <p className="text-xs text-slate-700 mt-2 max-w-2xl leading-relaxed">
+                <p className="text-xs text-slate-700 max-w-2xl leading-relaxed">
                   {scorecard.examiner_feedback}
                 </p>
               </div>
@@ -744,15 +905,21 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
                 ) : (
                   <>
                     <button
-                      onClick={() => activeStation && startStation(activeStation)}
+                      onClick={() =>
+                        activeStation &&
+                        (scorecard.mode === "voice_call" && voiceCallEnabled
+                          ? startVoiceStation(activeStation)
+                          : startStation(activeStation))
+                      }
                       className="inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-xs font-bold text-slate-700 hover:bg-slate-50"
                     >
                       <RotateCcw className="h-3.5 w-3.5" />
-                      Retry Station
+                      {scorecard.mode === "voice_call" ? "Retry Live Call" : "Retry Station"}
                     </button>
                     <button
                       onClick={() => {
                         setSessionId(null);
+                        setActiveVoiceCall(null);
                         setScorecard(null);
                       }}
                       className="rounded-xl bg-slate-900 px-4 py-2.5 text-xs font-bold text-white hover:bg-slate-800"
@@ -762,6 +929,79 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
                   </>
                 )}
               </div>
+            </div>
+
+            {/* Automatic Mentor Board Debrief Confirmation Strip */}
+            {scorecard.shared_to_mentor_board && (
+              <div className="mt-4 pt-4 border-t border-black/10 flex flex-wrap items-center justify-between gap-3">
+                <div className="flex items-center gap-2 text-xs text-slate-800">
+                  <span className="inline-flex h-7 w-7 items-center justify-center rounded-lg bg-emerald-600 text-white shrink-0">
+                    <Users className="h-3.5 w-3.5" />
+                  </span>
+                  <div>
+                    <span className="font-bold text-slate-900">
+                      Debrief automatically shared to your Shared Mentor Board
+                    </span>
+                    <span className="text-slate-600">
+                      {" "}
+                      — Dr. Ada, Prof. Emeka &amp; Tunde now see your strengths, clinical gaps, and safety results to personalize your coaching.
+                    </span>
+                  </div>
+                </div>
+                <Link
+                  href="/mentors"
+                  className="inline-flex items-center gap-1.5 rounded-xl bg-slate-900 px-3.5 py-2 text-xs font-bold text-white hover:bg-slate-800 shrink-0"
+                >
+                  Open Mentor Board
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </Link>
+              </div>
+            )}
+          </div>
+
+          {/* Strengths vs. Priority Clinical Improvements */}
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div className="bg-white rounded-2xl border border-emerald-200 p-5 space-y-3 shadow-2xs">
+              <h3 className="font-bold text-sm text-emerald-950 flex items-center gap-2">
+                <Sparkles className="h-4 w-4 text-emerald-600" />
+                What You Did Well (Strengths)
+              </h3>
+              <ul className="space-y-2 text-xs text-slate-700">
+                {(scorecard.strengths && scorecard.strengths.length > 0
+                  ? scorecard.strengths
+                  : scorecard.checklist_results.filter((c) => c.met).map((c) => c.criterion).slice(0, 3)
+                ).map((s, idx) => (
+                  <li key={idx} className="flex items-start gap-2 rounded-xl bg-emerald-50/70 px-3 py-2">
+                    <CheckCircle2 className="h-4 w-4 text-emerald-600 shrink-0 mt-0.5" />
+                    <span className="leading-relaxed">{s}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="bg-white rounded-2xl border border-amber-200 p-5 space-y-3 shadow-2xs">
+              <h3 className="font-bold text-sm text-amber-950 flex items-center gap-2">
+                <Target className="h-4 w-4 text-amber-600" />
+                Key Improvements &amp; Examiner Coaching
+              </h3>
+              <ul className="space-y-2 text-xs text-slate-700">
+                {(scorecard.top_improvements || []).map((imp, idx) => (
+                  <li key={idx} className="flex items-start gap-2.5 rounded-xl bg-amber-50/70 px-3 py-2">
+                    <span className="h-5 w-5 rounded-full bg-amber-600 text-white text-[10px] font-bold inline-flex items-center justify-center shrink-0 mt-0.5">
+                      {idx + 1}
+                    </span>
+                    <span className="leading-relaxed">{imp}</span>
+                  </li>
+                ))}
+              </ul>
+              {scorecard.next_study_action && (
+                <div className="rounded-xl bg-slate-900 text-white px-3.5 py-2.5 text-xs">
+                  <span className="font-bold text-emerald-300 uppercase text-[10px] tracking-wider block">
+                    Recommended Next Step
+                  </span>
+                  <span className="mt-0.5 block text-slate-100">{scorecard.next_study_action}</span>
+                </div>
+              )}
             </div>
           </div>
 
@@ -827,7 +1067,82 @@ export function OsceVivaView({ track, onAttemptComplete }: Props) {
               </div>
             )}
           </div>
+
+          {/* Collapsible Consultation Transcript Review */}
+          {(scorecard.transcript || transcript).length > 0 && (
+            <div className="bg-white rounded-2xl border border-slate-200 overflow-hidden">
+              <button
+                type="button"
+                onClick={() => setShowTranscriptReview((v) => !v)}
+                className="w-full px-5 py-3.5 flex items-center justify-between text-xs font-bold text-slate-800 hover:bg-slate-50"
+              >
+                <span>
+                  Review Full Consultation Transcript ({(scorecard.transcript || transcript).length} turns)
+                </span>
+                {showTranscriptReview ? <ChevronUp className="h-4 w-4" /> : <ChevronDown className="h-4 w-4" />}
+              </button>
+              {showTranscriptReview && (
+                <div className="px-5 pb-5 pt-2 border-t border-slate-100 space-y-2.5 max-h-[360px] overflow-y-auto">
+                  {(scorecard.transcript || transcript).map((m, idx) => (
+                    <div
+                      key={idx}
+                      className={`rounded-xl px-3.5 py-2.5 text-xs ${
+                        m.sender === "candidate"
+                          ? "bg-emerald-50 border border-emerald-200 text-slate-900"
+                          : "bg-slate-50 border border-slate-200 text-slate-800"
+                      }`}
+                    >
+                      <div className="text-[10px] font-bold uppercase text-slate-500 mb-0.5">
+                        {m.sender === "candidate" ? "You (Candidate)" : m.role}
+                      </div>
+                      <div>{m.text}</div>
+                    </div>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
         </div>
+      ) : activeVoiceCall ? (
+        /* ================================================================= */
+        /* LIVE GETSTREAM VIDEO/AUDIO OSCE CALL ROOM                         */
+        /* ================================================================= */
+        <OsceCallRoom
+          callInfo={activeVoiceCall}
+          timeLeft={timeLeft}
+          circuitBanner={
+            isInCircuit ? (
+              <div className="bg-rose-50 border border-rose-200 rounded-2xl px-4 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span className="font-bold text-rose-900">
+                  MDCN Day-2 Rotating Voice Circuit — Station {circuitIdx + 1} of {circuitQueue.length} ({activeStation?.station_type})
+                </span>
+                <div className="flex items-center gap-1.5">
+                  {circuitQueue.map((st, idx) => (
+                    <span
+                      key={st.id}
+                      className={`h-6 w-6 rounded-full inline-flex items-center justify-center text-[11px] font-bold ${
+                        idx < circuitIdx
+                          ? "bg-emerald-600 text-white"
+                          : idx === circuitIdx
+                          ? "bg-rose-600 text-white ring-2 ring-rose-300"
+                          : "bg-white border border-rose-200 text-rose-700"
+                      }`}
+                    >
+                      {idx + 1}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ) : undefined
+          }
+          onCompleted={handleVoiceCallCompleted}
+          onCancel={() => {
+            setActiveVoiceCall(null);
+            setSessionId(null);
+            setActiveStation(null);
+            setCircuitQueue([]);
+          }}
+        />
       ) : (
         /* ================================================================= */
         /* ACTIVE LIVE 5-MINUTE STATION                                      */

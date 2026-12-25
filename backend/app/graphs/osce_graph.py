@@ -28,6 +28,47 @@ def _keyword_hit(text: str, keywords: List[str]) -> bool:
     return any(_norm(kw) in hay for kw in keywords)
 
 
+def get_station_rubric(station: Dict[str, Any]) -> List[Dict[str, Any]]:
+    """Normalize both legacy `rubric_checklist` and compact `checklist` station schemas."""
+    if station.get("rubric_checklist"):
+        return list(station["rubric_checklist"])
+    raw = station.get("checklist") or []
+    out: List[Dict[str, Any]] = []
+    for idx, item in enumerate(raw):
+        out.append(
+            {
+                "id": item.get("id") or f"c{idx + 1}",
+                "domain": item.get("domain") or ("Patient Safety" if item.get("critical_safety") else "Clinical Skills"),
+                "criterion": item.get("criterion") or item.get("item") or "",
+                "points": int(item.get("points") or item.get("weight") or 2),
+                "keywords": item.get("keywords") or [],
+                "critical_safety": bool(item.get("critical_safety", False)),
+            }
+        )
+    return out
+
+
+def get_station_safety_flags(station: Dict[str, Any]) -> List[Dict[str, Any]]:
+    if station.get("critical_safety_flags"):
+        return list(station["critical_safety_flags"])
+    flags: List[Dict[str, Any]] = []
+    for item in station.get("checklist") or []:
+        if item.get("critical_safety"):
+            flags.append(
+                {
+                    "id": f"safety-{item.get('id', len(flags) + 1)}",
+                    "description": item.get("item") or item.get("criterion") or "Critical safety step",
+                    "fail_if_missing": True,
+                    "required_keywords": item.get("keywords") or [],
+                }
+            )
+    return flags
+
+
+def get_station_persona(station: Dict[str, Any]) -> str:
+    return station.get("ai_persona_prompt") or station.get("patient_persona") or ""
+
+
 class OsceTurnState(TypedDict, total=False):
     station: Dict[str, Any]
     transcript: List[Dict[str, str]]
@@ -68,7 +109,7 @@ def analyze_candidate_progress(state: OsceTurnState) -> OsceTurnState:
         + state.get("candidate_message", "")
     )
     uncovered: List[str] = []
-    for item in station.get("rubric_checklist", []):
+    for item in get_station_rubric(station):
         kws = item.get("keywords", [])
         if kws and not _keyword_hit(candidate_text, kws):
             uncovered.append(f"{item['domain']}: {item['criterion']}")
@@ -84,7 +125,7 @@ def roleplay_respond(state: OsceTurnState) -> OsceTurnState:
     transcript = state.get("transcript", [])
     candidate_message = state["candidate_message"]
     role = station.get("ai_role", "Standardized Patient")
-    persona = station.get("ai_persona_prompt", "")
+    persona = get_station_persona(station)
     uncovered = state.get("uncovered_domains", [])
 
     is_examiner = "examiner" in role.lower()
@@ -160,7 +201,10 @@ class OsceGradeState(TypedDict, total=False):
     met_map: Dict[str, Dict[str, Any]]
     viol_map: Dict[str, Dict[str, Any]]
     examiner_feedback: str
+    strengths: List[str]
     top_improvements: List[str]
+    communication_rating: str
+    next_study_action: str
     model_used: str
     scorecard: Dict[str, Any]
     graph_trace: List[str]
@@ -169,13 +213,16 @@ class OsceGradeState(TypedDict, total=False):
 def evaluate_rubric_checklist(state: OsceGradeState) -> OsceGradeState:
     station = state["station"]
     transcript = state.get("transcript", [])
-    rubric = station.get("rubric_checklist", [])
+    rubric = get_station_rubric(station)
     candidate_text = "\n".join(m["text"] for m in transcript if m.get("sender") == "candidate")
 
     tier, model_name, _ = select_model_for_task("osce_rubric_grade")
     met_map: Dict[str, Dict[str, Any]] = {}
     feedback = ""
+    strengths: List[str] = []
     improvements: List[str] = []
+    communication_rating = "Developing"
+    next_study_action = ""
 
     if candidate_text.strip() and tier != "local_rag":
         rubric_desc = "\n".join(
@@ -184,15 +231,21 @@ def evaluate_rubric_checklist(state: OsceGradeState) -> OsceGradeState:
         full_dialog = "\n".join(f"{m['sender'].upper()}: {m['text']}" for m in transcript)
         llm_res = invoke_lcel_json(
             system_prompt=(
-                "You are a senior MDCN / Nigerian Teaching Hospital External Examiner grading an OSCE/Viva checklist. "
-                "Mark each criterion met ONLY if the CANDIDATE actually stated or asked it."
+                "You are a senior MDCN / Nigerian Teaching Hospital External Examiner grading a live OSCE/Viva station. "
+                "Mark each criterion met ONLY if the CANDIDATE actually stated, asked, or performed it. "
+                "Provide warm, rigorous, actionable Nigerian clinical feedback highlighting exact strengths, concrete improvements "
+                "(including better bedside phrasing or FMOH/NCDC protocol steps), communication structure, and one focused next study action."
             ),
             user_prompt=(
-                f"Station: {station.get('title')} ({station.get('subject')})\n"
+                f"Station: {station.get('title')} ({station.get('subject')} — {station.get('station_type', 'OSCE')})\n"
                 f"Checklist:\n{rubric_desc}\n\n"
                 f"Transcript:\n{full_dialog}\n\n"
-                'Return JSON: {"checklist_results":[{"id":"...","met":true/false,"evidence":"..."}],'
-                '"examiner_feedback":"2-3 sentences","top_improvements":["..."]}'
+                'Return JSON: {"checklist_results":[{"id":"...","met":true/false,"evidence":"brief quote or reason"}],'
+                '"examiner_feedback":"3-4 concise sentences of high-yield examiner debrief",'
+                '"strengths":["2-4 specific things candidate did well"],'
+                '"top_improvements":["3-4 concrete actionable clinical or communication improvements"],'
+                '"communication_rating":"Strong | Developing | Needs Structure",'
+                '"next_study_action":"One specific next drill or guideline topic to study"}'
             ),
             tier=tier,
             model_override=model_name,
@@ -201,7 +254,10 @@ def evaluate_rubric_checklist(state: OsceGradeState) -> OsceGradeState:
             for item in llm_res["checklist_results"]:
                 met_map[item["id"]] = item
             feedback = llm_res.get("examiner_feedback", "")
-            improvements = llm_res.get("top_improvements", [])
+            strengths = [str(s) for s in (llm_res.get("strengths") or []) if str(s).strip()][:5]
+            improvements = [str(i) for i in (llm_res.get("top_improvements") or []) if str(i).strip()][:5]
+            communication_rating = str(llm_res.get("communication_rating") or "Developing")
+            next_study_action = str(llm_res.get("next_study_action") or "")
 
     if not met_map:
         for r in rubric:
@@ -212,19 +268,32 @@ def evaluate_rubric_checklist(state: OsceGradeState) -> OsceGradeState:
                 "met": met,
                 "evidence": "Addressed during station" if met else "Not explicitly elicited or stated",
             }
+        met_items = [r["criterion"] for r in rubric if met_map[r["id"]]["met"]]
         missed = [r["criterion"] for r in rubric if not met_map[r["id"]]["met"]]
         feedback = (
             "Good structured approach aligned with Nigerian OSCE expectations."
             if len(missed) <= len(rubric) // 3
             else "Your clerking/management missed several key checklist domains expected by MDCN & External Examiners."
         )
+        strengths = met_items[:3] or ["Initiated patient consultation politely."]
         improvements = missed[:4] or ["Maintain crisp time management within the 5-minute bell."]
+        communication_rating = "Strong" if len(missed) <= max(1, len(rubric) // 4) else "Developing"
+        next_study_action = f"Review {station.get('subject', 'this clinical topic')} FMOH/NCDC checklist and retry this 5-minute station."
         model_name = "local_rag"
+
+    if not strengths:
+        met_items = [r["criterion"] for r in rubric if met_map.get(r["id"], {}).get("met")]
+        strengths = met_items[:3] or ["Maintained engagement with the simulated patient throughout the station."]
+    if not next_study_action:
+        next_study_action = f"Practice one targeted {station.get('subject', 'OSCE')} CBT drill and re-run this station to lock in missed safety steps."
 
     return {
         "met_map": met_map,
         "examiner_feedback": feedback,
+        "strengths": strengths,
         "top_improvements": improvements,
+        "communication_rating": communication_rating,
+        "next_study_action": next_study_action,
         "model_used": model_name,
         "graph_trace": [*state.get("graph_trace", []), f"evaluate_rubric_checklist({model_name})"],
     }
@@ -233,7 +302,7 @@ def evaluate_rubric_checklist(state: OsceGradeState) -> OsceGradeState:
 def audit_critical_safety(state: OsceGradeState) -> OsceGradeState:
     station = state["station"]
     transcript = state.get("transcript", [])
-    safety_flags = station.get("critical_safety_flags", [])
+    safety_flags = get_station_safety_flags(station)
     candidate_text = "\n".join(m["text"] for m in transcript if m.get("sender") == "candidate")
 
     tier, model_name, _ = select_model_for_task("osce_safety_audit")
@@ -282,8 +351,8 @@ def audit_critical_safety(state: OsceGradeState) -> OsceGradeState:
 
 def compile_examiner_scorecard(state: OsceGradeState) -> OsceGradeState:
     station = state["station"]
-    rubric = station.get("rubric_checklist", [])
-    safety_flags = station.get("critical_safety_flags", [])
+    rubric = get_station_rubric(station)
+    safety_flags = get_station_safety_flags(station)
     met_map = state.get("met_map", {})
     viol_map = state.get("viol_map", {})
 
@@ -356,8 +425,11 @@ def compile_examiner_scorecard(state: OsceGradeState) -> OsceGradeState:
         "checklist_results": checklist_out,
         "safety_results": safety_out,
         "examiner_feedback": feedback,
+        "strengths": state.get("strengths", []),
         "top_improvements": state.get("top_improvements", []),
-        "model_summary": station.get("model_summary", ""),
+        "communication_rating": state.get("communication_rating", "Developing"),
+        "next_study_action": state.get("next_study_action", ""),
+        "model_summary": station.get("model_summary") or station.get("examiner_viva_notes") or "",
         "model_used": state.get("model_used", "local_rag"),
         "orchestrator": "langgraph",
         "graph_trace": trace,

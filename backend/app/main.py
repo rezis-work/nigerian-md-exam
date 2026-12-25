@@ -94,6 +94,7 @@ def health():
         "models": {
             "sol": settings.openai_sol_model,
             "luna": settings.openai_luna_model,
+            "realtime": settings.openai_realtime_model,
             "embeddings": settings.openai_embed_model,
             "mentors": {
                 "ada": settings.openai_sol_model,
@@ -101,6 +102,9 @@ def health():
                 "tunde": settings.openai_luna_model,
             },
         },
+        "voice_osce_enabled": bool(
+            settings.stream_api_key and settings.stream_api_secret and settings.openai_api_key
+        ),
         "qdrant_mode": settings.qdrant_mode,
         "qdrant_collections": qdrant_store.get_collection_counts(),
         "redis": redis_cache.status(),

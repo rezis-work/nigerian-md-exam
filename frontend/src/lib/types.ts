@@ -357,10 +357,41 @@ export interface OsceScorecard {
     reason: string;
   }[];
   examiner_feedback: string;
+  strengths?: string[];
   top_improvements: string[];
+  communication_rating?: string;
+  next_study_action?: string;
   model_summary: string;
+  shared_to_mentor_board?: boolean;
+  mentor_board_post_id?: string;
+  mentor_board_tag?: string;
+  mode?: "voice_call" | "text";
+  transcript?: OsceMessage[];
   orchestrator?: string;
   graph_trace?: string[];
+}
+
+export interface VoiceOsceStartResponse {
+  session_id: string;
+  stream_api_key: string;
+  stream_user_id: string;
+  stream_user_name: string;
+  stream_token: string;
+  call_type: string;
+  call_id: string;
+  agent_user_id: string;
+  agent_role: string;
+  realtime_model: string;
+  status: string;
+  station: OsceStation;
+}
+
+export interface VoiceOsceTranscriptResponse {
+  active: boolean;
+  status: string;
+  error?: string | null;
+  transcript: OsceMessage[];
+  turn_count: number;
 }
 
 export interface MeqCase {
