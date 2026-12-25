@@ -11,6 +11,7 @@ from app.routers import (
     analytics_router,
     auth_router,
     cbt_router,
+    community_router,
     mentors_router,
     meq_router,
     osce_router,
@@ -71,6 +72,7 @@ app.include_router(osce_router.router)
 app.include_router(meq_router.router)
 app.include_router(analytics_router.router)
 app.include_router(mentors_router.router)
+app.include_router(community_router.router)
 
 
 @app.get("/health")

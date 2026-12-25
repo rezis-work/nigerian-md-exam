@@ -15,7 +15,7 @@ TRACKS: Dict[str, Dict[str, Any]] = {
             "Day 2: ~10-station OSCE (5 mins/station: History, Physical Exam, Counseling, Partograph/Data, Procedures)",
             "Strict safety grading: critical safety omissions trigger automatic station fail",
         ],
-        "enabled_modules": ["dashboard", "mentors", "cbt", "spotter", "osce", "copilot", "flashcards"],
+        "enabled_modules": ["dashboard", "mentors", "cbt", "spotter", "osce", "copilot", "flashcards", "community"],
         "sub_tracks": [
             {
                 "id": "mdcn_medical",
@@ -67,7 +67,7 @@ TRACKS: Dict[str, Dict[str, Any]] = {
             "3rd MB: Pathology (4 branches) & Pharmacology (MCQ, Essay, Gross/Microscopy Spotting, Vivas)",
             "Final MB: Medicine, Surgery, Paediatrics, O&G, Community Med (MCQ, MEQs, Long/Short Cases, OSCE, Vivas)",
         ],
-        "enabled_modules": ["dashboard", "mentors", "cbt", "meq", "spotter", "osce", "copilot", "flashcards"],
+        "enabled_modules": ["dashboard", "mentors", "cbt", "meq", "spotter", "osce", "copilot", "flashcards", "community"],
         "sub_tracks": [
             {
                 "id": "mbbs_2nd",
@@ -122,7 +122,7 @@ TRACKS: Dict[str, Dict[str, Any]] = {
             "Surgical Faculty (WACS/NPMCN): heavy Gross Anatomy, Surgical Physiology, General Pathology & Principles",
             "Physician Faculty (WACP/NPMCN): heavy Systemic Physiology, Biochemistry, Pharmacology, Pathology & Immunology",
         ],
-        "enabled_modules": ["dashboard", "mentors", "cbt", "copilot", "flashcards"],
+        "enabled_modules": ["dashboard", "mentors", "cbt", "copilot", "flashcards", "community"],
         "sub_tracks": [
             {
                 "id": "primary_wacs",

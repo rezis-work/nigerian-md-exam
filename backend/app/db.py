@@ -226,6 +226,56 @@ class MentorScheduleConfig(Base):
     updated_at = Column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
 
 
+class StudentConnection(Base):
+    __tablename__ = "student_connections"
+
+    id = Column(String(64), primary_key=True, index=True)
+    requester_id = Column(String(64), ForeignKey("users.id"), index=True, nullable=False)
+    addressee_id = Column(String(64), ForeignKey("users.id"), index=True, nullable=False)
+    status = Column(String(24), default="pending", index=True, nullable=False)  # pending | accepted | declined
+    created_at = Column(DateTime(timezone=True), default=utcnow)
+    updated_at = Column(DateTime(timezone=True), default=utcnow, onupdate=utcnow)
+
+
+class StudyGroup(Base):
+    __tablename__ = "study_groups"
+
+    id = Column(String(64), primary_key=True, index=True)
+    name = Column(String(160), nullable=False)
+    description = Column(Text, default="", nullable=True)
+    exam_track = Column(String(32), default="mdcn", index=True, nullable=False)
+    focus_subject = Column(String(128), default="All Subjects", nullable=False)
+    is_public = Column(Boolean, default=True, nullable=False)
+    created_by = Column(String(64), ForeignKey("users.id"), index=True, nullable=False)
+    active_call_id = Column(String(128), nullable=True)
+    active_call_started_by = Column(String(128), nullable=True)
+    active_call_started_at = Column(DateTime(timezone=True), nullable=True)
+    created_at = Column(DateTime(timezone=True), default=utcnow)
+
+
+class StudyGroupMember(Base):
+    __tablename__ = "study_group_members"
+
+    id = Column(String(64), primary_key=True, index=True)
+    group_id = Column(String(64), ForeignKey("study_groups.id", ondelete="CASCADE"), index=True, nullable=False)
+    user_id = Column(String(64), ForeignKey("users.id"), index=True, nullable=False)
+    role = Column(String(24), default="member", nullable=False)  # admin | member
+    joined_at = Column(DateTime(timezone=True), default=utcnow)
+
+
+class CommunityMessage(Base):
+    __tablename__ = "community_messages"
+
+    id = Column(String(64), primary_key=True, index=True)
+    room_type = Column(String(16), index=True, nullable=False)  # "dm" | "group"
+    room_id = Column(String(160), index=True, nullable=False)   # "dm:<u1>:<u2>" or "group:<gid>"
+    sender_id = Column(String(64), ForeignKey("users.id"), index=True, nullable=False)
+    message_type = Column(String(24), default="text", nullable=False)  # text | call_invite | system
+    content = Column(Text, nullable=False)
+    metadata_json = Column(JSON, default=dict)
+    created_at = Column(DateTime(timezone=True), default=utcnow)
+
+
 def init_db() -> None:
     Base.metadata.create_all(bind=engine)
     # Safe lightweight schema migrations for existing PostgreSQL / SQLite DBs

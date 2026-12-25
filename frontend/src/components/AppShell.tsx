@@ -14,6 +14,7 @@ import {
   LayoutDashboard,
   Loader2,
   LogOut,
+  MessageCircle,
   Stethoscope,
   User,
   Users,
@@ -39,6 +40,7 @@ export const MODULE_PATHS: Record<ModuleId, string> = {
   meq: "/meq",
   copilot: "/tutor",
   flashcards: "/flashcards",
+  community: "/community",
   profile: "/profile",
 };
 
@@ -51,6 +53,7 @@ const PATH_TO_MODULE: Record<string, ModuleId> = {
   "/meq": "meq",
   "/tutor": "copilot",
   "/flashcards": "flashcards",
+  "/community": "community",
   "/profile": "profile",
 };
 
@@ -63,6 +66,7 @@ const MODULE_META: Record<ModuleId, { label: string; icon: React.ReactNode }> = 
   meq: { label: "MEQ / Essays", icon: <FileEdit className="h-4 w-4" /> },
   copilot: { label: "AI Study Tutor", icon: <Brain className="h-4 w-4" /> },
   flashcards: { label: "Flashcards", icon: <Layers className="h-4 w-4" /> },
+  community: { label: "Study Groups", icon: <MessageCircle className="h-4 w-4" /> },
   profile: { label: "My Profile", icon: <User className="h-4 w-4" /> },
 };
 

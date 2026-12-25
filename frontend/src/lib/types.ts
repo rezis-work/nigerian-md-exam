@@ -9,6 +9,7 @@ export type ModuleId =
   | "meq"
   | "copilot"
   | "flashcards"
+  | "community"
   | "profile";
 
 export interface SubTrack {
@@ -607,4 +608,94 @@ export interface Flashcard {
   ease_level: number;
   review_count: number;
   next_review_at?: string;
+}
+
+export interface CommunityUserCard {
+  id: string;
+  full_name: string;
+  email: string;
+  active_track: TrackId;
+  active_sub_track: string;
+  school_or_country: string;
+  current_level: string;
+  target_specialty: string;
+  graduation_year: string;
+  avatar_color: AvatarColor;
+  bio: string;
+  connection_status?: "none" | "pending_sent" | "pending_received" | "accepted";
+  connection_id?: string | null;
+}
+
+export interface StudentFriendItem {
+  connection_id: string;
+  room_id: string;
+  user: CommunityUserCard;
+  last_message: string;
+  last_message_at?: string | null;
+  last_message_type?: string | null;
+}
+
+export interface ConnectionRequestItem {
+  connection_id: string;
+  user: CommunityUserCard;
+  created_at?: string | null;
+}
+
+export interface StudyGroupItem {
+  id: string;
+  room_id: string;
+  name: string;
+  description: string;
+  exam_track: TrackId;
+  focus_subject: string;
+  is_public: boolean;
+  created_by: string;
+  is_member: boolean;
+  my_role?: string | null;
+  member_count: number;
+  members: Array<{
+    id: string;
+    full_name: string;
+    avatar_color: AvatarColor;
+    role: string;
+    school_or_country: string;
+  }>;
+  active_call_id?: string | null;
+  active_call_started_by?: string | null;
+  last_message: string;
+  last_message_at?: string | null;
+  created_at?: string | null;
+}
+
+export interface CommunityChatMessage {
+  id: string;
+  room_type: "dm" | "group";
+  room_id: string;
+  sender_id: string;
+  sender_name: string;
+  sender_avatar_color: AvatarColor;
+  sender_school: string;
+  message_type: "text" | "call_invite" | "system";
+  content: string;
+  metadata?: {
+    call_id?: string;
+    call_type?: string;
+    media_mode?: "video" | "audio";
+    room_type?: "dm" | "group";
+    target_id?: string;
+  };
+  created_at?: string | null;
+}
+
+export interface StudyCallSession {
+  stream_api_key: string;
+  stream_user_id: string;
+  stream_user_name: string;
+  stream_token: string;
+  call_type: string;
+  call_id: string;
+  room_type: "dm" | "group";
+  target_id: string;
+  room_title: string;
+  media_mode: "video" | "audio";
 }

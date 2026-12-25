@@ -23,11 +23,17 @@ import type {
   RagQueryResponse,
   SavedChatMessage,
   AvatarColor,
+  CommunityChatMessage,
+  CommunityUserCard,
+  ConnectionRequestItem,
   SpotterCircuitSubmitResponse,
   SpotterGradeResponse,
   SpotterItem,
   SpotterStatsResponse,
+  StudentFriendItem,
   StudentProfileDetails,
+  StudyCallSession,
+  StudyGroupItem,
   StudyStyle,
   TrackId,
   UploadedDoc,
@@ -575,4 +581,108 @@ export const api = {
       }
     }
   },
+
+  // =========================================================================
+  // STUDY COMMUNITY (STUDENT SEARCH, PARTNERS, STUDY GROUPS, CHAT & CALLS)
+  // =========================================================================
+  searchStudents: (opts?: { q?: string; exam_track?: string; limit?: number }) => {
+    const params = new URLSearchParams();
+    if (opts?.q) params.set("q", opts.q);
+    if (opts?.exam_track && opts.exam_track !== "all") params.set("exam_track", opts.exam_track);
+    if (opts?.limit) params.set("limit", String(opts.limit));
+    return apiFetch<{ users: CommunityUserCard[]; total: number }>(`/api/community/users/search?${params}`);
+  },
+
+  getConnections: () =>
+    apiFetch<{
+      friends: StudentFriendItem[];
+      incoming_requests: ConnectionRequestItem[];
+      outgoing_requests: ConnectionRequestItem[];
+    }>("/api/community/connections"),
+
+  sendConnectionRequest: (target_user_id: string) =>
+    apiFetch<{ connection_id: string; status: string; message: string }>("/api/community/connections/request", {
+      method: "POST",
+      body: JSON.stringify({ target_user_id }),
+    }),
+
+  respondConnectionRequest: (connection_id: string, action: "accept" | "decline") =>
+    apiFetch<{ connection_id: string; status: string }>(`/api/community/connections/${connection_id}/respond`, {
+      method: "POST",
+      body: JSON.stringify({ action }),
+    }),
+
+  removeConnection: (connection_id: string) =>
+    apiFetch<{ deleted: boolean }>(`/api/community/connections/${connection_id}`, {
+      method: "DELETE",
+    }),
+
+  listStudyGroups: (opts?: { exam_track?: string; q?: string }) => {
+    const params = new URLSearchParams();
+    if (opts?.exam_track && opts.exam_track !== "all") params.set("exam_track", opts.exam_track);
+    if (opts?.q) params.set("q", opts.q);
+    return apiFetch<{ my_groups: StudyGroupItem[]; discover_groups: StudyGroupItem[] }>(
+      `/api/community/groups?${params}`
+    );
+  },
+
+  createStudyGroup: (payload: {
+    name: string;
+    description?: string;
+    exam_track: TrackId;
+    focus_subject?: string;
+    is_public?: boolean;
+    member_ids?: string[];
+  }) =>
+    apiFetch<StudyGroupItem>("/api/community/groups", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    }),
+
+  joinStudyGroup: (group_id: string) =>
+    apiFetch<{ joined: boolean; group_id: string }>(`/api/community/groups/${group_id}/join`, {
+      method: "POST",
+    }),
+
+  inviteToStudyGroup: (group_id: string, user_ids: string[]) =>
+    apiFetch<{ added_count: number; added_names: string[] }>(`/api/community/groups/${group_id}/invite`, {
+      method: "POST",
+      body: JSON.stringify({ user_ids }),
+    }),
+
+  leaveStudyGroup: (group_id: string) =>
+    apiFetch<{ left: boolean; group_id: string }>(`/api/community/groups/${group_id}/leave`, {
+      method: "POST",
+    }),
+
+  getCommunityMessages: (room_type: "dm" | "group", target_id: string, limit = 80) =>
+    apiFetch<{
+      room_id: string;
+      room_type: "dm" | "group";
+      room_title: string;
+      messages: CommunityChatMessage[];
+    }>(`/api/community/messages/${room_type}/${target_id}?limit=${limit}`),
+
+  sendCommunityMessage: (room_type: "dm" | "group", target_id: string, content: string) =>
+    apiFetch<CommunityChatMessage>(`/api/community/messages/${room_type}/${target_id}`, {
+      method: "POST",
+      body: JSON.stringify({ content }),
+    }),
+
+  joinStudyCall: (payload: {
+    room_type: "dm" | "group";
+    target_id: string;
+    media_mode: "video" | "audio";
+    notify_chat?: boolean;
+  }) =>
+    apiFetch<StudyCallSession>("/api/community/calls/join", {
+      method: "POST",
+      body: JSON.stringify(payload),
+    }),
+
+  endStudyCall: (room_type: "dm" | "group", target_id: string) =>
+    apiFetch<{ ended: boolean }>("/api/community/calls/end", {
+      method: "POST",
+      body: JSON.stringify({ room_type, target_id }),
+    }),
 };
